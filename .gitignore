@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+data/images/
+results/gpt4o/
+results/qwen2vl/
+results/analysis/
+notebooks/.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
