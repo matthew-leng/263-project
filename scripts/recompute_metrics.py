@@ -30,6 +30,7 @@ for raw_path in sorted(Path("results").glob("*/*/raw_results.json")):
         "timestamp": datetime.now().isoformat(),
         "num_entries": len(results),
         "num_errors": sum(1 for r in results if r.get("error")),
+        "num_unparseable": sum(1 for r in results if not r.get("error") and not (r.get("predicted_answer") or "").strip()),
         "metrics": {"accuracy": acc, "faithfulness": faith, "hallucination": hall, "consistency": cons},
     }
     json.dump(summary, open(raw_path.parent / "metrics_summary.json", "w"), indent=2)

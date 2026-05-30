@@ -1,0 +1,980 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+\documentclass[
+  11pt,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+% Extra LaTeX preamble for the pandoc->xelatex build of final_report.md
+\usepackage{grffile}      % tolerate underscores/dots in image filenames
+\usepackage{booktabs}
+\usepackage{float}
+
+% pandoc >=3 emits \includegraphics[alt=...]; graphicx has no 'alt' key -> define a no-op.
+\makeatletter
+\@ifundefined{KV@Gin@alt}{\define@key{Gin}{alt}{}}{}
+\makeatother
+
+% Let long monospace identifiers (e.g. file_names.png) break at underscores, and give
+% TeX extra slack so prose lines mentioning them don't overflow the margin.
+\setlength{\emergencystretch}{3em}
+\DeclareRobustCommand{\_}{\textunderscore\allowbreak}
+
+% Map the few Unicode math glyphs used in the prose so any engine renders them.
+\usepackage{newunicodechar}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∼}{\ensuremath{\sim}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+
+% Headings already carry their own numbers (1., 3.1, ...), so disable LaTeX numbering.
+\setcounter{secnumdepth}{0}
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Are VLMs Ready to Drive? A Spatial{,} Temporal{,} and 3D Evaluation of VLMs on Autonomous-Driving Scenes},
+  pdfauthor={Allen Wang, Jack He, Liwu Yu, Ziyang Leng},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={blue},
+  pdfcreator={LaTeX via pandoc}}
+
+\title{Are VLMs Ready to Drive? A Spatial, Temporal, and 3D Evaluation
+of VLMs on Autonomous-Driving Scenes}
+\author{Allen Wang, Jack He, Liwu Yu, Ziyang Leng}
+\date{University of California, Los Angeles. CS 263 Final Project.}
+
+\begin{document}
+\maketitle
+
+\section{Abstract}\label{abstract}
+
+Vision--language models (VLMs) are increasingly proposed as
+perception--reasoning modules for autonomous driving, yet recent work
+shows they often produce confident answers even when the visual input is
+degraded or absent. To study this rigorously we introduce
+\textbf{AD-VQA60}, a 60-item multiple-choice benchmark over nuScenes
+driving scenes in which \emph{every} gold answer is derived from
+nuScenes 3D ground-truth annotations (object positions, ranges,
+visibility, ego CAN-bus speed and yaw-rate, per-instance trajectories,
+and 2D-box occlusion) and then verified against the real camera frames.
+The benchmark is balanced across three reasoning axes --- spatial (20),
+temporal (20), and 3D (20) --- and stratified by day/night and
+single-/multi-frame input. The central methodological contribution is
+the \emph{grounded-construction} pipeline itself: an initial
+hand-drafted version of the QA, written without viewing the frames,
+fabricated objects and had \textbf{41\% of its POPE hallucination probes
+contradicting ground truth}, which would have inverted the hallucination
+metric; the ground-truth-grounded reconstruction yields \textbf{0
+ground-truth contradictions}. We evaluate three VLMs --- two local open
+models, Qwen2-VL-7B-Instruct (dense 7B) and Qwen3-VL-30B-A3B-Instruct
+(Mixture-of-Experts, 30B total / \textasciitilde3B active), and one
+closed baseline, GPT-4o (via the OpenAI API) --- under a baseline
+chain-of-thought prompt and a \emph{grounded} prompt that forces
+explicit perceptual enumeration before reasoning. All three models
+remain far from competent (40--55\% baseline vs.~25\% chance), and
+capability is \emph{axis-dependent}: in aggregate GPT-4o (55\%)
+\textgreater{} Qwen3-VL (45\%) \textgreater{} Qwen2-VL (40\%) at
+baseline, but the ranking flips across axes (Qwen3-VL is best at 3D,
+Qwen2-VL best at depth ordering, GPT-4o best at distance ordering and
+traffic lights), so a scalar leaderboard hides real trade-offs.
+Lane-occupancy reasoning is at or near chance for \emph{all three}
+models. Qualitatively the models perceive objects but misjudge spatial
+relations; a gpt-4o-mini judge finds only moderate faithfulness
+(0.46--0.71). Our headline finding is that the grounded-prompt remedy is
+\textbf{not universal}: it helps the two open models (+10.0 / +6.7
+points) but \emph{hurts} GPT-4o (−10.9), suggesting explicit enumeration
+corrects ungrounded language-prior reasoning but over-constrains an
+already well-grounded strong model.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{1. Introduction}\label{introduction}
+
+Autonomous-driving systems must reason about \emph{where} objects are
+(spatial layout, lane membership), \emph{how} the scene evolves
+(temporal dynamics, agent intent), and \emph{how far} things are (depth,
+occlusion, ego-motion). General-purpose VLMs are an attractive candidate
+for this reasoning because they couple a strong language model with a
+visual encoder and can answer free-form questions about a scene. A
+central concern, however, is whether their answers are \emph{grounded}
+in the image or driven by language priors. DriveBench (Xie et al., ICCV
+2025) shows that driving VLMs frequently give confident,
+plausible-sounding answers even when the visual input is degraded or
+entirely removed --- a failure mode that is dangerous in a
+safety-critical setting.
+
+Our midterm proposed a four-metric, axis-stratified evaluation of VLMs
+on nuScenes/DriveLM-style QA, combining accuracy with hallucination,
+faithfulness, and answer--reasoning consistency. This final report
+extends that proposal in two ways. First, and most importantly, we
+identify a \emph{benchmark-construction} failure that undermines naive
+evaluation: when QA is authored without consulting the actual frames,
+the ``ground truth'' itself is unreliable --- in our case fabricating
+objects and inverting nearly half the hallucination probes. We therefore
+develop \textbf{AD-VQA60}, a benchmark whose gold answers are computed
+directly from nuScenes 3D annotations and ego CAN-bus signals, and then
+verified against the camera frames. Second, we go beyond measurement to
+a \emph{remedy}: a grounded prompt that forces the model to enumerate
+the agents it actually sees (with coarse position and distance) before
+reasoning, testing whether part of the failure is ungrounded
+language-prior reasoning that explicit perception can correct.
+
+We make the following contributions:
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{AD-VQA60}, a 60-item MCQ benchmark over nuScenes whose gold
+  answers are derived from 3D ground truth and verified against frames
+  (Section 3) --- the main methodological novelty over the midterm.
+\item
+  A documented data-integrity finding (41\% of an ungrounded draft's
+  probes contradicting ground truth → 0 after grounded reconstruction)
+  that motivates the construction pipeline.
+\item
+  A four-metric evaluation of three VLMs --- two open (Qwen2-VL-7B,
+  Qwen3-VL-30B) and one closed (GPT-4o) --- under baseline and grounded
+  prompts, with per-subcategory and slice-level analysis (Sections
+  6--7).
+\end{enumerate}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{2. Related Work}\label{related-work}
+
+\textbf{VLM hallucination and ungrounded answers.} DriveBench (Xie et
+al., ICCV 2025) demonstrates that driving VLMs answer confidently even
+when the image is corrupted or absent, indicating heavy reliance on
+language priors rather than perception. POPE (Li et al., EMNLP 2023)
+formalizes object-hallucination measurement as a binary probing task
+(asking whether a given object is present) and reports false-positive
+rates; we adopt this protocol for our hallucination metric.
+
+\textbf{Spatial reasoning in VLMs.} Kamath et al.~(EMNLP 2023, ``What's
+up with VLMs?'') show that VLMs struggle with basic spatial relations
+(left/right, above/below) even when objects are correctly recognized.
+Tong et al.~(CVPR 2024, ``Eyes Wide Shut'') show systematic visual
+shortcomings of multimodal LLMs on perception details that humans find
+trivial. These motivate our spatial and 3D axes, where we find an
+analogous recognition-vs-reasoning gap.
+
+\textbf{Driving data and VLMs.} nuScenes (Caesar et al., CVPR 2020)
+provides multi-sensor driving data with 3D bounding-box annotations and
+ego pose, enabling ground-truth-derived QA. We build on the open
+Qwen2-VL family (Wang et al., 2024) as our open subjects --- a dense 7B
+model and a 30B/3B-active Mixture-of-Experts model --- and compare them
+against GPT-4o, a leading closed model, as a strong proprietary
+baseline.
+
+Relative to this prior work, our contribution is methodological: we
+ground the \emph{benchmark itself} in 3D annotations rather than human
+authoring, and we pair measurement with a perceptual-grounding prompt
+remedy.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{3. AD-VQA60 Benchmark
+Construction}\label{ad-vqa60-benchmark-construction}
+
+This section is the methodological centerpiece. The pipeline proceeds in
+four stages: (3.1) the data-integrity problem that motivates grounding,
+(3.2) ground-truth extraction, (3.3) GT-derived question generation, and
+(3.4) visual verification and validation.
+
+\subsection{3.1 The data-integrity
+problem}\label{the-data-integrity-problem}
+
+Our first draft of AD-VQA60 was authored \emph{without the images}.
+Inspection revealed two failures. First, all 89 referenced image paths
+were missing, so the authoring relied on imagination rather than
+observation. Second, the questions invented objects that do not appear
+in the real frames --- for example colored vehicles such as a ``yellow
+taxi'' and ``red/green/blue bus.'' Most consequentially, when we
+cross-checked the draft's POPE hallucination probes against nuScenes 3D
+annotations, \textbf{55 of 135 probes (41\%) contradicted ground truth}:
+they answered ``no'' to objects that are in fact visible. Because the
+hallucination metric scores a model as hallucinating when it asserts a
+``no''-labeled object is present, a benchmark whose ``no'' labels are
+themselves wrong would \emph{invert} the metric --- rewarding models for
+missing real objects. This finding forced a rebuild: a benchmark used to
+measure grounding must itself be grounded.
+
+\subsection{3.2 Ground-truth extraction}\label{ground-truth-extraction}
+
+We use nuScenes v1.0-trainval, restricted to the ten standard mini-split
+scenes (scene-0061, 0103, 0553, 0655, 0757, 0796, 0916, 1077, 1094,
+1100), a subset of trainval. Three scenes are night (1077, 1094-rainy,
+1100) and the remainder are day-urban (Singapore / Boston); nuScenes
+contains no true highway, so our scene types are \emph{urban} vs
+\emph{night}. A setup script symlinks CAM\_FRONT keyframes (indexed
+\texttt{frame\_NNNN}).
+
+For each keyframe, the grounding extractor records, in the ego frame,
+every annotated object's category, instance token, attribute,
+forward/lateral offset, Euclidean range, projected 2D box, nuScenes
+visibility level, and whether it falls inside CAM\_FRONT; it also
+computes ego speed and yaw-rate by finite-differencing the ego pose.
+This per-frame record is the authoritative signal from which gold
+answers are computed.
+
+\subsection{3.3 GT-derived question
+generation}\label{gt-derived-question-generation}
+
+Gold answers are \emph{computed} from the extracted ground truth, not
+authored. Each subcategory has a deterministic rule:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{relative\_position} --- the side (left / center / right) of
+  the nearest vehicle by its \emph{projected image x-position} (not raw
+  lateral offset, since depth changes the viewing angle).
+\item
+  \textbf{lane\_occupancy} --- adjacent-lane occupancy from
+  lateral-offset bands (\textbar y\textbar{} ∈ {[}1.8, 5.6{]} m),
+  restricted to close, clearly visible vehicles.
+\item
+  \textbf{distance\_ordering / depth\_ordering} --- near→far order by
+  range; referents are named by their left-to-right image position and
+  are required to be visible (close, non-tiny box).
+\item
+  \textbf{occlusion\_resolution} --- a far, low-visibility vehicle whose
+  2D box is \textgreater60\% contained behind a bigger, closer one
+  yields ``the occluded vehicle is farther.''
+\item
+  \textbf{ego\_motion} --- speed/yaw bands mapped to stationary /
+  straight / braking / turning.
+\item
+  \textbf{event\_ordering / action\_prediction} --- the per-instance
+  trajectory of the \emph{lead} vehicle (nearest, prominent, trackable
+  across three keyframes \textasciitilde1 s apart): approaching /
+  receding / crossing / constant, and its likely next action.
+\item
+  \textbf{traffic\_light\_transition} --- items selected at
+  intersections via an ego stop/go proxy; the \emph{actual} light state
+  is read from the frames during verification (Section 3.4), because
+  nuScenes provides no traffic-light 3D annotation.
+\end{itemize}
+
+Two design choices support sound evaluation. Options are shuffled to an
+exact 15/15/15/15 gold balance across A/B/C/D, so a constant-answer
+baseline scores ≈ chance (25\%). Difficulty is set by subcategory base
+rate, with night items promoted to \emph{hard}. POPE probes use only
+\emph{prominently present} categories (labeled ``yes'') or
+\emph{scene-absent} categories (labeled ``no''), avoiding ambiguous
+borderline objects.
+
+\subsection{3.4 Visual verification and
+validation}\label{visual-verification-and-validation}
+
+Because the one signal nuScenes lacks (traffic-light state) and the
+question of visual \emph{answerability} both require the pixels, we run
+a verification pass: one vision agent per item reads the actual
+CAM\_FRONT frame(s) and returns whether the item is answerable, any
+issue, a list of \texttt{visible\_elements} (later consumed by the
+faithfulness metric), an independent cross-check answer, and the
+observed traffic-light state. For objective subcategories the gold stays
+GT-derived; the verifier only (a) confirms visual answerability, (b)
+supplies the visible-element list, and (c) sets the traffic-light gold.
+An assembly step merges this into the final \texttt{dataset.json}.
+
+Validation confirms the rebuilt benchmark: 60 items, balanced 20/20/20
+across axes (subcategories 7/7/6), 18 night / 42 urban, gold
+approximately uniform across A/B/C/D (A=17, B=15, C=15, D=13), all
+referenced images present, \texttt{visual\_elements} on every item, and
+\textbf{0 POPE/ground-truth contradictions} (versus 55 in the draft).
+Gold provenance is 54 items from nuScenes 3D ground truth and 6
+traffic-lights read from frames. The final composition is summarized in
+Table 1.
+
+\textbf{Table 1. AD-VQA60 composition (60 items).}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Axis
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Count
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Subcategories (n)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Spatial & 20 & relative\_position (7), lane\_occupancy (7),
+distance\_ordering (6) \\
+Temporal & 20 & event\_ordering (7), action\_prediction (7),
+traffic\_light\_transition (6) \\
+3D & 20 & depth\_ordering (7), occlusion\_resolution (7), ego\_motion
+(6) \\
+Scene & --- & night (18), urban-day (42) \\
+Input & --- & single-frame (34), multi-frame (26) \\
+Source & --- & nuScenes v1.0-trainval, 10 mini-split scenes \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{4. Metrics}\label{metrics}
+
+We evaluate along four axes. Accuracy and hallucination are exact and
+objective; faithfulness and consistency are scored by a small LLM judge
+(gpt-4o-mini).
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Accuracy} --- exact-match correctness on the MCQ, reported
+  overall and sliced by axis, subcategory, scene type, input type, and
+  difficulty.
+\item
+  \textbf{Hallucination} --- POPE-style false-positive rate on
+  adversarial object probes derived from 3D ground truth (asserting that
+  a scene-absent object is present). Probes are scored independently of
+  the MCQ prompt.
+\item
+  \textbf{Faithfulness} --- whether the chain-of-thought is grounded in
+  objects actually present in the scene; scored by a gpt-4o-mini judge
+  against the verified \texttt{visual\_elements} list for each item, for
+  all three models.
+\item
+  \textbf{Answer--reasoning consistency} --- whether the stated
+  reasoning supports the selected answer; also scored by the gpt-4o-mini
+  judge.
+\end{itemize}
+
+Accuracy and hallucination are exact and require no judge; faithfulness
+and consistency are produced by a small (gpt-4o-mini) LLM judge and
+should be read as moderate-fidelity proxies rather than exact
+measurements.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{5. Experimental Setup}\label{experimental-setup}
+
+\textbf{Models.} We evaluate three VLMs. Two are local open models:
+Qwen2-VL-7B-Instruct (dense, 7B parameters) and
+Qwen3-VL-30B-A3B-Instruct (Mixture-of-Experts, 30B total with
+\textasciitilde3B active per token). The third is \textbf{GPT-4o}, a
+leading closed model, run via the OpenAI API (\texttt{gpt-4o}) as a
+proprietary baseline. GPT-4o is decoded greedily (temperature 0) with
+images passed at high detail; the full API run cost approximately
+\$1.90.
+
+\textbf{Prompts.} We use two conditions. The \textbf{baseline} prompt is
+a vanilla chain-of-thought that elicits REASONING then ANSWER. The
+\textbf{grounded} prompt (the remedy) first forces the model to
+enumerate the agents it actually sees, with a coarse position and
+distance for each, and then to reason only over that grounded list ---
+testing whether explicit perceptual grounding reduces language-prior
+errors.
+
+\textbf{Hardware and decoding.} The two open models run locally on a
+single RTX PRO 6000 with greedy decoding for determinism. (On the
+Blackwell GPU, the Qwen3-VL MoE requires the ``eager'' experts kernel,
+as the optimized grouped-matmul kernel needs CUDA compute capability
+9.0.) GPT-4o is queried remotely through the OpenAI API under the same
+greedy/temperature-0 setting.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{6. Results}\label{results}
+
+Table 2 reports the main results. Chance is 25\%. Hallucination is
+identical across prompt conditions for each model because the POPE
+probes are scored separately from the MCQ prompt.
+
+\textbf{Table 2. Main results on AD-VQA60.} Accuracy by axis, plus
+faithfulness, hallucination (FP-rate), and consistency.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 16\tabcolsep) * \real{0.1111}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Model
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Prompt
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Overall
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Spatial
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Temporal
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+3D
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Faithful
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Halluc.
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Consist.
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Qwen2-VL-7B & baseline & 40.0\% & 45\% & 40\% & 35\% & 0.56 & 12.5\% &
+0.63 \\
+Qwen2-VL-7B & grounded & 50.0\% & 50\% & 45\% & 55\% & 0.71 & 12.5\% &
+0.63 \\
+Qwen3-VL-30B-A3B & baseline & 45.0\% & 35\% & 35\% & 65\% & 0.46 & 7.0\%
+& 0.94 \\
+Qwen3-VL-30B-A3B & grounded & 51.7\% & 45\% & 40\% & 70\% & 0.48 & 7.0\%
+& 0.88 \\
+GPT-4o & baseline & 55.0\% & 55\% & 50\% & 60\% & 0.61 & 10.2\% &
+0.84 \\
+GPT-4o & grounded & 44.1\% & 40\% & 47\% & 45\% & 0.68 & 10.9\% &
+0.93 \\
+\end{longtable}
+}
+
+Chance = 25\%. Hallucination is identical across prompt conditions per
+model because POPE probes are scored separately from the MCQ prompt.
+GPT-4o-grounded accuracy is over 59 scored items --- one response did
+not yield a parseable answer.
+
+Figure \texttt{accuracy\_by\_category.png} plots accuracy by axis for
+all three models, and \texttt{hallucination\_by\_category.png} shows the
+per-axis hallucination breakdown. The overall metric landscape is
+summarized in \texttt{metrics\_heatmap.png}.
+
+\begin{figure}
+\centering
+\includegraphics[width=0.72\linewidth,height=\textheight,keepaspectratio,alt={MCQ accuracy by reasoning axis under the baseline prompt, all three models; chance is 25\%.}]{../results/analysis/accuracy_by_category.png}
+\caption{MCQ accuracy by reasoning axis under the baseline prompt, all
+three models; chance is 25\%.}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.72\linewidth,height=\textheight,keepaspectratio,alt={POPE hallucination rate (false-positive rate on scene-absent object probes) by axis; lower is better.}]{../results/analysis/hallucination_by_category.png}
+\caption{POPE hallucination rate (false-positive rate on scene-absent
+object probes) by axis; lower is better.}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.98\linewidth,height=\textheight,keepaspectratio,alt={Per-axis landscape of all four metrics for each model (baseline prompt).}]{../results/analysis/metrics_heatmap.png}
+\caption{Per-axis landscape of all four metrics for each model (baseline
+prompt).}
+\end{figure}
+
+\subsection{6.1 Per-subcategory
+accuracy}\label{per-subcategory-accuracy}
+
+Table 3 reports baseline accuracy per subcategory for all three models
+(figure \texttt{accuracy\_by\_subcategory.png}). We stress that each
+cell contains only N = 6--7 items, so these values are indicative rather
+than statistically tight.
+
+\textbf{Table 3. Baseline accuracy by subcategory (N = 6--7 per cell).}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Subcategory & Qwen2-VL-7B & Qwen3-VL-30B-A3B & GPT-4o \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+relative\_position & 86\% & 71\% & 71\% \\
+lane\_occupancy & 14\% & 14\% & 29\% \\
+distance\_ordering & 33\% & 17\% & 67\% \\
+event\_ordering & 43\% & 29\% & 43\% \\
+action\_prediction & 57\% & 57\% & 57\% \\
+traffic\_light\_transition & 17\% & 17\% & 50\% \\
+depth\_ordering & 86\% & 43\% & 29\% \\
+occlusion\_resolution & 0\% & 100\% & 100\% \\
+ego\_motion & 17\% & 50\% & 50\% \\
+\end{longtable}
+}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.98\linewidth,height=\textheight,keepaspectratio,alt={Baseline accuracy by subcategory (N = 6-7 items per cell), all three models.}]{../results/analysis/accuracy_by_subcategory.png}
+\caption{Baseline accuracy by subcategory (N = 6-7 items per cell), all
+three models.}
+\end{figure}
+
+\subsection{6.2 Slice analysis}\label{slice-analysis}
+
+Table 4 reports accuracy slices as baseline → grounded for all three
+models; the per-condition comparison is visualized in
+\texttt{remedy\_baseline\_vs\_grounded.png}. The baseline-prompt
+accuracy underlying the left of each cell is plotted by difficulty
+(\texttt{accuracy\_by\_difficulty.png}), input type
+(\texttt{accuracy\_by\_input\_type.png}), and scene type
+(\texttt{accuracy\_by\_scene\_type.png}).
+
+\begin{figure}
+\centering
+\includegraphics[width=0.82\linewidth,height=\textheight,keepaspectratio,alt={The grounded-prompt remedy (baseline to grounded) per model and axis; faint bars are baseline, the solid overlay and arrow mark the grounded result.}]{../results/analysis/remedy_baseline_vs_grounded.png}
+\caption{The grounded-prompt remedy (baseline to grounded) per model and
+axis; faint bars are baseline, the solid overlay and arrow mark the
+grounded result.}
+\end{figure}
+
+\begin{figure}
+\centering
+\includegraphics[width=0.72\linewidth,height=\textheight,keepaspectratio,alt={Baseline accuracy by difficulty for all three models.}]{../results/analysis/accuracy_by_difficulty.png}
+\caption{Baseline accuracy by difficulty for all three models.}
+\end{figure}
+
+\textbf{Table 4. Accuracy by slice (baseline → grounded).}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}llll@{}}
+\toprule\noalign{}
+Slice & Qwen2-VL-7B & Qwen3-VL-30B-A3B & GPT-4o \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+night & 39\% → 61\% & 56\% → 44\% & 56\% → 44\% \\
+urban & 40\% → 45\% & 40\% → 55\% & 55\% → 44\% \\
+multi-frame & 35\% → 46\% & 38\% → 42\% & 50\% → 48\% \\
+single-frame & 44\% → 53\% & 50\% → 59\% & 59\% → 41\% \\
+easy & 75\% → 88\% & 38\% → 50\% & 25\% → 12\% \\
+medium & 43\% → 43\% & 30\% → 43\% & 48\% → 39\% \\
+hard & 28\% → 45\% & 59\% → 59\% & 69\% → 57\% \\
+\end{longtable}
+}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{7. Analysis \& Discussion}\label{analysis-discussion}
+
+\textbf{Finding 1: Even on a clean, GT-grounded benchmark, all three
+VLMs are far from competent.} Baseline overall accuracy is 40.0\%
+(Qwen2-VL-7B), 45.0\% (Qwen3-VL-30B), and 55.0\% (GPT-4o) --- well above
+the 25\% chance floor, but the best model is correct only 55\% of the
+time, far below usable competence. Because AD-VQA60's gold answers are
+derived from 3D annotations and verified against frames, this gap cannot
+be attributed to noisy labels: driving spatial/temporal/3D reasoning is
+genuinely unsolved even for a leading closed model.
+
+\textbf{Finding 2: Capability is axis-dependent --- no single model
+dominates.} In aggregate the closed model leads (GPT-4o 55\%
+\textgreater{} Qwen3-VL 45\% \textgreater{} Qwen2-VL 40\% at baseline;
+no pairwise model gap reaches significance at N = 60, §7.6), but the
+ranking \emph{flips by axis}. Qwen3-VL-30B is the best 3D reasoner
+(65\%, driven by occlusion\_resolution at 100\% and ego\_motion at
+50\%). GPT-4o leads on distance\_ordering (67\%),
+traffic\_light\_transition (50\%), and occlusion\_resolution (100\%),
+yet is the \emph{weakest} of the three on depth\_ordering (29\%).
+Conversely Qwen2-VL-7B --- the smallest, oldest model --- is
+unexpectedly the strongest on depth\_ordering (86\%). No single model
+dominates across the board; a scalar leaderboard would hide these
+genuine capability trade-offs.
+
+\textbf{Finding 3: Lane-occupancy reasoning is a shared failure for all
+three models.} lane\_occupancy sits at or near chance for every model
+(14\% / 14\% / 29\%): egocentric adjacent-lane assignment --- a core
+driving competency --- is unsolved regardless of model scale or being
+closed-source. traffic\_light\_transition is similarly near-chance for
+both open models (17\% / 17\%), though GPT-4o reaches 50\% on it, making
+it the one shared-weak axis that the closed model partially escapes.
+
+\textbf{Finding 4: The failure is in grounded reasoning, not object
+recognition.} The gpt-4o-mini judge finds faithfulness only
+\emph{moderate} (0.46--0.71 across models and prompts), and the
+qualitative transcripts in \texttt{error\_analysis.md} show the models
+usually \emph{perceive} the right objects but \emph{misjudge the
+relations among them}. In a distance-ordering case (S018, gold B,
+Qwen2-VL predicts A) the model correctly identifies a white van, a black
+car, and a white truck but assigns the wrong near→far order. In an
+occlusion case (D012, gold D, predicted B) it correctly sees the van and
+the silver car but reverses the depth relationship, claiming the
+occluded vehicle is in front. In an event-ordering case (T004, gold D,
+predicted A) it tracks the white van across frames but misreads its
+lateral motion as a lane change. The same pattern appears for Qwen3-VL
+on distance\_ordering (S016, S018), where it correctly enumerates the
+vehicles before producing the wrong order. Strikingly, Qwen3-VL-30B has
+the \emph{lowest} faithfulness (0.46) yet the \emph{highest} consistency
+(0.94): its reasoning is fluent and internally coherent --- the stated
+chain supports the chosen answer --- but is poorly grounded in the
+actual scene, the worst combination for a safety-critical system. The
+bottleneck is grounded spatial reasoning, not recognition.
+
+\textbf{Finding 5 (headline): The grounded-prompt remedy is not
+universal --- it helps the open models but hurts the strong closed one.}
+Forcing explicit perceptual enumeration before reasoning improves
+overall accuracy by \textbf{+10.0} points for Qwen2-VL-7B (40.0\% →
+50.0\%) and \textbf{+6.7} points for Qwen3-VL-30B (45.0\% → 51.7\%),
+with the largest gains for the weaker model on its hardest slices
+(Qwen2-VL +17 on hard, 28\% → 45\%; +22 on night, 39\% → 61\%). But the
+same prompt \emph{hurts} GPT-4o: overall accuracy drops \textbf{−10.9}
+points (55.0\% → 44.1\%), and it degrades across most slices ---
+single-frame 59\% → 41\%, urban 55\% → 44\%, easy 25\% → 12\%. The
+interpretation is that explicit perceptual enumeration corrects errors
+that stem from \emph{ungrounded, language-prior reasoning} --- exactly
+the open models' failure mode --- but for a model that is already
+well-grounded, the extra structure is distracting and over-constraining,
+pulling it off correct answers it would otherwise reach. Notably,
+grounding \emph{does} raise judge-faithfulness for Qwen2-VL (0.56 →
+0.71) and GPT-4o (0.61 → 0.68) even where it does not help (or hurts)
+accuracy, so the prompt does make the reasoning more grounded --- it
+simply does not translate into more correct answers for the strong
+model. Paired significance tests (§7.6) temper this picture: the GPT-4o
+degradation is statistically robust (its 95\% bootstrap CI on the drop
+excludes zero), whereas the two open-model gains are directional trends
+that do not individually reach significance at N = 60. The remedy is
+therefore best understood as a targeted fix for weak, ungrounded
+reasoners, not a universal accuracy lever.
+
+\subsection{7.6 Statistical
+significance}\label{statistical-significance}
+
+All claims in this section are checked with paired, distribution-light
+tests computed from the per-item predictions by
+\texttt{scripts/significance.py} --- exact McNemar for paired binary
+comparisons, a 10,000-resample percentile bootstrap for accuracy and
+paired-difference 95\% CIs, and an exact one-sided binomial test against
+the 25\% chance floor (full tables in
+\texttt{results/analysis/significance.md}). Two results are
+statistically firm. First, \textbf{every model--prompt condition is
+significantly above chance} (p ≤ 0.0075, all surviving a Bonferroni
+correction for the six tests), confirming the models genuinely engage
+the benchmark even while remaining far from competent (Finding 1).
+Second, of the three grounded-prompt effects (Finding 5) \textbf{only
+the GPT-4o degradation is individually defensible}: its paired accuracy
+drop has a 95\% bootstrap CI of {[}−21.7, −1.7{]} points that excludes
+zero, with a borderline exact McNemar p = 0.065 (discordant 9/2). The
+two open-model \emph{gains} are directionally consistent but
+\textbf{not} individually significant at N = 60 --- Qwen2-VL +10.0 pt
+(McNemar p = 0.109, CI {[}0.0, +20.0{]}) and Qwen3-VL +6.7 pt (p =
+0.388, CI {[}−5.0, +18.3{]}) --- and no per-axis remedy effect reaches
+significance (all p ≥ 0.125). Third, \textbf{no pairwise model
+difference is significant} (at baseline, GPT-4o vs Qwen3-VL p = 0.18,
+GPT-4o vs Qwen2-VL p = 0.16, Qwen3-VL vs Qwen2-VL p = 0.70): the
+40/45/55\% aggregate ordering is within sampling noise, which
+\emph{supports} the ``no single model dominates'' reading (Finding 2)
+while cautioning against treating that order as a real capability
+ranking. We therefore present the open-model remedy gains and the
+cross-model ranking as \textbf{suggestive trends}, and the above-chance
+(but far-from-competent) result and the GPT-4o degradation as
+\textbf{statistically supported}. (Tests use a strict
+empty-prediction-is-incorrect convention with denominator 60, so
+GPT-4o/grounded is 43.3\% here versus the scored-only 44.1\% in Table 2
+and the drop is −11.7 vs −10.9 pt; conclusions are identical under
+either convention.)
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{8. Limitations}\label{limitations}
+
+Several limitations qualify our conclusions. \textbf{Sample size:}
+AD-VQA60 has 60 items with only 6--7 per subcategory, so per-subcategory
+and per-slice numbers (Tables 3--4) are indicative, not statistically
+tight, and dramatic cell values (e.g., 0\% vs 100\% on occlusion)
+reflect a handful of items. Formal paired tests (§7.6) bear this out:
+only the above-chance result and the GPT-4o remedy degradation reach
+significance, while the open-model remedy gains and every cross-model
+difference do not. \textbf{Sensor scope:} we use CAM\_FRONT only,
+ignoring the surround-view and LiDAR signals available in nuScenes that
+a deployed system would use. \textbf{LLM-judge metrics:} faithfulness
+and consistency are scored by a \emph{small} judge (gpt-4o-mini) rather
+than a human or a large frontier judge, so these two metrics should be
+read as moderate-fidelity proxies; only accuracy and hallucination are
+exact. \textbf{Verifier is itself a VLM:} the visual verification pass
+(answerability, visible elements, traffic-light state) relies on a
+vision model, so the 6 traffic-light gold labels and the faithfulness
+reference lists inherit that model's error.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{9. Conclusion \& Future Work}\label{conclusion-future-work}
+
+We presented \textbf{AD-VQA60}, a 60-item driving QA benchmark whose
+gold answers are derived from nuScenes 3D ground truth and verified
+against the real frames, and showed that this grounded construction is
+not a formality: an ungrounded draft had 41\% of its hallucination
+probes contradicting ground truth, which the rebuild eliminated
+entirely. On the clean benchmark, three VLMs --- two open and one
+leading closed model --- all remain far from competent (40--55\%
+baseline vs 25\% chance). Capability is axis-dependent rather than
+monotone in scale or recency: GPT-4o leads in aggregate but the per-axis
+ranking flips (Qwen3-VL best at 3D, Qwen2-VL best at depth ordering,
+GPT-4o best at distance ordering and traffic lights), so a scalar
+leaderboard hides real trade-offs. Lane-occupancy reasoning fails at or
+near chance for all three, and the dominant failure mode is misjudged
+spatial relations rather than missed objects --- with Qwen3-VL
+exhibiting fluent, self-consistent reasoning that is nonetheless poorly
+grounded (lowest faithfulness, highest consistency). Our headline result
+is that the grounded-prompt remedy is \emph{not universal}: it helps the
+two open models (+10.0 / +6.7), largest on the weaker model's hard and
+night slices, but hurts the already-grounded GPT-4o (−10.9), so explicit
+perceptual enumeration is a targeted fix for ungrounded reasoners rather
+than a general-purpose accuracy lever.
+
+Future work includes: adding more model families and decoding settings;
+replacing the small gpt-4o-mini faithfulness/consistency judge with a
+human or large frontier judge; scaling AD-VQA60 well beyond 60 items
+(and beyond 6--7 per subcategory) to obtain tight per-subcategory
+confidence intervals; incorporating surround-view and LiDAR signals; and
+extending the grounded-prompt remedy into a structured two-stage
+perceive-then-reason pipeline with an external detector to remove the
+VLM-verifier dependency.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{References}\label{references}
+
+\begin{itemize}
+\tightlist
+\item
+  H. Caesar, V. Bankiti, A. H. Lang, et al.~\emph{nuScenes: A Multimodal
+  Dataset for Autonomous Driving.} CVPR, 2020.
+\item
+  A. Kamath, J. Hessel, K.-W. Chang. \emph{What's ``up'' with
+  vision-language models? Investigating their struggle with spatial
+  reasoning.} EMNLP, 2023.
+\item
+  Y. Li, Y. Du, K. Zhou, et al.~\emph{Evaluating Object Hallucination in
+  Large Vision-Language Models (POPE).} EMNLP, 2023.
+\item
+  S. Tong, Z. Liu, Y. Zhai, et al.~\emph{Eyes Wide Shut? Exploring the
+  Visual Shortcomings of Multimodal LLMs.} CVPR, 2024.
+\item
+  P. Wang, S. Bai, S. Tan, et al.~\emph{Qwen2-VL: Enhancing
+  Vision-Language Model's Perception of the World at Any Resolution.}
+  2024.
+\item
+  S. Xie, L. Kong, et al.~\emph{DriveBench: Are VLMs Ready for
+  Autonomous Driving? An Empirical Study from the Reliability, Data, and
+  Metric Perspectives.} ICCV, 2025.
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Appendix A: Reproducibility and
+Implementation}\label{appendix-a-reproducibility-and-implementation}
+
+The benchmark and evaluation are produced by a deterministic script
+pipeline; this appendix maps each stage to its script and records the
+exact thresholds so the results can be regenerated (a condensed version
+of the developer notes in \texttt{METHODOLOGY\_NOTES.md}).
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Stage
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Script
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Output
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Image setup (symlink CAM\_FRONT keyframes) & \texttt{setup\_nuscenes.py}
+&
+\texttt{data/images/nuscenes/\textless{}scene\textgreater{}/CAM\_FRONT/frame\_NNNN.jpg} \\
+Ground-truth extraction (per-frame ego-frame records) &
+\texttt{nuscenes\_grounding.py} &
+\texttt{data/grounding/scene\_annotations*.json} \\
+GT-derived question generation & \texttt{build\_specs.py} &
+\texttt{data/grounding/item\_specs.json} \\
+Visual verification (60 per-item vision agents) & agent workflow &
+answerability, \texttt{visible\_elements}, traffic-light state \\
+Assembly & \texttt{assemble\_dataset.py} & \texttt{data/dataset.json} \\
+Validation & \texttt{validate\_dataset.py} & balance / provenance /
+0-contradiction checks \\
+Evaluation (3 models x 2 prompts) & \texttt{run\_evaluation.py} &
+\texttt{results/\textless{}model\textgreater{}/\textless{}prompt\textgreater{}/raw\_results.json} \\
+Offline metric recompute & \texttt{recompute\_metrics.py} &
+\texttt{metrics\_summary.json}, \texttt{per\_entry\_metrics.json} \\
+Figures and tables & \texttt{analyze\_results.py} &
+\texttt{results/analysis/*.png}, \texttt{results\_table.tex} \\
+Significance tests & \texttt{significance.py} &
+\texttt{results/analysis/significance.\{json,md\}} \\
+\end{longtable}
+}
+
+\textbf{Decision thresholds.} relative\_position uses the sign of the
+nearest vehicle's projected image x-position; lane\_occupancy uses
+lateral-offset bands \textbar y\textbar{} ∈ {[}1.8, 5.6{]} m restricted
+to close, clearly visible vehicles; depth/distance ordering uses
+Euclidean range with referents required visible (close, non-tiny 2D
+box); occlusion\_resolution fires when a far, low-visibility vehicle's
+2D box is \textgreater60\% contained behind a closer, larger one;
+ego\_motion maps ego speed/yaw-rate bands to stationary / straight /
+braking / turning; event\_ordering and action\_prediction track the lead
+vehicle (nearest, prominent) across three keyframes \textasciitilde1 s
+apart. Options are shuffled to an exact 15/15/15/15 A/B/C/D gold
+balance; night items are promoted to \emph{hard}.
+
+\textbf{Validation result.} 60 items, 20/20/20 across axes
+(subcategories 7/7/6), 18 night / 42 urban, gold A/B/C/D = 17/15/15/13,
+all images present, \texttt{visual\_elements} on every item, and 0
+POPE/ground-truth contradictions (versus 55 of 135 in the ungrounded
+draft). Gold provenance: 54 items from nuScenes 3D ground truth, 6
+traffic-lights read from frames.
+
+\textbf{Hardware and cost.} The two open models run locally on a single
+RTX PRO 6000 (Blackwell) with greedy decoding; the Qwen3-VL MoE requires
+the ``eager'' experts kernel because the optimized grouped-matmul kernel
+needs CUDA compute capability 9.0. GPT-4o is queried via the OpenAI API
+(\texttt{gpt-4o}) at temperature 0 with high image detail; the full API
+run cost approximately \$1.90.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\section{Appendix B: Statistical Significance
+Tables}\label{appendix-b-statistical-significance-tables}
+
+Full output of \texttt{significance.py} (10,000 bootstrap resamples,
+seed 12345; exact McNemar; exact one-sided binomial against the 25\%
+chance floor; strict convention where an unparseable answer counts as
+incorrect, denominator 60). Summarized in Section 7.6.
+
+\textbf{B.1 --- Accuracy vs.~chance (25\%).}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lllll@{}}
+\toprule\noalign{}
+Model & Prompt & Acc & 95\% CI & p vs chance \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Qwen2-VL-7B & baseline & 40.0\% & {[}28.3, 53.3{]} & 0.0075 \\
+Qwen2-VL-7B & grounded & 50.0\% & {[}38.3, 63.3{]} & \textless0.001 \\
+Qwen3-VL-30B & baseline & 45.0\% & {[}31.7, 58.3{]} & \textless0.001 \\
+Qwen3-VL-30B & grounded & 51.7\% & {[}38.3, 65.0{]} & \textless0.001 \\
+GPT-4o & baseline & 55.0\% & {[}41.7, 66.7{]} & \textless0.001 \\
+GPT-4o & grounded & 43.3\% & {[}31.7, 55.0{]} & 0.0015 \\
+\end{longtable}
+}
+
+\textbf{B.2 --- Grounded-prompt remedy (paired, baseline → grounded).}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lllll@{}}
+\toprule\noalign{}
+Model & Δ & 95\% CI on Δ & McNemar b/c & p \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Qwen2-VL-7B & +10.0 pt & {[}0.0, +20.0{]} & 2/8 & 0.109 \\
+Qwen3-VL-30B & +6.7 pt & {[}−5.0, +18.3{]} & 4/8 & 0.388 \\
+GPT-4o & −11.7 pt & {[}−21.7, −1.7{]} & 9/2 & 0.065 \\
+\end{longtable}
+}
+
+\textbf{B.3 --- Pairwise model comparison (exact McNemar, paired by
+item).}
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lll@{}}
+\toprule\noalign{}
+Prompt & Comparison & p \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+baseline & Qwen2-VL vs Qwen3-VL & 0.701 \\
+baseline & Qwen2-VL vs GPT-4o & 0.163 \\
+baseline & Qwen3-VL vs GPT-4o & 0.180 \\
+grounded & Qwen2-VL vs Qwen3-VL & 1.000 \\
+grounded & Qwen2-VL vs GPT-4o & 0.585 \\
+grounded & Qwen3-VL vs GPT-4o & 0.302 \\
+\end{longtable}
+}
+
+No pairwise model difference reaches significance at N = 60.
+
+\end{document}

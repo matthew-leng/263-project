@@ -117,6 +117,7 @@ class Evaluator:
             "timestamp": datetime.now().isoformat(),
             "num_entries": len(results),
             "num_errors": sum(1 for r in results if r.get("error")),
+            "num_unparseable": sum(1 for r in results if not r.get("error") and not (r.get("predicted_answer") or "").strip()),
             "metrics": {
                 "accuracy": accuracy,
                 "faithfulness": faithfulness,

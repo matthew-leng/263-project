@@ -4,6 +4,7 @@
   "timestamp": "2026-05-29T16:48:39.639315",
   "num_entries": 60,
   "num_errors": 0,
+  "num_unparseable": 0,
   "metrics": {
     "accuracy": {
       "overall": {

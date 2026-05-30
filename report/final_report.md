@@ -145,7 +145,7 @@ types are *urban* vs *night*. A setup script symlinks CAM_FRONT keyframes
 
 For each keyframe, the grounding extractor records, in the ego frame, every
 annotated object's category, instance token, attribute, forward/lateral offset,
-euclidean range, projected 2D box, nuScenes visibility level, and whether it
+Euclidean range, projected 2D box, nuScenes visibility level, and whether it
 falls inside CAM_FRONT; it also computes ego speed and yaw-rate by
 finite-differencing the ego pose. This per-frame record is the authoritative
 signal from which gold answers are computed.
@@ -242,7 +242,7 @@ moderate-fidelity proxies rather than exact measurements.
 with ~3B active per token). The third is **GPT-4o**, a leading closed model, run
 via the OpenAI API (`gpt-4o`) as a proprietary baseline. GPT-4o is decoded greedily
 (temperature 0) with images passed at high detail; the full API run cost
-approximately $1.9.
+approximately \$1.90.
 
 **Prompts.** We use two conditions. The **baseline** prompt is a vanilla
 chain-of-thought that elicits REASONING then ANSWER. The **grounded** prompt (the
@@ -284,6 +284,12 @@ Figure `accuracy_by_category.png` plots accuracy by axis for all three models, a
 `hallucination_by_category.png` shows the per-axis hallucination breakdown. The
 overall metric landscape is summarized in `metrics_heatmap.png`.
 
+![MCQ accuracy by reasoning axis under the baseline prompt, all three models; chance is 25%.](../results/analysis/accuracy_by_category.png){width=72%}
+
+![POPE hallucination rate (false-positive rate on scene-absent object probes) by axis; lower is better.](../results/analysis/hallucination_by_category.png){width=72%}
+
+![Per-axis landscape of all four metrics for each model (baseline prompt).](../results/analysis/metrics_heatmap.png){width=98%}
+
 ### 6.1 Per-subcategory accuracy
 
 Table 3 reports baseline accuracy per subcategory for all three models (figure
@@ -304,10 +310,19 @@ items, so these values are indicative rather than statistically tight.
 | occlusion_resolution | 0% | 100% | 100% |
 | ego_motion | 17% | 50% | 50% |
 
+![Baseline accuracy by subcategory (N = 6-7 items per cell), all three models.](../results/analysis/accuracy_by_subcategory.png){width=98%}
+
 ### 6.2 Slice analysis
 
 Table 4 reports accuracy slices as baseline → grounded for all three models; the
-per-condition comparison is visualized in `remedy_baseline_vs_grounded.png`.
+per-condition comparison is visualized in `remedy_baseline_vs_grounded.png`. The
+baseline-prompt accuracy underlying the left of each cell is plotted by difficulty
+(`accuracy_by_difficulty.png`), input type (`accuracy_by_input_type.png`), and scene
+type (`accuracy_by_scene_type.png`).
+
+![The grounded-prompt remedy (baseline to grounded) per model and axis; faint bars are baseline, the solid overlay and arrow mark the grounded result.](../results/analysis/remedy_baseline_vs_grounded.png){width=82%}
+
+![Baseline accuracy by difficulty for all three models.](../results/analysis/accuracy_by_difficulty.png){width=72%}
 
 **Table 4. Accuracy by slice (baseline → grounded).**
 
@@ -335,7 +350,8 @@ is genuinely unsolved even for a leading closed model.
 
 **Finding 2: Capability is axis-dependent — no single model dominates.** In
 aggregate the closed model leads (GPT-4o 55% > Qwen3-VL 45% > Qwen2-VL 40% at
-baseline), but the ranking *flips by axis*. Qwen3-VL-30B is the best 3D reasoner
+baseline; no pairwise model gap reaches significance at N = 60, §7.6), but the
+ranking *flips by axis*. Qwen3-VL-30B is the best 3D reasoner
 (65%, driven by occlusion_resolution at 100% and ego_motion at 50%). GPT-4o leads on
 distance_ordering (67%), traffic_light_transition (50%), and occlusion_resolution
 (100%), yet is the *weakest* of the three on depth_ordering (29%). Conversely
@@ -383,8 +399,38 @@ over-constraining, pulling it off correct answers it would otherwise reach. Nota
 grounding *does* raise judge-faithfulness for Qwen2-VL (0.56 → 0.71) and GPT-4o
 (0.61 → 0.68) even where it does not help (or hurts) accuracy, so the prompt does
 make the reasoning more grounded — it simply does not translate into more correct
-answers for the strong model. The remedy is therefore best understood as a targeted
+answers for the strong model. Paired significance tests (§7.6) temper this picture: the
+GPT-4o degradation is statistically robust (its 95% bootstrap CI on the drop excludes
+zero), whereas the two open-model gains are directional trends that do not individually
+reach significance at N = 60. The remedy is therefore best understood as a targeted
 fix for weak, ungrounded reasoners, not a universal accuracy lever.
+
+### 7.6 Statistical significance
+
+All claims in this section are checked with paired, distribution-light tests computed
+from the per-item predictions by `scripts/significance.py` — exact McNemar for paired
+binary comparisons, a 10,000-resample percentile bootstrap for accuracy and
+paired-difference 95% CIs, and an exact one-sided binomial test against the 25% chance
+floor (full tables in `results/analysis/significance.md`). Two results are statistically
+firm. First, **every model–prompt condition is significantly above chance** (p ≤ 0.0075,
+all surviving a Bonferroni correction for the six tests), confirming the models genuinely
+engage the benchmark even while remaining far from competent (Finding 1). Second, of the
+three grounded-prompt effects (Finding 5) **only the GPT-4o degradation is individually
+defensible**: its paired accuracy drop has a 95% bootstrap CI of [−21.7, −1.7] points that
+excludes zero, with a borderline exact McNemar p = 0.065 (discordant 9/2). The two
+open-model *gains* are directionally consistent but **not** individually significant at
+N = 60 — Qwen2-VL +10.0 pt (McNemar p = 0.109, CI [0.0, +20.0]) and Qwen3-VL +6.7 pt
+(p = 0.388, CI [−5.0, +18.3]) — and no per-axis remedy effect reaches significance
+(all p ≥ 0.125). Third, **no pairwise model difference is significant** (at baseline,
+GPT-4o vs Qwen3-VL p = 0.18, GPT-4o vs Qwen2-VL p = 0.16, Qwen3-VL vs Qwen2-VL p = 0.70):
+the 40/45/55% aggregate ordering is within sampling noise, which *supports* the
+"no single model dominates" reading (Finding 2) while cautioning against treating that
+order as a real capability ranking. We therefore present the open-model remedy gains and
+the cross-model ranking as **suggestive trends**, and the above-chance (but
+far-from-competent) result and the GPT-4o degradation as **statistically supported**.
+(Tests use a strict empty-prediction-is-incorrect convention with denominator 60, so
+GPT-4o/grounded is 43.3% here versus the scored-only 44.1% in Table 2 and the drop is
+−11.7 vs −10.9 pt; conclusions are identical under either convention.)
 
 ---
 
@@ -393,7 +439,9 @@ fix for weak, ungrounded reasoners, not a universal accuracy lever.
 Several limitations qualify our conclusions. **Sample size:** AD-VQA60 has 60
 items with only 6–7 per subcategory, so per-subcategory and per-slice numbers
 (Tables 3–4) are indicative, not statistically tight, and dramatic cell values
-(e.g., 0% vs 100% on occlusion) reflect a handful of items. **Sensor scope:** we
+(e.g., 0% vs 100% on occlusion) reflect a handful of items. Formal paired tests (§7.6)
+bear this out: only the above-chance result and the GPT-4o remedy degradation reach
+significance, while the open-model remedy gains and every cross-model difference do not. **Sensor scope:** we
 use CAM_FRONT only, ignoring the surround-view and LiDAR signals available in
 nuScenes that a deployed system would use. **LLM-judge metrics:** faithfulness and
 consistency are scored by a *small* judge (gpt-4o-mini) rather than a human or a
@@ -449,3 +497,86 @@ dependency.
   Perception of the World at Any Resolution.* 2024.
 - S. Xie, L. Kong, et al. *DriveBench: Are VLMs Ready for Autonomous Driving?
   An Empirical Study from the Reliability, Data, and Metric Perspectives.* ICCV, 2025.
+
+---
+
+## Appendix A: Reproducibility and Implementation
+
+The benchmark and evaluation are produced by a deterministic script pipeline; this
+appendix maps each stage to its script and records the exact thresholds so the results
+can be regenerated (a condensed version of the developer notes in `METHODOLOGY_NOTES.md`).
+
+| Stage | Script | Output |
+|---|---|---|
+| Image setup (symlink CAM_FRONT keyframes) | `setup_nuscenes.py` | `data/images/nuscenes/<scene>/CAM_FRONT/frame_NNNN.jpg` |
+| Ground-truth extraction (per-frame ego-frame records) | `nuscenes_grounding.py` | `data/grounding/scene_annotations*.json` |
+| GT-derived question generation | `build_specs.py` | `data/grounding/item_specs.json` |
+| Visual verification (60 per-item vision agents) | agent workflow | answerability, `visible_elements`, traffic-light state |
+| Assembly | `assemble_dataset.py` | `data/dataset.json` |
+| Validation | `validate_dataset.py` | balance / provenance / 0-contradiction checks |
+| Evaluation (3 models x 2 prompts) | `run_evaluation.py` | `results/<model>/<prompt>/raw_results.json` |
+| Offline metric recompute | `recompute_metrics.py` | `metrics_summary.json`, `per_entry_metrics.json` |
+| Figures and tables | `analyze_results.py` | `results/analysis/*.png`, `results_table.tex` |
+| Significance tests | `significance.py` | `results/analysis/significance.{json,md}` |
+
+**Decision thresholds.** relative_position uses the sign of the nearest vehicle's
+projected image x-position; lane_occupancy uses lateral-offset bands |y| ∈ [1.8, 5.6] m
+restricted to close, clearly visible vehicles; depth/distance ordering uses Euclidean
+range with referents required visible (close, non-tiny 2D box); occlusion_resolution
+fires when a far, low-visibility vehicle's 2D box is >60% contained behind a closer,
+larger one; ego_motion maps ego speed/yaw-rate bands to stationary / straight / braking /
+turning; event_ordering and action_prediction track the lead vehicle (nearest, prominent)
+across three keyframes ~1 s apart. Options are shuffled to an exact 15/15/15/15 A/B/C/D
+gold balance; night items are promoted to *hard*.
+
+**Validation result.** 60 items, 20/20/20 across axes (subcategories 7/7/6),
+18 night / 42 urban, gold A/B/C/D = 17/15/15/13, all images present, `visual_elements`
+on every item, and 0 POPE/ground-truth contradictions (versus 55 of 135 in the ungrounded
+draft). Gold provenance: 54 items from nuScenes 3D ground truth, 6 traffic-lights read
+from frames.
+
+**Hardware and cost.** The two open models run locally on a single RTX PRO 6000 (Blackwell)
+with greedy decoding; the Qwen3-VL MoE requires the "eager" experts kernel because the
+optimized grouped-matmul kernel needs CUDA compute capability 9.0. GPT-4o is queried via
+the OpenAI API (`gpt-4o`) at temperature 0 with high image detail; the full API run cost
+approximately \$1.90.
+
+---
+
+## Appendix B: Statistical Significance Tables
+
+Full output of `significance.py` (10,000 bootstrap resamples, seed 12345; exact McNemar;
+exact one-sided binomial against the 25% chance floor; strict convention where an
+unparseable answer counts as incorrect, denominator 60). Summarized in Section 7.6.
+
+**B.1 — Accuracy vs. chance (25%).**
+
+| Model | Prompt | Acc | 95% CI | p vs chance |
+|---|---|---|---|---|
+| Qwen2-VL-7B | baseline | 40.0% | [28.3, 53.3] | 0.0075 |
+| Qwen2-VL-7B | grounded | 50.0% | [38.3, 63.3] | <0.001 |
+| Qwen3-VL-30B | baseline | 45.0% | [31.7, 58.3] | <0.001 |
+| Qwen3-VL-30B | grounded | 51.7% | [38.3, 65.0] | <0.001 |
+| GPT-4o | baseline | 55.0% | [41.7, 66.7] | <0.001 |
+| GPT-4o | grounded | 43.3% | [31.7, 55.0] | 0.0015 |
+
+**B.2 — Grounded-prompt remedy (paired, baseline → grounded).**
+
+| Model | Δ | 95% CI on Δ | McNemar b/c | p |
+|---|---|---|---|---|
+| Qwen2-VL-7B | +10.0 pt | [0.0, +20.0] | 2/8 | 0.109 |
+| Qwen3-VL-30B | +6.7 pt | [−5.0, +18.3] | 4/8 | 0.388 |
+| GPT-4o | −11.7 pt | [−21.7, −1.7] | 9/2 | 0.065 |
+
+**B.3 — Pairwise model comparison (exact McNemar, paired by item).**
+
+| Prompt | Comparison | p |
+|---|---|---|
+| baseline | Qwen2-VL vs Qwen3-VL | 0.701 |
+| baseline | Qwen2-VL vs GPT-4o | 0.163 |
+| baseline | Qwen3-VL vs GPT-4o | 0.180 |
+| grounded | Qwen2-VL vs Qwen3-VL | 1.000 |
+| grounded | Qwen2-VL vs GPT-4o | 0.585 |
+| grounded | Qwen3-VL vs GPT-4o | 0.302 |
+
+No pairwise model difference reaches significance at N = 60.

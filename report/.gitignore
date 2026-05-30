@@ -1,0 +1,9 @@
+# LaTeX build intermediates (the .tex and .pdf are committed; these are not)
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.xdv
+*.out
+*.toc
+*.synctex.gz

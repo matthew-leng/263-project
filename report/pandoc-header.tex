@@ -1,0 +1,29 @@
+% Extra LaTeX preamble for the pandoc->xelatex build of final_report.md
+\usepackage{grffile}      % tolerate underscores/dots in image filenames
+\usepackage{booktabs}
+\usepackage{float}
+
+% pandoc >=3 emits \includegraphics[alt=...]; graphicx has no 'alt' key -> define a no-op.
+\makeatletter
+\@ifundefined{KV@Gin@alt}{\define@key{Gin}{alt}{}}{}
+\makeatother
+
+% Let long monospace identifiers (e.g. file_names.png) break at underscores, and give
+% TeX extra slack so prose lines mentioning them don't overflow the margin.
+\setlength{\emergencystretch}{3em}
+\DeclareRobustCommand{\_}{\textunderscore\allowbreak}
+
+% Map the few Unicode math glyphs used in the prose so any engine renders them.
+\usepackage{newunicodechar}
+\newunicodechar{→}{\ensuremath{\rightarrow}}
+\newunicodechar{≈}{\ensuremath{\approx}}
+\newunicodechar{≤}{\ensuremath{\leq}}
+\newunicodechar{≥}{\ensuremath{\geq}}
+\newunicodechar{−}{\ensuremath{-}}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{∈}{\ensuremath{\in}}
+\newunicodechar{∼}{\ensuremath{\sim}}
+\newunicodechar{≠}{\ensuremath{\neq}}
+
+% Headings already carry their own numbers (1., 3.1, ...), so disable LaTeX numbering.
+\setcounter{secnumdepth}{0}
