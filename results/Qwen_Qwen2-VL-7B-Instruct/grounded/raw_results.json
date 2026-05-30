@@ -1,0 +1,2625 @@
+[
+  {
+    "id": "S001",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The ego vehicle is in the center of the image.\n- There is a vehicle directly ahead of the ego vehicle, roughly centered.\n- There are no vehicles to the left or right of the ego vehicle in the immediate vicinity.\n\nANSWER: A",
+    "reasoning": "- The ego vehicle is in the center of the image.\n- There is a vehicle directly ahead of the ego vehicle, roughly centered.\n- There are no vehicles to the left or right of the ego vehicle in the immediate vicinity.",
+    "predicted_answer": "A",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Red sedan vehicle directly ahead centered in lane",
+      "White lane markings",
+      "Yellow and white guardrail on left side",
+      "Multiple headlights of distant vehicles",
+      "Dark vegetation and trees along left edge",
+      "Street lighting",
+      "Wet asphalt road surface",
+      "Multiple highway lanes with traffic"
+    ]
+  },
+  {
+    "id": "S002",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: The image shows a nighttime driving scene with several vehicles on the road. The nearest vehicle ahead of the ego vehicle is directly ahead and roughly centered on the road.\n\nANSWER: B",
+    "reasoning": "The image shows a nighttime driving scene with several vehicles on the road. The nearest vehicle ahead of the ego vehicle is directly ahead and roughly centered on the road.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Red brake lights of vehicle directly ahead",
+      "White headlights of vehicles in distance",
+      "Asphalt highway with white lane markings",
+      "Street lights illuminating the expressway",
+      "Dense vegetation and trees on both sides",
+      "Multiple vehicles visible ahead with varying distances",
+      "Wet road surface",
+      "Guard rail on right side",
+      "Elevated highway overpass structure"
+    ]
+  },
+  {
+    "id": "S003",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The ego vehicle is in the center of the image.\n- There is a vehicle directly ahead of the ego vehicle, centered in the image.\n- There are no vehicles to the left or right of the ego vehicle in the immediate vicinity.\n\nANSWER: C",
+    "reasoning": "- The ego vehicle is in the center of the image.\n- There is a vehicle directly ahead of the ego vehicle, centered in the image.\n- There are no vehicles to the left or right of the ego vehicle in the immediate vicinity.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Gray sedan directly ahead in center lane",
+      "White dashed center lane marking",
+      "White solid edge line markings",
+      "Metal guard rail on left side",
+      "Street light poles with illumination",
+      "Fence and vegetation on road sides",
+      "Urban nighttime setting",
+      "Paved asphalt road surface",
+      "Background street infrastructure and poles",
+      "Dark sky"
+    ]
+  },
+  {
+    "id": "S004",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The ego vehicle is in the center of the image.\n- There is a vehicle directly ahead of the ego vehicle, centered in the image.\n- There are no other vehicles ahead of the ego vehicle.\n\nANSWER: D",
+    "reasoning": "- The ego vehicle is in the center of the image.\n- There is a vehicle directly ahead of the ego vehicle, centered in the image.\n- There are no other vehicles ahead of the ego vehicle.",
+    "predicted_answer": "D",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Reddish-brown vehicle directly ahead",
+      "Street lights overhead",
+      "White center lane marking with forward arrow",
+      "Metal guard rails on both sides",
+      "Pedestrians on left side",
+      "Urban street at night",
+      "Building structures in background",
+      "Dark sky",
+      "Road surface",
+      "Street furniture and signage"
+    ]
+  },
+  {
+    "id": "S005",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: The image shows a nighttime urban scene with multiple vehicles. The nearest vehicle ahead of the ego vehicle is located directly ahead (roughly centered) on the road.\n\nANSWER: A",
+    "reasoning": "The image shows a nighttime urban scene with multiple vehicles. The nearest vehicle ahead of the ego vehicle is located directly ahead (roughly centered) on the road.",
+    "predicted_answer": "A",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "black SUV/truck ahead and right of center",
+      "white van/truck on left side",
+      "dark asphalt multi-lane road",
+      "bright street lamps",
+      "white pedestrian barrier in upper left",
+      "tall urban buildings in background right",
+      "white road lane markings",
+      "night urban scene"
+    ]
+  },
+  {
+    "id": "S006",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: The image shows a nighttime urban scene with a road and a bridge. There is a car on the right side of the image, which is the nearest vehicle ahead of the ego vehicle. The car is positioned to the right and slightly in front of the ego vehicle.\n\nANSWER: B) Ahead and to the right",
+    "reasoning": "The image shows a nighttime urban scene with a road and a bridge. There is a car on the right side of the image, which is the nearest vehicle ahead of the ego vehicle. The car is positioned to the right and slightly in front of the ego vehicle.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark sedan ahead on right side of road",
+      "Multi-lane urban road with white/yellow striped median barrier",
+      "Overhead pedestrian bridge/overpass",
+      "Street lights illuminating scene",
+      "Parked vehicles on left side",
+      "Building complex in background",
+      "Bright vehicle headlights from car ahead",
+      "Nighttime urban setting",
+      "Road lane markings and curbs",
+      "Commercial/industrial structures"
+    ]
+  },
+  {
+    "id": "S007",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: The image shows a street scene with multiple vehicles. The nearest vehicle ahead of the ego vehicle is a black car, which is directly ahead and roughly centered in the lane.\n\nANSWER: B",
+    "reasoning": "The image shows a street scene with multiple vehicles. The nearest vehicle ahead of the ego vehicle is a black car, which is directly ahead and roughly centered in the lane.",
+    "predicted_answer": "B",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "White OKKA Logistics truck on left side (closest vehicle ahead)",
+      "Dark sedan ahead in center-right area",
+      "White van in middle distance",
+      "Red and white traffic/construction barriers on right side",
+      "Highway with white lane markings",
+      "Overhead highway bridge structure on left",
+      "Tall residential buildings in background",
+      "Trees and vegetation in background",
+      "Pedestrians on right sidewalk",
+      "Clear daytime sky with white clouds"
+    ]
+  },
+  {
+    "id": "S008",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- Left lane: No vehicle visible.\n- Center lane: No vehicle visible.\n- Right lane: A vehicle is visible in the right-adjacent lane.\n\nANSWER: B",
+    "reasoning": "- Left lane: No vehicle visible.\n- Center lane: No vehicle visible.\n- Right lane: A vehicle is visible in the right-adjacent lane.",
+    "predicted_answer": "B",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "brown sedan in ego lane ahead-left",
+      "multiple vehicles with bright headlights in right lane",
+      "white dashed lane markings",
+      "yellow-white guard rail on left",
+      "dark vegetation on left side",
+      "wet road surface reflecting lights",
+      "overhead streetlight",
+      "multiple red/white taillights ahead right",
+      "nighttime driving conditions",
+      "expressway/highway setting"
+    ]
+  },
+  {
+    "id": "S009",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- Left lane: No vehicle\n- Center lane: No vehicle\n- Right lane: Vehicle\n\nANSWER: C",
+    "reasoning": "- Left lane: No vehicle\n- Center lane: No vehicle\n- Right lane: Vehicle",
+    "predicted_answer": "C",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark asphalt road/parking surface",
+      "White lane markings and boundaries",
+      "Dark sedan vehicle on the right side",
+      "Dark vehicle in center-left middle distance",
+      "Bright white street lamps",
+      "White metal safety barriers on left",
+      "Urban buildings and structures in background",
+      "Green foliage and trees overhead",
+      "White parking/traffic sign on left",
+      "Nighttime with artificial lighting"
+    ]
+  },
+  {
+    "id": "S010",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- Left lane: No vehicle visible.\n- Center lane: No vehicle visible.\n- Right lane: A vehicle is visible, positioned in the right-adjacent lane.\n\nANSWER: B",
+    "reasoning": "- Left lane: No vehicle visible.\n- Center lane: No vehicle visible.\n- Right lane: A vehicle is visible, positioned in the right-adjacent lane.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "dark-colored vehicle in right-adjacent lane",
+      "white lane markings on asphalt road",
+      "nighttime conditions with street lighting",
+      "multi-lane road structure",
+      "urban buildings and barriers in background",
+      "vegetation and barriers on roadside",
+      "clear unoccupied left-adjacent lane",
+      "overhead street lights",
+      "parked/stationary vehicles on street periphery"
+    ]
+  },
+  {
+    "id": "S011",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- Left lane: There is a vehicle in the left lane, closer to the ego vehicle.\n- Right lane: There is a vehicle in the right lane, further away from the ego vehicle.\n\nANSWER: C",
+    "reasoning": "- Left lane: There is a vehicle in the left lane, closer to the ego vehicle.\n- Right lane: There is a vehicle in the right lane, further away from the ego vehicle.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Brown/tan SUV in left-adjacent lane ahead",
+      "Multiple white vehicles with headlights in distance",
+      "White lane markings dividing roadway",
+      "Yellow-reflective metal guardrail on left",
+      "Nighttime highway scene with overhead street lighting",
+      "Wet asphalt surface",
+      "Multi-lane expressway/freeway",
+      "Dark background with trees",
+      "Road stretching into distance",
+      "Traffic scene with vehicles ahead"
+    ]
+  },
+  {
+    "id": "S012",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- Left lane: There is a vehicle in the left-adjacent lane.\n- Right lane: There is no vehicle in the right-adjacent lane.\n\nANSWER: B",
+    "reasoning": "- Left lane: There is a vehicle in the left-adjacent lane.\n- Right lane: There is no vehicle in the right-adjacent lane.",
+    "predicted_answer": "B",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "red/burgundy sedan in front center",
+      "white vehicle on left side",
+      "Holland Road Shopping Centre building",
+      "street lighting poles",
+      "traffic signal on left",
+      "lane markings on asphalt",
+      "nighttime urban environment",
+      "shopping center storefront with lit windows",
+      "parked vehicles on street perimeter",
+      "clear road surface"
+    ]
+  },
+  {
+    "id": "S013",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- Left lane: There is a vehicle in the left-adjacent lane.\n- Right lane: There is no vehicle in the right-adjacent lane.\n\nANSWER: D",
+    "reasoning": "- Left lane: There is a vehicle in the left-adjacent lane.\n- Right lane: There is no vehicle in the right-adjacent lane.",
+    "predicted_answer": "D",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "White/silver SUV in center",
+      "Dark vehicle on right side",
+      "Dark vehicle on left near shopping center",
+      "Street lights",
+      "Holland Road Shopping Centre storefront",
+      "Wet pavement/recent rain",
+      "Traffic signals with red and blue lights",
+      "Multi-level parking structure",
+      "Road lane markings",
+      "Nighttime urban intersection"
+    ]
+  },
+  {
+    "id": "S014",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- Left lane: A truck is parked on the side of the road, occupying the entire left lane.\n- Right lane: There are several vehicles driving in the right lane, including a car and a van.\n\nANSWER: C",
+    "reasoning": "- Left lane: A truck is parked on the side of the road, occupying the entire left lane.\n- Right lane: There are several vehicles driving in the right lane, including a car and a van.",
+    "predicted_answer": "C",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "Light-colored sedan in left-adjacent lane",
+      "Red and white concrete traffic barriers in right lane",
+      "White JKKA Logistics truck on far left",
+      "Multiple vehicles in distance",
+      "Highway overpass infrastructure",
+      "Ivy-covered residential building on right",
+      "White lane markings on asphalt",
+      "Trees and vegetation along road",
+      "Clear daytime lighting with scattered clouds",
+      "Multi-lane road with traffic control setup"
+    ]
+  },
+  {
+    "id": "S015",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The leftmost vehicle is closest to the ego vehicle.\n- The middle vehicle is in the center of the road.\n- The rightmost vehicle is farthest from the ego vehicle.\n\nANSWER: C",
+    "reasoning": "- The leftmost vehicle is closest to the ego vehicle.\n- The middle vehicle is in the center of the road.\n- The rightmost vehicle is farthest from the ego vehicle.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "dark sedan (leftmost, closest)",
+      "light gray/white sedan (center lane, middle distance)",
+      "light gray/silver sedan (rightmost, farthest)",
+      "urban street with double yellow center lines",
+      "multi-story brick and stone buildings",
+      "pedestrians on right sidewalk",
+      "street lamps and traffic infrastructure",
+      "parked vehicles along left curb",
+      "large arched doorway on right building",
+      "overcast daytime sky"
+    ]
+  },
+  {
+    "id": "S016",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The leftmost vehicle is a silver sedan, which is closest to the ego vehicle.\n- The middle vehicle is a white van, which is slightly farther from the ego vehicle than the silver sedan.\n- The rightmost vehicle is a white bus, which is the farthest from the ego vehicle among the three.\n\nANSWER: D",
+    "reasoning": "- The leftmost vehicle is a silver sedan, which is closest to the ego vehicle.\n- The middle vehicle is a white van, which is slightly farther from the ego vehicle than the silver sedan.\n- The rightmost vehicle is a white bus, which is the farthest from the ego vehicle among the three.",
+    "predicted_answer": "D",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "white sedan on left side of road",
+      "white sedan in center-left of road (appears closest)",
+      "red/dark colored bus or truck on right side (furthest away)",
+      "urban street with dual yellow lines",
+      "multi-story buildings on both left and right sides",
+      "pedestrian walking on sidewalk",
+      "tree-lined street with parked vehicles",
+      "clear daytime lighting",
+      "flat paved road surface",
+      "traffic sign visible on right side"
+    ]
+  },
+  {
+    "id": "S017",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The leftmost vehicle is a white car, which is closest to the ego vehicle.\n- The middle vehicle is a black car, which is in the middle of the road.\n- The rightmost vehicle is a white van, which is further away from the ego vehicle.\n\nANSWER: D) the leftmost vehicle \u2192 the middle vehicle \u2192 the rightmost vehicle",
+    "reasoning": "- The leftmost vehicle is a white car, which is closest to the ego vehicle.\n- The middle vehicle is a black car, which is in the middle of the road.\n- The rightmost vehicle is a white van, which is further away from the ego vehicle.",
+    "predicted_answer": "D",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "dark gray sedan on right side of frame",
+      "white/silver vehicle in center-left area",
+      "white/silver vehicle in center of frame",
+      "urban street with curbs and lane markings",
+      "trees lining both sides of road",
+      "multi-story building with green panels on right",
+      "white clouds in daytime sky",
+      "pedestrians visible in mid-ground",
+      "traffic light visible in distance",
+      "street furniture and bollards along curb"
+    ]
+  },
+  {
+    "id": "S018",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The leftmost vehicle is a white van, which is closest to the ego vehicle.\n- The middle vehicle is a black car, which is slightly farther from the ego vehicle than the white van.\n- The rightmost vehicle is a white truck, which is the farthest from the ego vehicle among the three.\n\nANSWER: A",
+    "reasoning": "- The leftmost vehicle is a white van, which is closest to the ego vehicle.\n- The middle vehicle is a black car, which is slightly farther from the ego vehicle than the white van.\n- The rightmost vehicle is a white truck, which is the farthest from the ego vehicle among the three.",
+    "predicted_answer": "A",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "light gray/white sedan in center (middle vehicle)",
+      "tan/beige sedan on left side (leftmost vehicle)",
+      "dark-colored vehicle on right side (rightmost vehicle)",
+      "urban street with white dashed center line",
+      "black-and-white painted curbs",
+      "trees lining both sides of road",
+      "multi-story residential building on right",
+      "pedestrians visible on sidewalk",
+      "clear daytime conditions",
+      "street poles and urban infrastructure"
+    ]
+  },
+  {
+    "id": "S019",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The leftmost vehicle is a white car, which is closest to the ego vehicle.\n- The middle vehicle is a white van, which is slightly farther from the ego vehicle than the white car.\n- The rightmost vehicle is a black car, which is the farthest from the ego vehicle among the three.\n\nANSWER: A",
+    "reasoning": "- The leftmost vehicle is a white car, which is closest to the ego vehicle.\n- The middle vehicle is a white van, which is slightly farther from the ego vehicle than the white car.\n- The rightmost vehicle is a black car, which is the farthest from the ego vehicle among the three.",
+    "predicted_answer": "A",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "White minivan/MPV in center-left area",
+      "Dark-colored vehicle on right side of image",
+      "Dark-colored vehicle on far left side",
+      "Urban street scene with trees and buildings",
+      "Pedestrians and people in background",
+      "Curved road with lane markings",
+      "Multi-story buildings with yellow-green and white facades",
+      "Street lights and lamp posts",
+      "Red and white striped barriers/bollards",
+      "Clear daytime lighting with cloudy sky"
+    ]
+  },
+  {
+    "id": "S020",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The leftmost vehicle is a pickup truck, which is closest to the ego vehicle.\n- The middle vehicle is a sedan, which is slightly farther from the ego vehicle than the pickup truck.\n- The rightmost vehicle is another sedan, which is farther from the ego vehicle than the middle sedan.\n\nANSWER: C",
+    "reasoning": "- The leftmost vehicle is a pickup truck, which is closest to the ego vehicle.\n- The middle vehicle is a sedan, which is slightly farther from the ego vehicle than the pickup truck.\n- The rightmost vehicle is another sedan, which is farther from the ego vehicle than the middle sedan.",
+    "predicted_answer": "C",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "dark vehicle on left side",
+      "silver/gray sedan in center",
+      "red vehicle on right side",
+      "pedestrian crosswalk with white stripes",
+      "red traffic lights overhead",
+      "urban cityscape with tall buildings",
+      "concrete infrastructure and support pillars",
+      "multiple road lanes",
+      "clear daytime conditions",
+      "intersection setting"
+    ]
+  },
+  {
+    "id": "T001",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the vehicle ahead is located in the center of the road, slightly to the left. In the second frame, the vehicle remains in the center but appears to be slightly closer to the camera. In the third frame, the vehicle is still in the center but appears to be even closer to the camera, indicating it is getting closer to the ego vehicle.\n\nANSWER: A",
+    "reasoning": "In the first frame, the vehicle ahead is located in the center of the road, slightly to the left. In the second frame, the vehicle remains in the center but appears to be slightly closer to the camera. In the third frame, the vehicle is still in the center but appears to be even closer to the camera, indicating it is getting closer to the ego vehicle.",
+    "predicted_answer": "A",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Silver sedan ahead in center lane",
+      "Dark SUV/crossover on left curb",
+      "Brick residential buildings framing both sides",
+      "Yellow center line and white edge markings",
+      "Parked vehicles along both curbs",
+      "Fire hydrant on right side",
+      "Red traffic cone on right",
+      "Clear daytime urban street",
+      "Pedestrians visible on sidewalk"
+    ]
+  },
+  {
+    "id": "T002",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, there is a black car in the center of the image. In the second frame, the black car has moved slightly to the left and is still in the center of the image. In the third frame, the black car has moved further to the left and is still in the center of the image. The black car is getting closer to the ego vehicle.\n\nANSWER: C",
+    "reasoning": "In the first frame, there is a black car in the center of the image. In the second frame, the black car has moved slightly to the left and is still in the center of the image. In the third frame, the black car has moved further to the left and is still in the center of the image. The black car is getting closer to the ego vehicle.",
+    "predicted_answer": "C",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Dark sedan (lead vehicle moving laterally)",
+      "Yellow bus in background",
+      "Red Coca-Cola delivery van",
+      "White pickup truck on right",
+      "Urban street with brick buildings",
+      "Traffic signals on poles",
+      "Crosswalk markings in foreground",
+      "Clear daytime lighting",
+      "Multiple parked vehicles on sides",
+      "Multi-lane urban intersection"
+    ]
+  },
+  {
+    "id": "T003",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, there is no vehicle in the center of the image. In the second frame, a car appears in the center of the image. In the third frame, the car is still in the center of the image, but it has moved slightly forward. Therefore, the car is getting closer to the ego vehicle.\n\nANSWER: B",
+    "reasoning": "In the first frame, there is no vehicle in the center of the image. In the second frame, a car appears in the center of the image. In the third frame, the car is still in the center of the image, but it has moved slightly forward. Therefore, the car is getting closer to the ego vehicle.",
+    "predicted_answer": "B",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "blue/silver sedan crossing the field of view",
+      "dark SUV on left side",
+      "urban intersection with multiple lanes",
+      "white crosswalk markings",
+      "traffic lights (red and green)",
+      "city skyline and tall buildings",
+      "white concrete pole support structure",
+      "NO TURN ON RED sign",
+      "parked vehicles on street",
+      "daytime conditions"
+    ]
+  },
+  {
+    "id": "T004",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the white van is positioned in the center of the road, slightly to the left. In the second frame, the van remains in the center but appears to be slightly closer to the camera. In the third frame, the van is still in the center but appears to be even closer to the camera, indicating it is moving towards the ego vehicle.\n\nANSWER: B",
+    "reasoning": "In the first frame, the white van is positioned in the center of the road, slightly to the left. In the second frame, the van remains in the center but appears to be slightly closer to the camera. In the third frame, the van is still in the center but appears to be even closer to the camera, indicating it is moving towards the ego vehicle.",
+    "predicted_answer": "B",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "white minivan/MPV ahead in center lane",
+      "red brake lights on target vehicle",
+      "orange traffic cones lining both sides of road",
+      "black and white curbs marking lane boundaries",
+      "modern building/warehouse complex in background",
+      "overcast daytime lighting",
+      "clear road surface with lane markings",
+      "fence/barrier on right side",
+      "trees and vegetation on left side",
+      "clear chase perspective from ego vehicle"
+    ]
+  },
+  {
+    "id": "T005",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the vehicle ahead is located in the center of the image, slightly to the right. In the second frame, the vehicle has moved slightly to the left and is still in the center of the image. In the third frame, the vehicle has moved further to the left and is still in the center of the image. The vehicle's position relative to the ego vehicle has shifted laterally across the field of view.\n\nANSWER: A) It moves laterally across the field of view",
+    "reasoning": "In the first frame, the vehicle ahead is located in the center of the image, slightly to the right. In the second frame, the vehicle has moved slightly to the left and is still in the center of the image. In the third frame, the vehicle has moved further to the left and is still in the center of the image. The vehicle's position relative to the ego vehicle has shifted laterally across the field of view.",
+    "predicted_answer": "A",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Dark sedan vehicle moving laterally right across frames",
+      "Multiple pedestrians on zebra crossing",
+      "Zebra crossing with white stripe markings",
+      "Traffic signal lights overhead",
+      "Street lamp poles",
+      "Urban buildings and skyscrapers in background",
+      "Parked vehicles on left side",
+      "Metal safety barrier/railing on right",
+      "Daytime with clear sky",
+      "Road intersection markings"
+    ]
+  },
+  {
+    "id": "T006",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the vehicle ahead is located in the center of the image, slightly to the right. In the second frame, the vehicle has moved slightly to the left but remains in the center of the image. In the third frame, the vehicle has moved further to the left and is now more towards the center-left of the image. The vehicle's position relative to the ego vehicle has shifted to the left over the sequence.\n\nANSWER: B",
+    "reasoning": "In the first frame, the vehicle ahead is located in the center of the image, slightly to the right. In the second frame, the vehicle has moved slightly to the left but remains in the center of the image. In the third frame, the vehicle has moved further to the left and is now more towards the center-left of the image. The vehicle's position relative to the ego vehicle has shifted to the left over the sequence.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Silver/gray sedan vehicle tracking across frames",
+      "Urban intersection setting",
+      "Pedestrian crosswalk with multiple people",
+      "Traffic light signals overhead",
+      "White lane markings on road",
+      "Urban buildings and skyline in background",
+      "Clear daytime conditions",
+      "Vehicle moving laterally from center-right to far left of frame",
+      "Consistent range/distance of vehicle across sequence",
+      "Street pole and urban infrastructure"
+    ]
+  },
+  {
+    "id": "T007",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the red Coca-Cola van is on the left side of the image, closer to the camera. In the second frame, the van is still on the left side but has moved slightly forward, indicating it is getting closer to the camera. In the third frame, the van is still on the left side but has moved further forward, indicating it is getting closer to the camera. Therefore, the van is getting closer to the ego vehicle.\n\nANSWER: A",
+    "reasoning": "In the first frame, the red Coca-Cola van is on the left side of the image, closer to the camera. In the second frame, the van is still on the left side but has moved slightly forward, indicating it is getting closer to the camera. In the third frame, the van is still on the left side but has moved further forward, indicating it is getting closer to the camera. Therefore, the van is getting closer to the ego vehicle.",
+    "predicted_answer": "A",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "red Coca-Cola delivery van",
+      "white pickup truck with dark trailer",
+      "pedestrian crosswalk markings",
+      "traffic signal lights",
+      "brick and glass buildings",
+      "yellow taxi in background",
+      "street poles",
+      "urban intersection",
+      "road lane markings",
+      "overcast sky"
+    ]
+  },
+  {
+    "id": "T008",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, there is no vehicle in the lane. In the second frame, a car appears in the lane, moving towards the intersection. In the third frame, the car has moved closer to the intersection, and a truck has also appeared in the lane, moving in the same direction as the car. The car is likely to continue moving across the intersection and exit the lane.\n\nANSWER: D",
+    "reasoning": "In the first frame, there is no vehicle in the lane. In the second frame, a car appears in the lane, moving towards the intersection. In the third frame, the car has moved closer to the intersection, and a truck has also appeared in the lane, moving in the same direction as the car. The car is likely to continue moving across the intersection and exit the lane.",
+    "predicted_answer": "D",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Gray/silver sedan crossing from left to right",
+      "Dark SUV/truck parked on left side",
+      "Marked white crosswalk with striped pedestrian crossing",
+      "Traffic lights overhead on poles",
+      "Downtown urban skyline with tall buildings",
+      "Concrete utility pole on right edge",
+      "Multi-lane intersection road markings",
+      "Overcast daytime lighting",
+      "Urban building structures and facades",
+      "Road surface with lane markings"
+    ]
+  },
+  {
+    "id": "T009",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the vehicle is positioned in the center of the lane, moving towards the crosswalk. In the second frame, the vehicle has moved closer to the crosswalk, and in the third frame, it has almost reached the crosswalk. The vehicle's trajectory suggests it is likely to continue moving across the lane and exit the view.\n\nANSWER: A",
+    "reasoning": "In the first frame, the vehicle is positioned in the center of the lane, moving towards the crosswalk. In the second frame, the vehicle has moved closer to the crosswalk, and in the third frame, it has almost reached the crosswalk. The vehicle's trajectory suggests it is likely to continue moving across the lane and exit the view.",
+    "predicted_answer": "A",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Dark-colored sedan traversing crosswalk",
+      "Multiple pedestrians in white and dark clothing",
+      "Pedestrian with shopping cart on right",
+      "Zebra crossing markings",
+      "Dual traffic light arrays",
+      "Urban high-rise buildings in background",
+      "Concrete building structures",
+      "Metal fencing and barriers on right",
+      "Clear daytime conditions",
+      "Intersection road layout"
+    ]
+  },
+  {
+    "id": "T010",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, there is a black car in the center of the intersection, moving towards the right. In the second frame, a red truck enters the scene from the left, and the black car continues to move right. In the third frame, the red truck is closer to the center of the intersection, and the black car is further to the right. The black car is likely to continue moving across the intersection and exit the lane/view.\n\nANSWER: B",
+    "reasoning": "In the first frame, there is a black car in the center of the intersection, moving towards the right. In the second frame, a red truck enters the scene from the left, and the black car continues to move right. In the third frame, the red truck is closer to the center of the intersection, and the black car is further to the right. The black car is likely to continue moving across the intersection and exit the lane/view.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Dark sedan (primary tracked vehicle)",
+      "Red Coca-Cola delivery van",
+      "White dump truck with black flatbed",
+      "Tan brick buildings on both sides",
+      "White pedestrian crosswalk",
+      "Urban street intersection",
+      "Black streetlight poles",
+      "Traffic signal with amber/red lights",
+      "Modern blue building in background",
+      "Cloudy daytime sky"
+    ]
+  },
+  {
+    "id": "T011",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, there is a red Coca-Cola van on the left side of the image, moving towards the intersection. In the second frame, the van is still on the left side, but it has moved closer to the intersection. In the third frame, the van is still on the left side, and it appears to be at the intersection, possibly preparing to stop or turn. The white truck on the right side of the image is also present in all three frames, moving away from the intersection. Based on the van's trajectory, it is most likely to continue moving across and exit the lane/view.\n\nANSWER: C",
+    "reasoning": "In the first frame, there is a red Coca-Cola van on the left side of the image, moving towards the intersection. In the second frame, the van is still on the left side, but it has moved closer to the intersection. In the third frame, the van is still on the left side, and it appears to be at the intersection, possibly preparing to stop or turn. The white truck on the right side of the image is also present in all three frames, moving away from the intersection. Based on the van's trajectory, it is most likely to continue moving across and exit the lane/view.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Red Coca-Cola delivery van",
+      "White pickup truck with cargo bed",
+      "Urban intersection with crosswalk",
+      "Multi-story brick buildings",
+      "Traffic signal pole with lights",
+      "Metal street lamp",
+      "Overcast daytime sky",
+      "Road markings and center line",
+      "Building entrance on right",
+      "City skyline in background"
+    ]
+  },
+  {
+    "id": "T012",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the black SUV is in the left lane, moving forward. In the second frame, the black SUV is still in the left lane, moving forward. In the third frame, the black SUV is still in the left lane, moving forward. The silver car on the right is also moving forward. There are no other vehicles or objects that suggest a change in the trajectory of the black SUV or the silver car. Therefore, it is MOST LIKELY that the black SUV will continue moving across and exit the lane/view.\n\nANSWER: A",
+    "reasoning": "In the first frame, the black SUV is in the left lane, moving forward. In the second frame, the black SUV is still in the left lane, moving forward. In the third frame, the black SUV is still in the left lane, moving forward. The silver car on the right is also moving forward. There are no other vehicles or objects that suggest a change in the trajectory of the black SUV or the silver car. Therefore, it is MOST LIKELY that the black SUV will continue moving across and exit the lane/view.",
+    "predicted_answer": "A",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Silver sedan approaching ego vehicle",
+      "Dark SUV/crossover parked on left",
+      "Brick buildings flanking street on both sides",
+      "Yellow center lane markings",
+      "White parking space markings on right",
+      "Fire hydrant on right side",
+      "Street trees in planters",
+      "Pedestrians in background",
+      "Overcast daytime lighting",
+      "Building skyline in distance"
+    ]
+  },
+  {
+    "id": "T013",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the vehicle is on the left side of the road, moving forward. In the second frame, the vehicle has moved slightly forward and is still on the left side of the road. In the third frame, the vehicle has moved further forward and is still on the left side of the road. The vehicle's trajectory suggests it is moving in a straight line and is likely to continue moving forward.\n\nANSWER: C",
+    "reasoning": "In the first frame, the vehicle is on the left side of the road, moving forward. In the second frame, the vehicle has moved slightly forward and is still on the left side of the road. In the third frame, the vehicle has moved further forward and is still on the left side of the road. The vehicle's trajectory suggests it is moving in a straight line and is likely to continue moving forward.",
+    "predicted_answer": "C",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "white sedan vehicle in center-road, progressively closer across frames",
+      "wide urban street with white center-lane dashes",
+      "green-faced apartment building right background",
+      "orange-red construction barriers on right",
+      "street lamp posts",
+      "dense vegetation and trees",
+      "pedestrians visible frames 2-3",
+      "partly cloudy sky and bright daylight",
+      "vehicle grows substantially larger frame 1 to 3, confirming approach"
+    ]
+  },
+  {
+    "id": "T014",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the black SUV is in the left lane, and the silver sedan is in the right lane. The black SUV is moving towards the right, and the silver sedan is moving towards the left. In the second frame, the black SUV has moved closer to the silver sedan, and the silver sedan has moved closer to the black SUV. In the third frame, the black SUV has moved even closer to the silver sedan, and the silver sedan has moved even closer to the black SUV. The black SUV is now in the right lane, and the silver sedan is in the left lane. The black SUV is moving towards the right, and the silver sedan is moving towards the left. Based on the trajectory of the vehicles, it is most likely that the black SUV will continue moving across and exit the lane/view.\n\nANSWER: D",
+    "reasoning": "In the first frame, the black SUV is in the left lane, and the silver sedan is in the right lane. The black SUV is moving towards the right, and the silver sedan is moving towards the left. In the second frame, the black SUV has moved closer to the silver sedan, and the silver sedan has moved closer to the black SUV. In the third frame, the black SUV has moved even closer to the silver sedan, and the silver sedan has moved even closer to the black SUV. The black SUV is now in the right lane, and the silver sedan is in the left lane. The black SUV is moving towards the right, and the silver sedan is moving towards the left. Based on the trajectory of the vehicles, it is most likely that the black SUV will continue moving across and exit the lane/view.",
+    "predicted_answer": "D",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Silver Nissan Altima sedan moving closer to ego vehicle",
+      "Black SUV parked on left side of street",
+      "Red brick residential buildings 4-5 stories tall on both sides",
+      "Yellow double center line road markings",
+      "White parking space markings on pavement",
+      "Modern white multi-story building in background/distance",
+      "Street trees and vegetation lining both sides",
+      "Parked vehicles along curbs",
+      "Fire hydrant and utility poles",
+      "Clear daytime lighting, good visibility"
+    ]
+  },
+  {
+    "id": "T015",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the traffic light is red. In the second frame, the traffic light is green. In the third frame, the traffic light is red. Therefore, the traffic light undergoes a transition from red to green and then back to red.\n\nANSWER: C",
+    "reasoning": "In the first frame, the traffic light is red. In the second frame, the traffic light is green. In the third frame, the traffic light is red. Therefore, the traffic light undergoes a transition from red to green and then back to red.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "traffic light on left side",
+      "white sedan ego vehicle center frame",
+      "red sedan ahead",
+      "Holland Road Shopping Centre building",
+      "wet asphalt road",
+      "parked vehicles left side",
+      "pedestrians on right crossing",
+      "street and building lights",
+      "nighttime scene",
+      "road markings and parking area"
+    ]
+  },
+  {
+    "id": "T016",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the traffic light is red. In the second frame, the traffic light is green. In the third frame, the traffic light is red. Therefore, the traffic light transitions from red to green and then back to red.\n\nANSWER: D",
+    "reasoning": "In the first frame, the traffic light is red. In the second frame, the traffic light is green. In the third frame, the traffic light is red. Therefore, the traffic light transitions from red to green and then back to red.",
+    "predicted_answer": "D",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "Red traffic light (upper left)",
+      "White vehicle ahead with brake lights",
+      "Wet parking lot surface",
+      "Holland Road Shopping Centre building/signage",
+      "Street lamps illuminating scene",
+      "Pedestrians crossing road (frame 3)",
+      "Multiple storefront windows",
+      "Parked vehicles on left side",
+      "Night scene",
+      "Curb and road markings"
+    ]
+  },
+  {
+    "id": "T017",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the traffic light is red. In the second frame, the traffic light is still red. In the third frame, the traffic light is green. Therefore, the traffic light undergoes a transition from red to green.\n\nANSWER: C",
+    "reasoning": "In the first frame, the traffic light is red. In the second frame, the traffic light is still red. In the third frame, the traffic light is green. Therefore, the traffic light undergoes a transition from red to green.",
+    "predicted_answer": "C",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "Silver sedan (ego vehicle) positioned at intersection",
+      "White-and-yellow transit bus ahead",
+      "Brick/concrete buildings flanking intersection",
+      "White zebra crossing",
+      "Red traffic light signal",
+      "Dark asphalt pavement",
+      "Cloudy overcast sky",
+      "Pedestrian on left side",
+      "Traffic signal poles"
+    ]
+  },
+  {
+    "id": "T018",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the traffic light is red. In the second frame, the traffic light is still red. In the third frame, the traffic light is green. Therefore, the traffic light undergoes a transition from red to green.\n\nANSWER: C",
+    "reasoning": "In the first frame, the traffic light is red. In the second frame, the traffic light is still red. In the third frame, the traffic light is green. Therefore, the traffic light undergoes a transition from red to green.",
+    "predicted_answer": "C",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "Red traffic light on right pole",
+      "Urban intersection with brick buildings",
+      "White sedan vehicle in right lane",
+      "Multiple parked dark and light vehicles",
+      "Yellow center lane markings",
+      "Orange traffic cone on curb",
+      "White sidewalk/curb line",
+      "Trees along street",
+      "Pedestrians on sidewalk",
+      "Daytime with clear visibility"
+    ]
+  },
+  {
+    "id": "T019",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the traffic light is green. In the second frame, the traffic light remains green. In the third frame, the traffic light is red. Therefore, the traffic light undergoes a transition from green to red.\n\nANSWER: C",
+    "reasoning": "In the first frame, the traffic light is green. In the second frame, the traffic light remains green. In the third frame, the traffic light is red. Therefore, the traffic light undergoes a transition from green to red.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "traffic light fixture on overhead pole",
+      "green light illumination in frame 1 and 2",
+      "red/amber light in frame 3",
+      "urban street with brick buildings",
+      "multiple parked vehicles (silver and dark sedans)",
+      "yellow center line markings",
+      "orange construction cones on right",
+      "pedestrians on sidewalk",
+      "daytime lighting conditions",
+      "street lamp fixtures"
+    ]
+  },
+  {
+    "id": "T020",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the traffic light is red. In the second frame, the traffic light is still red. In the third frame, the traffic light is green. Therefore, the traffic light transitions from red to green.\n\nANSWER: C",
+    "reasoning": "In the first frame, the traffic light is red. In the second frame, the traffic light is still red. In the third frame, the traffic light is green. Therefore, the traffic light transitions from red to green.",
+    "predicted_answer": "C",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "red traffic light on right side of intersection",
+      "white/silver sedan (ego vehicle) crossing intersection",
+      "white transit bus in background",
+      "pedestrian crosswalk with white stripe markings",
+      "traffic signal pole",
+      "brick/stone urban buildings",
+      "overcast sky",
+      "intersection street layout",
+      "multiple traffic signal heads mounted on poles"
+    ]
+  },
+  {
+    "id": "D001",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The image shows a road with two vehicles ahead.\n- The vehicle on the left is closer to the camera than the vehicle on the right.\n- The distance to the left vehicle is less than the distance to the right vehicle.\n- The cones on the left side of the road indicate that the left vehicle is closer to the camera.\n\nANSWER: A",
+    "reasoning": "- The image shows a road with two vehicles ahead.\n- The vehicle on the left is closer to the camera than the vehicle on the right.\n- The distance to the left vehicle is less than the distance to the right vehicle.\n- The cones on the left side of the road indicate that the left vehicle is closer to the camera.",
+    "predicted_answer": "A",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark sedan on left side of road closer to camera",
+      "Darker vehicle on right side road much further away",
+      "Yellow center line road markings",
+      "Orange traffic cones along left roadside",
+      "Multi-story building with red fire escape on left",
+      "Green trees lining both sides of street",
+      "Power poles and utility lines overhead",
+      "Parking prohibition sign on left",
+      "Daytime overcast lighting with clear visibility",
+      "White lane boundary striping"
+    ]
+  },
+  {
+    "id": "D002",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The left vehicle is closer to the ego vehicle because it is positioned closer to the camera's perspective on the left side of the image.\n- The right vehicle is farther away from the ego vehicle because it is positioned further to the right side of the image.\n\nANSWER: B",
+    "reasoning": "- The left vehicle is closer to the ego vehicle because it is positioned closer to the camera's perspective on the left side of the image.\n- The right vehicle is farther away from the ego vehicle because it is positioned further to the right side of the image.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark sedan on left side of street positioned closer to camera",
+      "Silver/gray sedan on right-center further down the street",
+      "Pedestrian crossing with white road markings",
+      "Yellow double center line",
+      "Brick buildings flanking both sides of urban street",
+      "Traffic light overhead",
+      "Multiple pedestrians on sidewalks",
+      "Daytime partly cloudy conditions",
+      "Perspective lines converging toward vanishing point",
+      "Parked vehicles along street edges"
+    ]
+  },
+  {
+    "id": "D003",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The left vehicle is closer to the camera because it is positioned closer to the foreground.\n- The right vehicle is farther away because it is positioned further back in the scene.\n- The distance to the left vehicle is less than the distance to the right vehicle.\n\nANSWER: C",
+    "reasoning": "- The left vehicle is closer to the camera because it is positioned closer to the foreground.\n- The right vehicle is farther away because it is positioned further back in the scene.\n- The distance to the left vehicle is less than the distance to the right vehicle.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "Large truck on left side (close, prominent)",
+      "White/light sedan center-right (farther)",
+      "Dark sedan ahead in center",
+      "White lane markings dividing lanes",
+      "Red and white construction barriers on right",
+      "Dense trees and foliage in background",
+      "Multi-story buildings on right side",
+      "Clear daytime conditions with good lighting",
+      "Urban road infrastructure"
+    ]
+  },
+  {
+    "id": "D004",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The left vehicle is closer to the camera because it is on the left side of the image and appears larger and more detailed compared to the right vehicle.\n- The right vehicle is farther away because it is on the right side of the image and appears smaller and less detailed compared to the left vehicle.\n\nANSWER: D) The left vehicle is closer",
+    "reasoning": "- The left vehicle is closer to the camera because it is on the left side of the image and appears larger and more detailed compared to the right vehicle.\n- The right vehicle is farther away because it is on the right side of the image and appears smaller and less detailed compared to the left vehicle.",
+    "predicted_answer": "D",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark sedan positioned center-left in frame",
+      "Dark vehicle on right side of road",
+      "Left vehicle appears significantly larger (closer)",
+      "White center road lane markings",
+      "Red and white concrete safety barrier on right",
+      "Large truck on far left",
+      "Trees and buildings in background",
+      "Clear daytime lighting with sky and clouds",
+      "Multi-lane urban road"
+    ]
+  },
+  {
+    "id": "D005",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The left vehicle is a white truck with a crane on it, positioned closer to the left side of the image.\n- The right vehicle is a bus, positioned closer to the right side of the image.\n- The truck is closer to the left side of the image, indicating it is closer to the ego vehicle.\n\nANSWER: A",
+    "reasoning": "- The left vehicle is a white truck with a crane on it, positioned closer to the left side of the image.\n- The right vehicle is a bus, positioned closer to the right side of the image.\n- The truck is closer to the left side of the image, indicating it is closer to the ego vehicle.",
+    "predicted_answer": "A",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "White utility truck with extended boom on left side",
+      "Silver/gray bus on right side",
+      "Traffic cones near utility truck",
+      "Urban street with double yellow center line",
+      "Tall residential building on right",
+      "Commercial building with glass facade on left",
+      "Trees lining both sides of street",
+      "Clear daytime lighting",
+      "Road perspective extending into distance"
+    ]
+  },
+  {
+    "id": "D006",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The left vehicle is closer to the camera than the right vehicle.\n- The left vehicle is positioned more towards the center of the image, while the right vehicle is positioned more towards the right side of the image.\n- The left vehicle appears to be in the same lane as the ego vehicle, while the right vehicle is in a different lane.\n- The left vehicle is also closer to the camera than the right vehicle, as indicated by the size and position of the vehicle in the image.\n\nANSWER: B",
+    "reasoning": "- The left vehicle is closer to the camera than the right vehicle.\n- The left vehicle is positioned more towards the center of the image, while the right vehicle is positioned more towards the right side of the image.\n- The left vehicle appears to be in the same lane as the ego vehicle, while the right vehicle is in a different lane.\n- The left vehicle is also closer to the camera than the right vehicle, as indicated by the size and position of the vehicle in the image.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark sedan on left side of road, closer to camera",
+      "Light-colored vehicle (white/silver) on right side, further away",
+      "Tree-lined street with tall palms",
+      "Yellow center dashed lane markings",
+      "Road median barriers",
+      "Clear sunny daylight",
+      "Building visible in background",
+      "Street poles on left side",
+      "Additional vehicle in far background",
+      "Concrete road surface"
+    ]
+  },
+  {
+    "id": "D007",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The left vehicle is closer to the camera than the right vehicle.\n- The left vehicle is positioned closer to the camera's perspective, indicating it is nearer.\n- The right vehicle is positioned further away from the camera's perspective, indicating it is farther.\n\nANSWER: C",
+    "reasoning": "- The left vehicle is closer to the camera than the right vehicle.\n- The left vehicle is positioned closer to the camera's perspective, indicating it is nearer.\n- The right vehicle is positioned further away from the camera's perspective, indicating it is farther.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "Silver sedan in left lane, closer and larger in frame",
+      "Silver/gray vehicle in right lane, smaller and more distant",
+      "Urban street with brick buildings on both sides",
+      "Yellow center line markings on road",
+      "Overcast daytime conditions",
+      "Parked vehicles along curbs",
+      "Clear depth separation between the two foreground vehicles",
+      "Multiple buildings creating converging perspective lines"
+    ]
+  },
+  {
+    "id": "D008",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the image, there are two vehicles. The vehicle in the foreground is partially occluded by the vehicle in the background. The occluded vehicle is closer to the camera than the vehicle in front of it, as it is partially visible behind the front vehicle.\n\nANSWER: C",
+    "reasoning": "In the image, there are two vehicles. The vehicle in the foreground is partially occluded by the vehicle in the background. The occluded vehicle is closer to the camera than the vehicle in front of it, as it is partially visible behind the front vehicle.",
+    "predicted_answer": "C",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark sedan (blue/black) in center of street",
+      "Light-colored vehicle partially occluded behind dark sedan",
+      "Urban street with yellow center line markings",
+      "Brick residential buildings on both sides",
+      "Parked vehicles along left curb",
+      "Pedestrians on sidewalk (right side)",
+      "White commercial van on left side",
+      "Clear daytime lighting",
+      "Multiple cars parked along street edges",
+      "Building storefronts and street furniture visible"
+    ]
+  },
+  {
+    "id": "D009",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- There are two vehicles visible in the image.\n- The vehicle on the left is a utility truck with a lift arm extended, partially occluding the view of the vehicle behind it.\n- The vehicle on the right is a bus, which is not occluded by any other vehicle.\n- The utility truck is positioned closer to the camera than the bus.\n- The bus is positioned farther from the camera than the utility truck.\n\nANSWER: B) The partially occluded vehicle is CLOSER than the one occluding it",
+    "reasoning": "- There are two vehicles visible in the image.\n- The vehicle on the left is a utility truck with a lift arm extended, partially occluding the view of the vehicle behind it.\n- The vehicle on the right is a bus, which is not occluded by any other vehicle.\n- The utility truck is positioned closer to the camera than the bus.\n- The bus is positioned farther from the camera than the utility truck.",
+    "predicted_answer": "B",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "White utility bucket truck on left",
+      "Gray transit bus on right",
+      "Orange and white traffic cones marking work zone",
+      "Dark vehicle in distance center-road",
+      "Multi-story building on right",
+      "Tree-lined street",
+      "Utility poles and power lines",
+      "Double yellow center line",
+      "Clear daytime lighting",
+      "Work equipment/trailer on left"
+    ]
+  },
+  {
+    "id": "D010",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: The image shows a street scene with two vehicles. On the left side, there is a utility truck with a lift, partially occluding a white truck. On the right side, there is a bus. The utility truck is closer to the camera than the white truck, and the bus is further away from the camera than the utility truck. Therefore, the partially occluded vehicle (the white truck) is closer than the one occluding it (the utility truck).\n\nANSWER: A",
+    "reasoning": "The image shows a street scene with two vehicles. On the left side, there is a utility truck with a lift, partially occluding a white truck. On the right side, there is a bus. The utility truck is closer to the camera than the white truck, and the bus is further away from the camera than the utility truck. Therefore, the partially occluded vehicle (the white truck) is closer than the one occluding it (the utility truck).",
+    "predicted_answer": "A",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "White utility truck with bucket lift arm on left foreground",
+      "Gray/silver transit bus on right side",
+      "Small dark vehicle in middle distance center of road",
+      "Orange/red construction cones",
+      "Modern multi-story building on right",
+      "Tree-lined street with utility poles",
+      "Double yellow center line road markings",
+      "Construction work zone setup",
+      "Clear daytime lighting conditions",
+      "Building with parking sign on left"
+    ]
+  },
+  {
+    "id": "D011",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- Left side: A car (near)\n- Center: A truck (mid)\n- Right side: Several cars (mid to far)\n\nThe truck is partially occluded by the car on the left side. The car on the left is closer to the camera than the truck, so the depth relationship is that the partially occluded vehicle (the truck) is closer than the one occluding it (the car on the left).\n\nANSWER: B",
+    "reasoning": "- Left side: A car (near)\n- Center: A truck (mid)\n- Right side: Several cars (mid to far)\n\nThe truck is partially occluded by the car on the left side. The car on the left is closer to the camera than the truck, so the depth relationship is that the partially occluded vehicle (the truck) is closer than the one occluding it (the car on the left).",
+    "predicted_answer": "B",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "White pickup truck left foreground",
+      "Blue sedan partially hidden behind white SUV center-right",
+      "White SUV occluding blue vehicle",
+      "Yellow-toned vehicle far right",
+      "Gray sedan center background",
+      "Multiple parked cars scattered throughout",
+      "Large trees with dense canopy",
+      "Paved parking lot surface",
+      "Street poles and light fixtures",
+      "Overcast daytime lighting"
+    ]
+  },
+  {
+    "id": "D012",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- Left: White truck (far)\n- Center: Silver car (mid)\n- Right: White car (mid)\n- Background: Trees (far)\n\nThe silver car in the center is partially occluded by the white car on the right. The white car is closer to the camera than the silver car, as it is positioned in front of the silver car. Therefore, the depth relationship is that the partially occluded vehicle (silver car) is farther than the one occluding it (white car).\n\nANSWER: B",
+    "reasoning": "- Left: White truck (far)\n- Center: Silver car (mid)\n- Right: White car (mid)\n- Background: Trees (far)\n\nThe silver car in the center is partially occluded by the white car on the right. The white car is closer to the camera than the silver car, as it is positioned in front of the silver car. Therefore, the depth relationship is that the partially occluded vehicle (silver car) is farther than the one occluding it (white car).",
+    "predicted_answer": "B",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "white delivery truck (left edge, partial)",
+      "silver BMW sedan (center, partially occluded)",
+      "white sedan (center-right, closer, occluding)",
+      "gray sedan (right)",
+      "large deciduous trees (background)",
+      "street lamp poles",
+      "parking area with landscaping",
+      "paved road with white arrow marking",
+      "overcast daytime conditions",
+      "red curb border"
+    ]
+  },
+  {
+    "id": "D013",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the image, there are two vehicles. The vehicle on the left side of the image is partially occluded by the vehicle in front of it. The partially occluded vehicle is closer to the camera than the vehicle in front of it.\n\nANSWER: B",
+    "reasoning": "In the image, there are two vehicles. The vehicle on the left side of the image is partially occluded by the vehicle in front of it. The partially occluded vehicle is closer to the camera than the vehicle in front of it.",
+    "predicted_answer": "B",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark SUV in center-right of road (dark-colored, mid-distance)",
+      "Light-colored sedan partially occluded on right side",
+      "Light gray sedan on left foreground",
+      "White van with barriers in left background",
+      "Brick buildings on both sides of urban street",
+      "Yellow double center line road markings",
+      "Street poles and signage",
+      "Pedestrians on right sidewalk",
+      "Additional vehicles in background distance",
+      "Overcast daytime lighting"
+    ]
+  },
+  {
+    "id": "D014",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n- The white van is in the left lane and is partially occluded by the white truck in the center lane.\n- The white truck is in the center lane and is partially occluded by the orange vehicle in the right lane.\n- The orange vehicle is in the right lane and is not occluded by any other vehicle.\n\nANSWER: B",
+    "reasoning": "- The white van is in the left lane and is partially occluded by the white truck in the center lane.\n- The white truck is in the center lane and is partially occluded by the orange vehicle in the right lane.\n- The orange vehicle is in the right lane and is not occluded by any other vehicle.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "White van/minivan in left foreground",
+      "White cargo truck in center-middle distance",
+      "Orange/red delivery truck on right side",
+      "White sedan partially occluded behind orange truck",
+      "Orange traffic cones lining road",
+      "Red concrete barrier in right foreground",
+      "Multi-story modern office buildings in background",
+      "Trees and vegetation flanking scene",
+      "Paved road with lane markings",
+      "Overcast daytime lighting"
+    ]
+  },
+  {
+    "id": "D015",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the EGO vehicle is located in the center of the image, moving forward. In the second frame, the EGO vehicle is still in the center but slightly further back, indicating it is slowing down or braking. In the third frame, the EGO vehicle is in the center again, but it appears to be moving forward at a slower speed compared to the first frame.\n\nANSWER: A) Slowing down / braking",
+    "reasoning": "In the first frame, the EGO vehicle is located in the center of the image, moving forward. In the second frame, the EGO vehicle is still in the center but slightly further back, indicating it is slowing down or braking. In the third frame, the EGO vehicle is in the center again, but it appears to be moving forward at a slower speed compared to the first frame.",
+    "predicted_answer": "A",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "White cargo van/truck (left side frame 1)",
+      "Dark sedan (center-distance frame 3)",
+      "Illuminated shopping mall/storefront with signage",
+      "Tall apartment building with grid-lit windows (becomes prominent left-center)",
+      "Parked vehicles along storefront",
+      "Road markings and lane delineations",
+      "Night lighting, street lamps",
+      "Building architecture and upper-story windows",
+      "Multiple illuminated storefronts",
+      "Parking lot/driveway surface"
+    ]
+  },
+  {
+    "id": "D016",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the EGO vehicle is located in the center of the image, slightly to the left. In the second frame, the EGO vehicle has moved slightly to the right and appears to be closer to the center of the image. In the third frame, the EGO vehicle has moved further to the right and is now closer to the center of the image. This suggests that the EGO vehicle is turning to the right.\n\nANSWER: D) Turning (left or right)",
+    "reasoning": "In the first frame, the EGO vehicle is located in the center of the image, slightly to the left. In the second frame, the EGO vehicle has moved slightly to the right and appears to be closer to the center of the image. In the third frame, the EGO vehicle has moved further to the right and is now closer to the center of the image. This suggests that the EGO vehicle is turning to the right.",
+    "predicted_answer": "D",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Blue sedan (parked, left side frame 1)",
+      "Silver Honda sedan (parked, center frames)",
+      "White Chevrolet SUV (parked, right side)",
+      "Light blue Mini Cooper (parked, center-right)",
+      "White SUV/Equinox (far right)",
+      "Tall tropical trees overhead",
+      "Parked vehicle row along curb",
+      "Paved parking lot with lane markings",
+      "Red parking space markers",
+      "Building structure in background"
+    ]
+  },
+  {
+    "id": "D017",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the EGO vehicle is located in the center of the road. In the second frame, the EGO vehicle has moved slightly to the left. In the third frame, the EGO vehicle has moved further to the left, indicating a turn to the left.\n\nANSWER: B) Turning (left or right)",
+    "reasoning": "In the first frame, the EGO vehicle is located in the center of the road. In the second frame, the EGO vehicle has moved slightly to the left. In the third frame, the EGO vehicle has moved further to the left, indicating a turn to the left.",
+    "predicted_answer": "B",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "brown brick apartment buildings on both sides",
+      "white sedan ahead in center lane",
+      "dark SUV vehicle on left side",
+      "silver sedan in right foreground",
+      "downtown white buildings in center background",
+      "yellow double center line road markings",
+      "red traffic cone on right side",
+      "pedestrians on left sidewalk",
+      "urban street canyon environment",
+      "clear daytime conditions"
+    ]
+  },
+  {
+    "id": "D018",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the EGO vehicle is located in the center of the road. In the second frame, the EGO vehicle is still in the center of the road, but slightly ahead of its position in the first frame. In the third frame, the EGO vehicle is still in the center of the road, but slightly ahead of its position in the second frame. The consistent position of the EGO vehicle in the center of the road and its slight advancement in each consecutive frame suggests that the EGO vehicle is driving straight at a roughly steady speed.\n\nANSWER: B",
+    "reasoning": "In the first frame, the EGO vehicle is located in the center of the road. In the second frame, the EGO vehicle is still in the center of the road, but slightly ahead of its position in the first frame. In the third frame, the EGO vehicle is still in the center of the road, but slightly ahead of its position in the second frame. The consistent position of the EGO vehicle in the center of the road and its slight advancement in each consecutive frame suggests that the EGO vehicle is driving straight at a roughly steady speed.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "Red sedan ahead in center lane",
+      "Yellow-white guardrail on left shoulder",
+      "Multiple vehicle headlights and taillights in traffic",
+      "White dashed road lane markings",
+      "Wet highway surface reflecting lights",
+      "Street and overhead lighting",
+      "Dense nighttime highway traffic",
+      "Right-side guardrail",
+      "Trees/foliage on left side",
+      "Highway divider barrier"
+    ]
+  },
+  {
+    "id": "D019",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the EGO vehicle is positioned in the center of the image, with its brake lights on, indicating it is either slowing down or stationary. In the second frame, the EGO vehicle remains in the center, but its brake lights are no longer on, suggesting it has started moving. In the third frame, the EGO vehicle is still in the center, and its brake lights are off, indicating it is moving at a steady speed. There is no evidence of the EGO vehicle turning or changing lanes.\n\nANSWER: D) Driving straight at a roughly steady speed",
+    "reasoning": "In the first frame, the EGO vehicle is positioned in the center of the image, with its brake lights on, indicating it is either slowing down or stationary. In the second frame, the EGO vehicle remains in the center, but its brake lights are no longer on, suggesting it has started moving. In the third frame, the EGO vehicle is still in the center, and its brake lights are off, indicating it is moving at a steady speed. There is no evidence of the EGO vehicle turning or changing lanes.",
+    "predicted_answer": "D",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "Silver SUV ahead with illuminated brake lights",
+      "Holland Road Shopping Centre multi-story building with lit storefront",
+      "Street-level traffic signal with blue light",
+      "White pedestrian on wet pavement",
+      "Parked vehicles near shopping center entrance",
+      "Wet road surface with white lane markings",
+      "Street lamp and overhead lighting",
+      "Night-time urban parking lot environment"
+    ]
+  },
+  {
+    "id": "D020",
+    "model": "Qwen/Qwen2-VL-7B-Instruct",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: In the first frame, the EGO vehicle is centered in the lane. In the second frame, the EGO vehicle is still centered but slightly ahead of its position in the first frame. In the third frame, the EGO vehicle is still centered but further ahead, indicating that it is moving forward. There are no visible changes in the lane markings or the position of other vehicles that would suggest a turn or a change in speed.\n\nANSWER: D) Driving straight at a roughly steady speed",
+    "reasoning": "In the first frame, the EGO vehicle is centered in the lane. In the second frame, the EGO vehicle is still centered but slightly ahead of its position in the first frame. In the third frame, the EGO vehicle is still centered but further ahead, indicating that it is moving forward. There are no visible changes in the lane markings or the position of other vehicles that would suggest a turn or a change in speed.",
+    "predicted_answer": "D",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "Dark asphalt highway",
+      "Lead vehicle (dark sedan)",
+      "White dashed lane markings",
+      "Yellow guardrail on left",
+      "Dense vegetation and trees",
+      "Street lights and overhead lighting",
+      "Multiple lanes with vehicles on right",
+      "Road surface with clear straight trajectory",
+      "Lane dividers and markings",
+      "Nighttime driving scene"
+    ]
+  }
+]

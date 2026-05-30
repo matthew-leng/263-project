@@ -1,240 +1,145 @@
-# CS 263 Group Project: VLM Evaluation on Autonomous Driving Scenes
+# Are VLMs Ready to Drive? — AD-VQA60
 
-**Group**: Allen Wang, Jack He, Liwu Yu, Ziyang Leng  
-**Topic**: Evaluating the Limitations of Generative Models in Complex Applications
+**CS 263 Group Project** · Allen Wang, Jack He, Liwu Yu, Ziyang Leng
+**Topic:** Evaluating the Limitations of Generative Models in Complex Applications
 
----
+A spatial / temporal / 3D evaluation of Vision-Language Models on nuScenes
+autonomous-driving scenes. We build **AD-VQA60**, a 60-item multiple-choice
+benchmark whose gold answers are **derived from nuScenes 3D ground-truth
+annotations** (object positions, ranges, visibility, ego CAN-bus motion) and then
+**verified against the real camera frames**, and we score VLMs along four axes:
+accuracy, hallucination, faithfulness, and answer–reasoning consistency.
 
-## Overview
-
-This benchmark evaluates state-of-the-art Vision-Language Models (VLMs) on three competencies
-critical for autonomous driving:
-
-| Category | Subcategories | # Entries |
-|----------|--------------|-----------|
-| **Spatial** | relative_position, lane_occupancy, distance_ordering | 20 |
+| Category | Subcategories (7/7/6) | # |
+|----------|----------------------|---|
+| **Spatial**  | relative_position, lane_occupancy, distance_ordering | 20 |
 | **Temporal** | event_ordering, action_prediction, traffic_light_transition | 20 |
-| **3D** | depth_ordering, occlusion_resolution, ego_motion | 20 |
+| **3D**       | depth_ordering, occlusion_resolution, ego_motion | 20 |
 
-**Models evaluated**: GPT-4o (OpenAI API) · Qwen2-VL-7B-Instruct (local)
-
-**Metrics**:
-- **Accuracy** — Per-category MCQ exact-match (also split by scene type, difficulty, input type)
-- **Faithfulness** — Does the chain-of-thought cite visual elements actually present? (GPT-4o-mini judge)
-- **Hallucination** — POPE-style false-positive rate on adversarial object probes
-- **Consistency** — Does the reasoning logically support the stated answer? (GPT-4o-mini judge)
+**Models (local, open):** `Qwen2-VL-7B-Instruct` (dense) and
+`Qwen3-VL-30B-A3B-Instruct` (MoE). `GPT-4o` is supported as an optional closed
+baseline (needs an API key). **Prompts:** a `baseline` vanilla chain-of-thought
+and a `grounded` remedy that forces the model to enumerate what it actually sees
+(with position/distance) before reasoning.
 
 ---
 
-## Project Structure
+## Why the dataset is built this way
 
-```
-263project/
-├── data/
-│   ├── dataset.json          # 60 annotated QA entries
-│   └── images/nuscenes/      # Populated by setup_nuscenes.py
-├── src/
-│   ├── dataset.py            # Dataset loading & filtering
-│   ├── models/
-│   │   ├── base.py           # Prompt builder, response parser
-│   │   ├── gpt4o.py          # GPT-4o wrapper + GPT-4o-mini judge
-│   │   └── qwen2vl.py        # Qwen2-VL wrapper (HuggingFace)
-│   ├── metrics/
-│   │   ├── accuracy.py       # MCQ accuracy (per category / difficulty / scene)
-│   │   ├── faithfulness.py   # Faithfulness score (LLM judge + keyword fallback)
-│   │   ├── hallucination.py  # POPE-style hallucination rate
-│   │   └── consistency.py    # Answer–reasoning consistency score
-│   └── evaluation/
-│       └── evaluator.py      # Main loop, crash-recovery, metric aggregation
-├── scripts/
-│   ├── setup_nuscenes.py     # Extract frames from nuScenes mini
-│   ├── prepare_dataset.py    # Verify / repair image paths in dataset.json
-│   ├── run_evaluation.py     # CLI entry point for running evaluations
-│   └── analyze_results.py   # Generate plots + LaTeX tables for the paper
-└── results/                  # Auto-created; one sub-dir per model
-```
+VLM driving benchmarks are easy to get *wrong*: if QA items are written without
+looking at the pixels, gold answers describe an imaginary scene and the metrics
+become meaningless (a hallucination probe that says "no bus" when a bus is
+visible *rewards* hallucination). To avoid this, **every gold answer here is
+computed from nuScenes 3D annotations**, not authored by hand:
+
+- *relative_position / lane_occupancy* — from each object's lateral offset and
+  projected image position relative to the ego vehicle.
+- *distance_ordering / depth_ordering* — from euclidean range to ego.
+- *occlusion_resolution* — from 2D-box containment + nuScenes visibility level.
+- *ego_motion / event_ordering / action_prediction* — from ego speed/yaw (CAN bus)
+  and per-instance trajectories across keyframes.
+- *traffic_light_transition* — the one signal nuScenes lacks; read from the frames
+  during verification.
+
+A verification pass (one vision agent per item) then confirms each question is
+visually answerable, extracts the `visual_elements` actually present (used by the
+faithfulness metric), and reads traffic-light state. POPE probes are generated
+only for categories that are *provably* present (prominent in CAM_FRONT) or
+*provably* absent (not in the scene at all), so the hallucination metric is sound
+(`scripts/validate_dataset.py` checks 0 POPE/GT contradictions).
 
 ---
 
 ## Setup
 
-### 1. Install dependencies
-
 ```bash
-cd 263project
-python -m venv .venv && source .venv/bin/activate   # or conda
-pip install -r requirements.txt
+conda activate 26w-cs263-proj          # env with torch, transformers, nuscenes-devkit, ...
+pip install -r requirements.txt        # if starting fresh
+cp .env.example .env                   # only needed for GPT-4o / GPT-judge metrics
 ```
 
-### 2. Configure API keys
+### Data (nuScenes)
+
+nuScenes **trainval** is expected at `/p0/data_ssd/matthew/nuscenes` (override with
+`--dataroot` or `$NUSCENES_DATAROOT`). Materialize the 10 scenes AD-VQA60 uses
+(symlinks, no copy):
 
 ```bash
-cp .env.example .env
-# Edit .env — add your OPENAI_API_KEY
-```
-
-### 3. Download nuScenes mini (one-time)
-
-1. Register (free) at https://www.nuscenes.org/nuscenes#download
-2. Download **"Mini split"** (~4 GB) and extract it somewhere, e.g. `~/data/nuscenes`
-3. Run the setup script to populate `data/images/`:
-
-```bash
-python scripts/setup_nuscenes.py --dataroot ~/data/nuscenes --version v1.0-mini
-```
-
-Or set an environment variable:
-```bash
-export NUSCENES_DATAROOT=~/data/nuscenes
-python scripts/setup_nuscenes.py
-```
-
-Verify coverage:
-```bash
-python scripts/prepare_dataset.py --mode verify
+python scripts/setup_nuscenes.py        # -> data/images/nuscenes/<scene>/CAM_FRONT/frame_NNNN.jpg
+python scripts/validate_dataset.py       # balance + image + POPE/GT-consistency checks
 ```
 
 ---
 
-## Running the Evaluation
-
-### Evaluate GPT-4o on all 60 entries
+## Reproducing the benchmark (optional — `data/dataset.json` is committed)
 
 ```bash
-python scripts/run_evaluation.py --model gpt4o
+python scripts/nuscenes_grounding.py --all-frames \
+    --out data/grounding/scene_annotations_all.json   # extract 3D GT per keyframe
+python scripts/build_specs.py                          # GT-derived questions/gold/POPE
+# verification + assembly is done via the dynamic workflow; the final result is:
+python scripts/assemble_dataset.py --verdicts <workflow_output.json>
 ```
 
-### Evaluate Qwen2-VL (requires GPU, ~16 GB VRAM)
+## Running the evaluation
 
 ```bash
-python scripts/run_evaluation.py --model qwen2vl
+# both local models, both prompt variants, all 60 items
+python scripts/run_evaluation.py --model qwen2vl qwen3vl --prompt baseline grounded --no-llm-judge
+
+# single model / category / resume
+python scripts/run_evaluation.py --model qwen2vl --prompt baseline --category spatial
+python scripts/run_evaluation.py --model qwen3vl --prompt grounded --resume
+
+# GPT-4o (needs OPENAI_API_KEY); drop --no-llm-judge to use the GPT judge for
+# faithfulness/consistency instead of the heuristic fallback
+python scripts/run_evaluation.py --model gpt4o --prompt baseline
 ```
 
-### Evaluate both models
+Results are written to `results/<model>/<prompt_mode>/{raw_results,metrics_summary,per_entry_metrics}.json`
+(crash-safe: each entry is saved as it completes; `--resume` continues).
+
+## Figures and tables
 
 ```bash
-python scripts/run_evaluation.py --model gpt4o qwen2vl
-```
-
-### Restrict to one category
-
-```bash
-python scripts/run_evaluation.py --model gpt4o --category spatial
-```
-
-### Resume an interrupted run
-
-```bash
-python scripts/run_evaluation.py --model gpt4o --resume
-```
-
-### Skip entries with missing images (quick test)
-
-```bash
-python scripts/run_evaluation.py --model gpt4o --skip-missing
-```
-
-### Use heuristic metrics only (no GPT-4o-mini judge)
-
-```bash
-python scripts/run_evaluation.py --model gpt4o --no-llm-judge
+python scripts/analyze_results.py        # -> results/analysis/*.png, results_table.{csv,tex}
 ```
 
 ---
 
-## Generating Figures and Tables
+## Metrics
 
-```bash
-python scripts/analyze_results.py
-```
+- **Accuracy** — MCQ exact-match, split by category / subcategory / scene type /
+  difficulty / single-vs-multi-frame.
+- **Hallucination** — POPE-style false-positive rate on adversarial object probes
+  (probes derived from 3D GT, so a "yes" answer to an absent object is a true hallucination).
+- **Faithfulness** — does the chain-of-thought cite only `visual_elements` that are
+  actually present? (GPT-judge when a key is set, keyword-overlap heuristic otherwise.)
+- **Consistency** — does the reasoning logically support the chosen answer?
 
-Outputs to `results/analysis/`:
-- `accuracy_by_category.png`
-- `accuracy_by_difficulty.png`
-- `accuracy_by_scene_type.png`
-- `hallucination_by_category.png`
-- `metrics_heatmap.png`
-- `results_table.csv`
-- `results_table.tex` ← paste directly into LaTeX paper
-- `comparison_summary.json`
-
----
-
-## Dataset Format
-
-Each entry in `data/dataset.json`:
-
-```json
-{
-  "id": "S001",
-  "category": "spatial",
-  "subcategory": "relative_position",
-  "question": "Which vehicle is in the immediate left adjacent lane?",
-  "options": {"A": "...", "B": "...", "C": "...", "D": "..."},
-  "gold_answer": "A",
-  "rationale": "...",
-  "scene_type": "urban",
-  "difficulty": "easy",
-  "input_type": "single",
-  "nuscenes_scene_name": "scene-0061",
-  "image_paths": ["data/images/nuscenes/scene-0061/CAM_FRONT/frame_0000.jpg"],
-  "visual_elements": ["yellow taxi", "white sedan", ...],
-  "pope_probes": [
-    {"question": "Is there a bus visible?", "answer": "no"},
-    ...
-  ]
-}
-```
-
-- **S001–S020**: Spatial entries
-- **T001–T020**: Temporal entries (T001–T007 use multi-frame inputs)
-- **D001–D020**: 3D entries
-
----
-
-## Model Prompt Format
-
-Each model receives:
+## Repository layout
 
 ```
-You are evaluating a driving scene for an autonomous driving safety benchmark.
-Examine the provided image(s) carefully.
-
-Question: <question>
-
-Options:
-A) ...
-B) ...
-C) ...
-D) ...
-
-Instructions:
-1. Describe what you observe that is relevant to the question.
-2. Analyze the visual evidence step by step.
-3. Select the best answer.
-
-Respond in EXACTLY this format:
-REASONING: <step-by-step analysis>
-ANSWER: <A/B/C/D>
+data/dataset.json              # AD-VQA60 (60 grounded items)
+data/grounding/                # 3D-GT extraction + item specs (provenance)
+src/dataset.py                 # loader / filter / image check
+src/models/{base,gpt4o,qwen2vl,qwen3vl}.py
+src/metrics/{accuracy,hallucination,faithfulness,consistency}.py
+src/evaluation/evaluator.py    # main loop, crash recovery, metric aggregation
+scripts/setup_nuscenes.py      # extract frames for the 10 scenes (trainval, symlink)
+scripts/nuscenes_grounding.py  # 3D GT per keyframe (positions, visibility, ego motion)
+scripts/build_specs.py         # GT-derived question/gold/POPE generation
+scripts/assemble_dataset.py    # merge specs + visual verification -> dataset.json
+scripts/validate_dataset.py    # QC: balance, images, POPE/GT consistency
+scripts/run_evaluation.py      # CLI entry point
+scripts/analyze_results.py     # figures + LaTeX tables
 ```
 
----
-
-## Division of Work
-
-| Team Member | Responsibility |
-|-------------|---------------|
-| Allen Wang | Spatial subset (S001–S020): annotation verification, category analysis |
-| Jack He | Temporal subset (T001–T020): multi-frame prompts, annotation verification |
-| Liwu Yu | 3D subset (D001–D020): depth/occlusion annotation, ego-motion analysis |
-| Ziyang Leng | Evaluation pipeline, metric implementation, result aggregation, report lead |
-
----
-
-## Citing the Datasets
+## Citing the datasets
 
 ```
-nuScenes: Caesar et al., CVPR 2020.
-DriveLM: Sima et al., ECCV 2024.
+nuScenes:    Caesar et al., CVPR 2020.
+DriveLM:     Sima et al., ECCV 2024.
 NuScenes-QA: Qian et al., AAAI 2024.
+DriveBench:  Xie et al., ICCV 2025.
 ```

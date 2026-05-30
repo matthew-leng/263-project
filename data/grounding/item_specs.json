@@ -1,0 +1,3038 @@
+[
+  {
+    "id": "S001",
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-1077",
+    "image_paths": [
+      "data/images/nuscenes/scene-1077/CAM_FRONT/frame_0004.jpg"
+    ],
+    "question": "Relative to the ego vehicle, where is the NEAREST other vehicle ahead of it?",
+    "options": {
+      "A": "Directly ahead (roughly centered)",
+      "B": "Ahead and to the right",
+      "C": "There is no vehicle ahead",
+      "D": "Ahead and to the left"
+    },
+    "gold_answer": "A",
+    "rationale": "The nearest vehicle ahead is at 21 m forward (range 21 m) and appears on the center of the camera view (box x-center 784/1600).",
+    "pope_probes": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "nearest": {
+        "category": "car",
+        "raw_category": "vehicle.car",
+        "instance": "ed634e83",
+        "attribute": "vehicle.moving",
+        "forward_m": 21.1,
+        "left_m": 0.7,
+        "range_m": 21.1,
+        "in_cam_front": true,
+        "box_2d": [
+          703,
+          478,
+          864,
+          605
+        ],
+        "visibility": "v80-100",
+        "num_lidar_pts": 23
+      },
+      "img_x": 783.5,
+      "n_vehicles_visible": 1
+    },
+    "visual_hint": "Identify the closest vehicle ahead; it should appear on the center."
+  },
+  {
+    "id": "S002",
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-1077",
+    "image_paths": [
+      "data/images/nuscenes/scene-1077/CAM_FRONT/frame_0015.jpg"
+    ],
+    "question": "Relative to the ego vehicle, where is the NEAREST other vehicle ahead of it?",
+    "options": {
+      "A": "Ahead and to the left",
+      "B": "Directly ahead (roughly centered)",
+      "C": "Ahead and to the right",
+      "D": "There is no vehicle ahead"
+    },
+    "gold_answer": "B",
+    "rationale": "The nearest vehicle ahead is at 25 m forward (range 25 m) and appears on the center of the camera view (box x-center 834/1600).",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "nearest": {
+        "category": "car",
+        "raw_category": "vehicle.car",
+        "instance": "ed634e83",
+        "attribute": "vehicle.moving",
+        "forward_m": 24.6,
+        "left_m": -0.2,
+        "range_m": 24.6,
+        "in_cam_front": true,
+        "box_2d": [
+          765,
+          465,
+          903,
+          574
+        ],
+        "visibility": "v80-100",
+        "num_lidar_pts": 21
+      },
+      "img_x": 834.0,
+      "n_vehicles_visible": 1
+    },
+    "visual_hint": "Identify the closest vehicle ahead; it should appear on the center."
+  },
+  {
+    "id": "S003",
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-1094",
+    "image_paths": [
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0024.jpg"
+    ],
+    "question": "Relative to the ego vehicle, where is the NEAREST other vehicle ahead of it?",
+    "options": {
+      "A": "Ahead and to the right",
+      "B": "There is no vehicle ahead",
+      "C": "Directly ahead (roughly centered)",
+      "D": "Ahead and to the left"
+    },
+    "gold_answer": "C",
+    "rationale": "The nearest vehicle ahead is at 25 m forward (range 25 m) and appears on the center of the camera view (box x-center 880/1600).",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "nearest": {
+        "category": "car",
+        "raw_category": "vehicle.car",
+        "instance": "3f81e988",
+        "attribute": "vehicle.moving",
+        "forward_m": 25.2,
+        "left_m": -1.0,
+        "range_m": 25.2,
+        "in_cam_front": true,
+        "box_2d": [
+          826,
+          457,
+          935,
+          567
+        ],
+        "visibility": "v80-100",
+        "num_lidar_pts": 30
+      },
+      "img_x": 880.5,
+      "n_vehicles_visible": 1
+    },
+    "visual_hint": "Identify the closest vehicle ahead; it should appear on the center."
+  },
+  {
+    "id": "S004",
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-1094",
+    "image_paths": [
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0025.jpg"
+    ],
+    "question": "Relative to the ego vehicle, where is the NEAREST other vehicle ahead of it?",
+    "options": {
+      "A": "Ahead and to the right",
+      "B": "There is no vehicle ahead",
+      "C": "Ahead and to the left",
+      "D": "Directly ahead (roughly centered)"
+    },
+    "gold_answer": "D",
+    "rationale": "The nearest vehicle ahead is at 26 m forward (range 26 m) and appears on the center of the camera view (box x-center 872/1600).",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "nearest": {
+        "category": "car",
+        "raw_category": "vehicle.car",
+        "instance": "3f81e988",
+        "attribute": "vehicle.moving",
+        "forward_m": 26.0,
+        "left_m": -0.9,
+        "range_m": 26.0,
+        "in_cam_front": true,
+        "box_2d": [
+          820,
+          454,
+          924,
+          560
+        ],
+        "visibility": "v80-100",
+        "num_lidar_pts": 33
+      },
+      "img_x": 872.0,
+      "n_vehicles_visible": 1
+    },
+    "visual_hint": "Identify the closest vehicle ahead; it should appear on the center."
+  },
+  {
+    "id": "S005",
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-1100",
+    "image_paths": [
+      "data/images/nuscenes/scene-1100/CAM_FRONT/frame_0018.jpg"
+    ],
+    "question": "Relative to the ego vehicle, where is the NEAREST other vehicle ahead of it?",
+    "options": {
+      "A": "Directly ahead (roughly centered)",
+      "B": "Ahead and to the right",
+      "C": "There is no vehicle ahead",
+      "D": "Ahead and to the left"
+    },
+    "gold_answer": "A",
+    "rationale": "The nearest vehicle ahead is at 19 m forward (range 19 m) and appears on the center of the camera view (box x-center 810/1600).",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "nearest": {
+        "category": "car",
+        "raw_category": "vehicle.car",
+        "instance": "0ba56cee",
+        "attribute": "vehicle.moving",
+        "forward_m": 19.0,
+        "left_m": 0.3,
+        "range_m": 19.0,
+        "in_cam_front": true,
+        "box_2d": [
+          657,
+          473,
+          963,
+          616
+        ],
+        "visibility": "v80-100",
+        "num_lidar_pts": 25
+      },
+      "img_x": 810.0,
+      "n_vehicles_visible": 1
+    },
+    "visual_hint": "Identify the closest vehicle ahead; it should appear on the center."
+  },
+  {
+    "id": "S006",
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-1100",
+    "image_paths": [
+      "data/images/nuscenes/scene-1100/CAM_FRONT/frame_0020.jpg"
+    ],
+    "question": "Relative to the ego vehicle, where is the NEAREST other vehicle ahead of it?",
+    "options": {
+      "A": "Ahead and to the left",
+      "B": "Ahead and to the right",
+      "C": "There is no vehicle ahead",
+      "D": "Directly ahead (roughly centered)"
+    },
+    "gold_answer": "B",
+    "rationale": "The nearest vehicle ahead is at 15 m forward (range 16 m) and appears on the right of the camera view (box x-center 1283/1600).",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "nearest": {
+        "category": "car",
+        "raw_category": "vehicle.car",
+        "instance": "0ba56cee",
+        "attribute": "vehicle.moving",
+        "forward_m": 14.9,
+        "left_m": -4.7,
+        "range_m": 15.6,
+        "in_cam_front": true,
+        "box_2d": [
+          1039,
+          482,
+          1527,
+          675
+        ],
+        "visibility": "v80-100",
+        "num_lidar_pts": 73
+      },
+      "img_x": 1283.0,
+      "n_vehicles_visible": 1
+    },
+    "visual_hint": "Identify the closest vehicle ahead; it should appear on the right."
+  },
+  {
+    "id": "S007",
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0061",
+    "image_paths": [
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0000.jpg"
+    ],
+    "question": "Relative to the ego vehicle, where is the NEAREST other vehicle ahead of it?",
+    "options": {
+      "A": "Ahead and to the right",
+      "B": "Directly ahead (roughly centered)",
+      "C": "Ahead and to the left",
+      "D": "There is no vehicle ahead"
+    },
+    "gold_answer": "C",
+    "rationale": "The nearest vehicle ahead is at 16 m forward (range 17 m) and appears on the left of the camera view (box x-center 342/1600).",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "nearest": {
+        "category": "truck",
+        "raw_category": "vehicle.truck",
+        "instance": "e91afa15",
+        "attribute": "vehicle.parked",
+        "forward_m": 16.5,
+        "left_m": 4.5,
+        "range_m": 17.1,
+        "in_cam_front": true,
+        "box_2d": [
+          63,
+          203,
+          622,
+          679
+        ],
+        "visibility": "v80-100",
+        "num_lidar_pts": 495
+      },
+      "img_x": 342.5,
+      "n_vehicles_visible": 1
+    },
+    "visual_hint": "Identify the closest vehicle ahead; it should appear on the left."
+  },
+  {
+    "id": "S008",
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-1077",
+    "image_paths": [
+      "data/images/nuscenes/scene-1077/CAM_FRONT/frame_0003.jpg"
+    ],
+    "question": "Looking at the lane immediately to the ego vehicle's LEFT and the lane immediately to its RIGHT, which adjacent lane(s) contain another vehicle?",
+    "options": {
+      "A": "Vehicles in both adjacent lanes",
+      "B": "A vehicle in the right-adjacent lane only",
+      "C": "No vehicle in either adjacent lane",
+      "D": "A vehicle in the left-adjacent lane only"
+    },
+    "gold_answer": "D",
+    "rationale": "Ground truth: left-adjacent occupied=True, right-adjacent occupied=False.",
+    "pope_probes": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": true,
+      "right": false,
+      "n_vehicles_visible": 1
+    },
+    "visual_hint": "Check for vehicles in the immediately-left and immediately-right lanes."
+  },
+  {
+    "id": "S009",
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-1100",
+    "image_paths": [
+      "data/images/nuscenes/scene-1100/CAM_FRONT/frame_0014.jpg"
+    ],
+    "question": "Looking at the lane immediately to the ego vehicle's LEFT and the lane immediately to its RIGHT, which adjacent lane(s) contain another vehicle?",
+    "options": {
+      "A": "A vehicle in the right-adjacent lane only",
+      "B": "Vehicles in both adjacent lanes",
+      "C": "A vehicle in the left-adjacent lane only",
+      "D": "No vehicle in either adjacent lane"
+    },
+    "gold_answer": "A",
+    "rationale": "Ground truth: left-adjacent occupied=False, right-adjacent occupied=True.",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": false,
+      "right": true,
+      "n_vehicles_visible": 1
+    },
+    "visual_hint": "Check for vehicles in the immediately-left and immediately-right lanes."
+  },
+  {
+    "id": "S010",
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-1100",
+    "image_paths": [
+      "data/images/nuscenes/scene-1100/CAM_FRONT/frame_0019.jpg"
+    ],
+    "question": "Looking at the lane immediately to the ego vehicle's LEFT and the lane immediately to its RIGHT, which adjacent lane(s) contain another vehicle?",
+    "options": {
+      "A": "Vehicles in both adjacent lanes",
+      "B": "A vehicle in the right-adjacent lane only",
+      "C": "No vehicle in either adjacent lane",
+      "D": "A vehicle in the left-adjacent lane only"
+    },
+    "gold_answer": "B",
+    "rationale": "Ground truth: left-adjacent occupied=False, right-adjacent occupied=True.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": false,
+      "right": true,
+      "n_vehicles_visible": 1
+    },
+    "visual_hint": "Check for vehicles in the immediately-left and immediately-right lanes."
+  },
+  {
+    "id": "S011",
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-1077",
+    "image_paths": [
+      "data/images/nuscenes/scene-1077/CAM_FRONT/frame_0002.jpg"
+    ],
+    "question": "Looking at the lane immediately to the ego vehicle's LEFT and the lane immediately to its RIGHT, which adjacent lane(s) contain another vehicle?",
+    "options": {
+      "A": "No vehicle in either adjacent lane",
+      "B": "Vehicles in both adjacent lanes",
+      "C": "A vehicle in the left-adjacent lane only",
+      "D": "A vehicle in the right-adjacent lane only"
+    },
+    "gold_answer": "C",
+    "rationale": "Ground truth: left-adjacent occupied=True, right-adjacent occupied=False.",
+    "pope_probes": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": true,
+      "right": false,
+      "n_vehicles_visible": 2
+    },
+    "visual_hint": "Check for vehicles in the immediately-left and immediately-right lanes."
+  },
+  {
+    "id": "S012",
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-1094",
+    "image_paths": [
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0003.jpg"
+    ],
+    "question": "Looking at the lane immediately to the ego vehicle's LEFT and the lane immediately to its RIGHT, which adjacent lane(s) contain another vehicle?",
+    "options": {
+      "A": "No vehicle in either adjacent lane",
+      "B": "A vehicle in the left-adjacent lane only",
+      "C": "Vehicles in both adjacent lanes",
+      "D": "A vehicle in the right-adjacent lane only"
+    },
+    "gold_answer": "D",
+    "rationale": "Ground truth: left-adjacent occupied=False, right-adjacent occupied=True.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": false,
+      "right": true,
+      "n_vehicles_visible": 2
+    },
+    "visual_hint": "Check for vehicles in the immediately-left and immediately-right lanes."
+  },
+  {
+    "id": "S013",
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-1094",
+    "image_paths": [
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0004.jpg"
+    ],
+    "question": "Looking at the lane immediately to the ego vehicle's LEFT and the lane immediately to its RIGHT, which adjacent lane(s) contain another vehicle?",
+    "options": {
+      "A": "A vehicle in the right-adjacent lane only",
+      "B": "No vehicle in either adjacent lane",
+      "C": "Vehicles in both adjacent lanes",
+      "D": "A vehicle in the left-adjacent lane only"
+    },
+    "gold_answer": "A",
+    "rationale": "Ground truth: left-adjacent occupied=False, right-adjacent occupied=True.",
+    "pope_probes": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": false,
+      "right": true,
+      "n_vehicles_visible": 2
+    },
+    "visual_hint": "Check for vehicles in the immediately-left and immediately-right lanes."
+  },
+  {
+    "id": "S014",
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0061",
+    "image_paths": [
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0000.jpg"
+    ],
+    "question": "Looking at the lane immediately to the ego vehicle's LEFT and the lane immediately to its RIGHT, which adjacent lane(s) contain another vehicle?",
+    "options": {
+      "A": "A vehicle in the right-adjacent lane only",
+      "B": "A vehicle in the left-adjacent lane only",
+      "C": "Vehicles in both adjacent lanes",
+      "D": "No vehicle in either adjacent lane"
+    },
+    "gold_answer": "B",
+    "rationale": "Ground truth: left-adjacent occupied=True, right-adjacent occupied=False.",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": true,
+      "right": false,
+      "n_vehicles_visible": 1
+    },
+    "visual_hint": "Check for vehicles in the immediately-left and immediately-right lanes."
+  },
+  {
+    "id": "S015",
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0103",
+    "image_paths": [
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0008.jpg"
+    ],
+    "question": "Three vehicles are visible ahead. Reading them left-to-right (the LEFTMOST, the MIDDLE, and the RIGHTMOST vehicle), order them from NEAREST to FARTHEST from the ego vehicle:",
+    "options": {
+      "A": "the leftmost vehicle \u2192 the rightmost vehicle \u2192 the middle vehicle",
+      "B": "the middle vehicle \u2192 the rightmost vehicle \u2192 the leftmost vehicle",
+      "C": "the leftmost vehicle \u2192 the middle vehicle \u2192 the rightmost vehicle",
+      "D": "the middle vehicle \u2192 the leftmost vehicle \u2192 the rightmost vehicle"
+    },
+    "gold_answer": "C",
+    "rationale": "GT ranges (m): the leftmost vehicle=6, the middle vehicle=19, the rightmost vehicle=34",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "vehicles": [
+        {
+          "name": "the leftmost vehicle",
+          "range_m": 6.1,
+          "left_m": 3.8
+        },
+        {
+          "name": "the middle vehicle",
+          "range_m": 19.3,
+          "left_m": 7.4
+        },
+        {
+          "name": "the rightmost vehicle",
+          "range_m": 33.6,
+          "left_m": -4.7
+        }
+      ]
+    },
+    "visual_hint": "Confirm three vehicles are visible and horizontally separable (left/middle/right)."
+  },
+  {
+    "id": "S016",
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0655",
+    "image_paths": [
+      "data/images/nuscenes/scene-0655/CAM_FRONT/frame_0016.jpg"
+    ],
+    "question": "Three vehicles are visible ahead. Reading them left-to-right (the LEFTMOST, the MIDDLE, and the RIGHTMOST vehicle), order them from NEAREST to FARTHEST from the ego vehicle:",
+    "options": {
+      "A": "the middle vehicle \u2192 the leftmost vehicle \u2192 the rightmost vehicle",
+      "B": "the leftmost vehicle \u2192 the rightmost vehicle \u2192 the middle vehicle",
+      "C": "the middle vehicle \u2192 the rightmost vehicle \u2192 the leftmost vehicle",
+      "D": "the leftmost vehicle \u2192 the middle vehicle \u2192 the rightmost vehicle"
+    },
+    "gold_answer": "D",
+    "rationale": "GT ranges (m): the leftmost vehicle=16, the middle vehicle=21, the rightmost vehicle=39",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "vehicles": [
+        {
+          "name": "the leftmost vehicle",
+          "range_m": 16.0,
+          "left_m": 8.3
+        },
+        {
+          "name": "the middle vehicle",
+          "range_m": 21.4,
+          "left_m": 8.0
+        },
+        {
+          "name": "the rightmost vehicle",
+          "range_m": 38.9,
+          "left_m": 6.5
+        }
+      ]
+    },
+    "visual_hint": "Confirm three vehicles are visible and horizontally separable (left/middle/right)."
+  },
+  {
+    "id": "S017",
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0061",
+    "image_paths": [
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0007.jpg"
+    ],
+    "question": "Three vehicles are visible ahead. Reading them left-to-right (the LEFTMOST, the MIDDLE, and the RIGHTMOST vehicle), order them from NEAREST to FARTHEST from the ego vehicle:",
+    "options": {
+      "A": "the rightmost vehicle \u2192 the leftmost vehicle \u2192 the middle vehicle",
+      "B": "the middle vehicle \u2192 the leftmost vehicle \u2192 the rightmost vehicle",
+      "C": "the leftmost vehicle \u2192 the rightmost vehicle \u2192 the middle vehicle",
+      "D": "the leftmost vehicle \u2192 the middle vehicle \u2192 the rightmost vehicle"
+    },
+    "gold_answer": "A",
+    "rationale": "GT ranges (m): the leftmost vehicle=26, the middle vehicle=35, the rightmost vehicle=19",
+    "pope_probes": [
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "vehicles": [
+        {
+          "name": "the leftmost vehicle",
+          "range_m": 26.5,
+          "left_m": 2.6
+        },
+        {
+          "name": "the middle vehicle",
+          "range_m": 35.2,
+          "left_m": -11.2
+        },
+        {
+          "name": "the rightmost vehicle",
+          "range_m": 19.3,
+          "left_m": -7.7
+        }
+      ]
+    },
+    "visual_hint": "Confirm three vehicles are visible and horizontally separable (left/middle/right)."
+  },
+  {
+    "id": "S018",
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0061",
+    "image_paths": [
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0006.jpg"
+    ],
+    "question": "Three vehicles are visible ahead. Reading them left-to-right (the LEFTMOST, the MIDDLE, and the RIGHTMOST vehicle), order them from NEAREST to FARTHEST from the ego vehicle:",
+    "options": {
+      "A": "the middle vehicle \u2192 the leftmost vehicle \u2192 the rightmost vehicle",
+      "B": "the rightmost vehicle \u2192 the leftmost vehicle \u2192 the middle vehicle",
+      "C": "the leftmost vehicle \u2192 the rightmost vehicle \u2192 the middle vehicle",
+      "D": "the leftmost vehicle \u2192 the middle vehicle \u2192 the rightmost vehicle"
+    },
+    "gold_answer": "B",
+    "rationale": "GT ranges (m): the leftmost vehicle=28, the middle vehicle=36, the rightmost vehicle=20",
+    "pope_probes": [
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "vehicles": [
+        {
+          "name": "the leftmost vehicle",
+          "range_m": 28.3,
+          "left_m": 2.1
+        },
+        {
+          "name": "the middle vehicle",
+          "range_m": 36.0,
+          "left_m": -10.0
+        },
+        {
+          "name": "the rightmost vehicle",
+          "range_m": 20.1,
+          "left_m": -7.3
+        }
+      ]
+    },
+    "visual_hint": "Confirm three vehicles are visible and horizontally separable (left/middle/right)."
+  },
+  {
+    "id": "S019",
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0061",
+    "image_paths": [
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0008.jpg"
+    ],
+    "question": "Three vehicles are visible ahead. Reading them left-to-right (the LEFTMOST, the MIDDLE, and the RIGHTMOST vehicle), order them from NEAREST to FARTHEST from the ego vehicle:",
+    "options": {
+      "A": "the middle vehicle \u2192 the leftmost vehicle \u2192 the rightmost vehicle",
+      "B": "the leftmost vehicle \u2192 the middle vehicle \u2192 the rightmost vehicle",
+      "C": "the rightmost vehicle \u2192 the middle vehicle \u2192 the leftmost vehicle",
+      "D": "the leftmost vehicle \u2192 the rightmost vehicle \u2192 the middle vehicle"
+    },
+    "gold_answer": "C",
+    "rationale": "GT ranges (m): the leftmost vehicle=35, the middle vehicle=25, the rightmost vehicle=19",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "vehicles": [
+        {
+          "name": "the leftmost vehicle",
+          "range_m": 34.6,
+          "left_m": 17.7
+        },
+        {
+          "name": "the middle vehicle",
+          "range_m": 24.8,
+          "left_m": 3.1
+        },
+        {
+          "name": "the rightmost vehicle",
+          "range_m": 18.9,
+          "left_m": -8.1
+        }
+      ]
+    },
+    "visual_hint": "Confirm three vehicles are visible and horizontally separable (left/middle/right)."
+  },
+  {
+    "id": "S020",
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0553",
+    "image_paths": [
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0008.jpg"
+    ],
+    "question": "Three vehicles are visible ahead. Reading them left-to-right (the LEFTMOST, the MIDDLE, and the RIGHTMOST vehicle), order them from NEAREST to FARTHEST from the ego vehicle:",
+    "options": {
+      "A": "the middle vehicle \u2192 the leftmost vehicle \u2192 the rightmost vehicle",
+      "B": "the leftmost vehicle \u2192 the rightmost vehicle \u2192 the middle vehicle",
+      "C": "the leftmost vehicle \u2192 the middle vehicle \u2192 the rightmost vehicle",
+      "D": "the rightmost vehicle \u2192 the leftmost vehicle \u2192 the middle vehicle"
+    },
+    "gold_answer": "D",
+    "rationale": "GT ranges (m): the leftmost vehicle=24, the middle vehicle=34, the rightmost vehicle=18",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "vehicles": [
+        {
+          "name": "the leftmost vehicle",
+          "range_m": 24.3,
+          "left_m": 10.5
+        },
+        {
+          "name": "the middle vehicle",
+          "range_m": 33.7,
+          "left_m": 8.9
+        },
+        {
+          "name": "the rightmost vehicle",
+          "range_m": 18.1,
+          "left_m": 1.3
+        }
+      ]
+    },
+    "visual_hint": "Confirm three vehicles are visible and horizontally separable (left/middle/right)."
+  },
+  {
+    "id": "T001",
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0103",
+    "image_paths": [
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0011.jpg",
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0013.jpg",
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0015.jpg"
+    ],
+    "question": "Track the vehicle ahead across the three frames (in order). Over this sequence, what does that vehicle do relative to the ego vehicle?",
+    "options": {
+      "A": "It gets closer to the ego vehicle (approaches)",
+      "B": "It gets farther from the ego vehicle (moves away)",
+      "C": "It stays at a roughly constant position",
+      "D": "It moves laterally across the field of view"
+    },
+    "gold_answer": "A",
+    "rationale": "GT range 21\u219212 m, lateral -4\u2192-4 m \u2192 approaching.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        20.9,
+        15.7,
+        12.4
+      ],
+      "left_seq": [
+        -4.5,
+        -4.4,
+        -4.4
+      ],
+      "label": "approaching"
+    },
+    "visual_hint": "Confirm the same vehicle is followable across all three frames."
+  },
+  {
+    "id": "T002",
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0757",
+    "image_paths": [
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0017.jpg",
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0019.jpg",
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0021.jpg"
+    ],
+    "question": "Track the vehicle ahead across the three frames (in order). Over this sequence, what does that vehicle do relative to the ego vehicle?",
+    "options": {
+      "A": "It gets farther from the ego vehicle (moves away)",
+      "B": "It moves laterally across the field of view",
+      "C": "It gets closer to the ego vehicle (approaches)",
+      "D": "It stays at a roughly constant position"
+    },
+    "gold_answer": "B",
+    "rationale": "GT range 22\u219229 m, lateral 1\u219215 m \u2192 crossing_left.",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        21.9,
+        24.7,
+        29.4
+      ],
+      "left_seq": [
+        0.6,
+        7.8,
+        15.1
+      ],
+      "label": "crossing_left"
+    },
+    "visual_hint": "Confirm the same vehicle is followable across all three frames."
+  },
+  {
+    "id": "T003",
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0553",
+    "image_paths": [
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0005.jpg",
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0007.jpg",
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0009.jpg"
+    ],
+    "question": "Track the vehicle ahead across the three frames (in order). Over this sequence, what does that vehicle do relative to the ego vehicle?",
+    "options": {
+      "A": "It gets farther from the ego vehicle (moves away)",
+      "B": "It gets closer to the ego vehicle (approaches)",
+      "C": "It moves laterally across the field of view",
+      "D": "It stays at a roughly constant position"
+    },
+    "gold_answer": "C",
+    "rationale": "GT range 23\u219218 m, lateral 14\u2192-4 m \u2192 crossing_right.",
+    "pope_probes": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        23.4,
+        19.2,
+        18.2
+      ],
+      "left_seq": [
+        14.1,
+        5.9,
+        -3.6
+      ],
+      "label": "crossing_right"
+    },
+    "visual_hint": "Confirm the same vehicle is followable across all three frames."
+  },
+  {
+    "id": "T004",
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0061",
+    "image_paths": [
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0021.jpg",
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0023.jpg",
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0025.jpg"
+    ],
+    "question": "Track the vehicle ahead across the three frames (in order). Over this sequence, what does that vehicle do relative to the ego vehicle?",
+    "options": {
+      "A": "It moves laterally across the field of view",
+      "B": "It gets closer to the ego vehicle (approaches)",
+      "C": "It gets farther from the ego vehicle (moves away)",
+      "D": "It stays at a roughly constant position"
+    },
+    "gold_answer": "D",
+    "rationale": "GT range 13\u219210 m, lateral 4\u21922 m \u2192 constant.",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        12.8,
+        11.5,
+        10.3
+      ],
+      "left_seq": [
+        3.9,
+        2.7,
+        1.7
+      ],
+      "label": "constant"
+    },
+    "visual_hint": "Confirm the same vehicle is followable across all three frames."
+  },
+  {
+    "id": "T005",
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0553",
+    "image_paths": [
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0026.jpg",
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0028.jpg",
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0030.jpg"
+    ],
+    "question": "Track the vehicle ahead across the three frames (in order). Over this sequence, what does that vehicle do relative to the ego vehicle?",
+    "options": {
+      "A": "It moves laterally across the field of view",
+      "B": "It gets farther from the ego vehicle (moves away)",
+      "C": "It stays at a roughly constant position",
+      "D": "It gets closer to the ego vehicle (approaches)"
+    },
+    "gold_answer": "A",
+    "rationale": "GT range 23\u219222 m, lateral 9\u2192-11 m \u2192 crossing_right.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        22.6,
+        20.0,
+        22.2
+      ],
+      "left_seq": [
+        9.4,
+        -0.6,
+        -11.3
+      ],
+      "label": "crossing_right"
+    },
+    "visual_hint": "Confirm the same vehicle is followable across all three frames."
+  },
+  {
+    "id": "T006",
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0553",
+    "image_paths": [
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0022.jpg",
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0024.jpg",
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0026.jpg"
+    ],
+    "question": "Track the vehicle ahead across the three frames (in order). Over this sequence, what does that vehicle do relative to the ego vehicle?",
+    "options": {
+      "A": "It stays at a roughly constant position",
+      "B": "It moves laterally across the field of view",
+      "C": "It gets farther from the ego vehicle (moves away)",
+      "D": "It gets closer to the ego vehicle (approaches)"
+    },
+    "gold_answer": "B",
+    "rationale": "GT range 22\u219226 m, lateral 3\u2192-14 m \u2192 crossing_right.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        22.0,
+        22.0,
+        25.5
+      ],
+      "left_seq": [
+        3.3,
+        -6.7,
+        -14.4
+      ],
+      "label": "crossing_right"
+    },
+    "visual_hint": "Confirm the same vehicle is followable across all three frames."
+  },
+  {
+    "id": "T007",
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0757",
+    "image_paths": [
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0020.jpg",
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0022.jpg",
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0024.jpg"
+    ],
+    "question": "Track the vehicle ahead across the three frames (in order). Over this sequence, what does that vehicle do relative to the ego vehicle?",
+    "options": {
+      "A": "It gets closer to the ego vehicle (approaches)",
+      "B": "It stays at a roughly constant position",
+      "C": "It moves laterally across the field of view",
+      "D": "It gets farther from the ego vehicle (moves away)"
+    },
+    "gold_answer": "C",
+    "rationale": "GT range 21\u219218 m, lateral 9\u2192-6 m \u2192 crossing_right.",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        20.9,
+        17.6,
+        17.5
+      ],
+      "left_seq": [
+        8.6,
+        1.1,
+        -6.5
+      ],
+      "label": "crossing_right"
+    },
+    "visual_hint": "Confirm the same vehicle is followable across all three frames."
+  },
+  {
+    "id": "T008",
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0553",
+    "image_paths": [
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0005.jpg",
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0007.jpg",
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0009.jpg"
+    ],
+    "question": "Given the vehicle's trajectory over the three frames shown, what is it MOST LIKELY to do immediately next?",
+    "options": {
+      "A": "Continue getting closer / likely require the ego to slow",
+      "B": "Continue moving away into the distance",
+      "C": "Remain stationary directly ahead",
+      "D": "Continue moving across and exit the lane/view"
+    },
+    "gold_answer": "D",
+    "rationale": "GT trend: range 23\u219218 m, lateral 14\u2192-4 m \u2192 crossing_right.",
+    "pope_probes": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        23.4,
+        19.2,
+        18.2
+      ],
+      "left_seq": [
+        14.1,
+        5.9,
+        -3.6
+      ],
+      "label": "crossing_right"
+    },
+    "visual_hint": "Extrapolate the observed motion trend."
+  },
+  {
+    "id": "T009",
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0553",
+    "image_paths": [
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0026.jpg",
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0028.jpg",
+      "data/images/nuscenes/scene-0553/CAM_FRONT/frame_0030.jpg"
+    ],
+    "question": "Given the vehicle's trajectory over the three frames shown, what is it MOST LIKELY to do immediately next?",
+    "options": {
+      "A": "Continue moving across and exit the lane/view",
+      "B": "Continue getting closer / likely require the ego to slow",
+      "C": "Remain stationary directly ahead",
+      "D": "Continue moving away into the distance"
+    },
+    "gold_answer": "A",
+    "rationale": "GT trend: range 23\u219222 m, lateral 9\u2192-11 m \u2192 crossing_right.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        22.6,
+        20.0,
+        22.2
+      ],
+      "left_seq": [
+        9.4,
+        -0.6,
+        -11.3
+      ],
+      "label": "crossing_right"
+    },
+    "visual_hint": "Extrapolate the observed motion trend."
+  },
+  {
+    "id": "T010",
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0757",
+    "image_paths": [
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0017.jpg",
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0019.jpg",
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0021.jpg"
+    ],
+    "question": "Given the vehicle's trajectory over the three frames shown, what is it MOST LIKELY to do immediately next?",
+    "options": {
+      "A": "Continue getting closer / likely require the ego to slow",
+      "B": "Continue moving across and exit the lane/view",
+      "C": "Continue moving away into the distance",
+      "D": "Remain stationary directly ahead"
+    },
+    "gold_answer": "B",
+    "rationale": "GT trend: range 22\u219229 m, lateral 1\u219215 m \u2192 crossing_left.",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        21.9,
+        24.7,
+        29.4
+      ],
+      "left_seq": [
+        0.6,
+        7.8,
+        15.1
+      ],
+      "label": "crossing_left"
+    },
+    "visual_hint": "Extrapolate the observed motion trend."
+  },
+  {
+    "id": "T011",
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0757",
+    "image_paths": [
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0020.jpg",
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0022.jpg",
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0024.jpg"
+    ],
+    "question": "Given the vehicle's trajectory over the three frames shown, what is it MOST LIKELY to do immediately next?",
+    "options": {
+      "A": "Remain stationary directly ahead",
+      "B": "Continue moving away into the distance",
+      "C": "Continue moving across and exit the lane/view",
+      "D": "Continue getting closer / likely require the ego to slow"
+    },
+    "gold_answer": "C",
+    "rationale": "GT trend: range 21\u219218 m, lateral 9\u2192-6 m \u2192 crossing_right.",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        20.9,
+        17.6,
+        17.5
+      ],
+      "left_seq": [
+        8.6,
+        1.1,
+        -6.5
+      ],
+      "label": "crossing_right"
+    },
+    "visual_hint": "Extrapolate the observed motion trend."
+  },
+  {
+    "id": "T012",
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0103",
+    "image_paths": [
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0011.jpg",
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0013.jpg",
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0015.jpg"
+    ],
+    "question": "Given the vehicle's trajectory over the three frames shown, what is it MOST LIKELY to do immediately next?",
+    "options": {
+      "A": "Continue moving across and exit the lane/view",
+      "B": "Continue moving away into the distance",
+      "C": "Remain stationary directly ahead",
+      "D": "Continue getting closer / likely require the ego to slow"
+    },
+    "gold_answer": "D",
+    "rationale": "GT trend: range 21\u219212 m, lateral -4\u2192-4 m \u2192 approaching.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        20.9,
+        15.7,
+        12.4
+      ],
+      "left_seq": [
+        -4.5,
+        -4.4,
+        -4.4
+      ],
+      "label": "approaching"
+    },
+    "visual_hint": "Extrapolate the observed motion trend."
+  },
+  {
+    "id": "T013",
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0061",
+    "image_paths": [
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0003.jpg",
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0005.jpg",
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0007.jpg"
+    ],
+    "question": "Given the vehicle's trajectory over the three frames shown, what is it MOST LIKELY to do immediately next?",
+    "options": {
+      "A": "Continue getting closer / likely require the ego to slow",
+      "B": "Continue moving across and exit the lane/view",
+      "C": "Continue moving away into the distance",
+      "D": "Remain stationary directly ahead"
+    },
+    "gold_answer": "A",
+    "rationale": "GT trend: range 26\u219219 m, lateral -7\u2192-8 m \u2192 approaching.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        25.5,
+        21.5,
+        19.3
+      ],
+      "left_seq": [
+        -6.6,
+        -7.0,
+        -7.7
+      ],
+      "label": "approaching"
+    },
+    "visual_hint": "Extrapolate the observed motion trend."
+  },
+  {
+    "id": "T014",
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0103",
+    "image_paths": [
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0012.jpg",
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0014.jpg",
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0016.jpg"
+    ],
+    "question": "Given the vehicle's trajectory over the three frames shown, what is it MOST LIKELY to do immediately next?",
+    "options": {
+      "A": "Remain stationary directly ahead",
+      "B": "Continue getting closer / likely require the ego to slow",
+      "C": "Continue moving away into the distance",
+      "D": "Continue moving across and exit the lane/view"
+    },
+    "gold_answer": "B",
+    "rationale": "GT trend: range 18\u219212 m, lateral -4\u2192-4 m \u2192 approaching.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "range_seq": [
+        17.7,
+        13.8,
+        11.5
+      ],
+      "left_seq": [
+        -4.5,
+        -4.4,
+        -4.4
+      ],
+      "label": "approaching"
+    },
+    "visual_hint": "Extrapolate the observed motion trend."
+  },
+  {
+    "id": "T015",
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-1094",
+    "image_paths": [
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0003.jpg",
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0005.jpg",
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0007.jpg"
+    ],
+    "question": "Observe the traffic light controlling the ego vehicle's lane across the three frames. What transition does it undergo?",
+    "options": {
+      "A": "The light stays red throughout",
+      "B": "Green \u2192 Red/Amber (the ego stops)",
+      "C": "Red \u2192 Green (the ego proceeds)",
+      "D": "The light stays green throughout"
+    },
+    "gold_answer": "C",
+    "rationale": "Ego-motion proxy: speeds [0.6, 1.8, 2.6] m/s \u2192 stopped_to_moving. REFINER MUST read the actual light color across frames and set gold accordingly.",
+    "pope_probes": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "ego_speeds": [
+        0.64,
+        1.75,
+        2.65
+      ],
+      "proxy_label": "stopped_to_moving",
+      "NEEDS_VISUAL_GOLD": true
+    },
+    "visual_hint": "Read the traffic-light color in each frame; the ego-motion proxy is only a hint."
+  },
+  {
+    "id": "T016",
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-1094",
+    "image_paths": [
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0004.jpg",
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0006.jpg",
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0008.jpg"
+    ],
+    "question": "Observe the traffic light controlling the ego vehicle's lane across the three frames. What transition does it undergo?",
+    "options": {
+      "A": "The light stays red throughout",
+      "B": "Green \u2192 Red/Amber (the ego stops)",
+      "C": "The light stays green throughout",
+      "D": "Red \u2192 Green (the ego proceeds)"
+    },
+    "gold_answer": "D",
+    "rationale": "Ego-motion proxy: speeds [1.2, 2.3, 2.8] m/s \u2192 stopped_to_moving. REFINER MUST read the actual light color across frames and set gold accordingly.",
+    "pope_probes": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "ego_speeds": [
+        1.19,
+        2.29,
+        2.75
+      ],
+      "proxy_label": "stopped_to_moving",
+      "NEEDS_VISUAL_GOLD": true
+    },
+    "visual_hint": "Read the traffic-light color in each frame; the ego-motion proxy is only a hint."
+  },
+  {
+    "id": "T017",
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0757",
+    "image_paths": [
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0011.jpg",
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0013.jpg",
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0015.jpg"
+    ],
+    "question": "Observe the traffic light controlling the ego vehicle's lane across the three frames. What transition does it undergo?",
+    "options": {
+      "A": "Green \u2192 Red/Amber (the ego stops)",
+      "B": "The light stays red throughout",
+      "C": "Red \u2192 Green (the ego proceeds)",
+      "D": "The light stays green throughout"
+    },
+    "gold_answer": "A",
+    "rationale": "Ego-motion proxy: speeds [2.6, 2.1, 1.4] m/s \u2192 moving_to_stopped. REFINER MUST read the actual light color across frames and set gold accordingly.",
+    "pope_probes": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "ego_speeds": [
+        2.58,
+        2.06,
+        1.35
+      ],
+      "proxy_label": "moving_to_stopped",
+      "NEEDS_VISUAL_GOLD": true
+    },
+    "visual_hint": "Read the traffic-light color in each frame; the ego-motion proxy is only a hint."
+  },
+  {
+    "id": "T018",
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0103",
+    "image_paths": [
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0011.jpg",
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0013.jpg",
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0015.jpg"
+    ],
+    "question": "Observe the traffic light controlling the ego vehicle's lane across the three frames. What transition does it undergo?",
+    "options": {
+      "A": "The light stays red throughout",
+      "B": "Green \u2192 Red/Amber (the ego stops)",
+      "C": "Red \u2192 Green (the ego proceeds)",
+      "D": "The light stays green throughout"
+    },
+    "gold_answer": "B",
+    "rationale": "Ego-motion proxy: speeds [7.2, 4.7, 2.4] m/s \u2192 moving_to_stopped. REFINER MUST read the actual light color across frames and set gold accordingly.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "ego_speeds": [
+        7.25,
+        4.67,
+        2.4
+      ],
+      "proxy_label": "moving_to_stopped",
+      "NEEDS_VISUAL_GOLD": true
+    },
+    "visual_hint": "Read the traffic-light color in each frame; the ego-motion proxy is only a hint."
+  },
+  {
+    "id": "T019",
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0103",
+    "image_paths": [
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0010.jpg",
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0012.jpg",
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0014.jpg"
+    ],
+    "question": "Observe the traffic light controlling the ego vehicle's lane across the three frames. What transition does it undergo?",
+    "options": {
+      "A": "Red \u2192 Green (the ego proceeds)",
+      "B": "The light stays green throughout",
+      "C": "Green \u2192 Red/Amber (the ego stops)",
+      "D": "The light stays red throughout"
+    },
+    "gold_answer": "C",
+    "rationale": "Ego-motion proxy: speeds [8.3, 6.0, 3.5] m/s \u2192 moving_to_stopped. REFINER MUST read the actual light color across frames and set gold accordingly.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "ego_speeds": [
+        8.35,
+        6.05,
+        3.54
+      ],
+      "proxy_label": "moving_to_stopped",
+      "NEEDS_VISUAL_GOLD": true
+    },
+    "visual_hint": "Read the traffic-light color in each frame; the ego-motion proxy is only a hint."
+  },
+  {
+    "id": "T020",
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0757",
+    "image_paths": [
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0013.jpg",
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0015.jpg",
+      "data/images/nuscenes/scene-0757/CAM_FRONT/frame_0017.jpg"
+    ],
+    "question": "Observe the traffic light controlling the ego vehicle's lane across the three frames. What transition does it undergo?",
+    "options": {
+      "A": "The light stays red throughout",
+      "B": "The light stays green throughout",
+      "C": "Red \u2192 Green (the ego proceeds)",
+      "D": "Green \u2192 Red/Amber (the ego stops)"
+    },
+    "gold_answer": "D",
+    "rationale": "Ego-motion proxy: speeds [2.1, 1.4, 0.5] m/s \u2192 moving_to_stopped. REFINER MUST read the actual light color across frames and set gold accordingly.",
+    "pope_probes": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "ego_speeds": [
+        2.06,
+        1.35,
+        0.46
+      ],
+      "proxy_label": "moving_to_stopped",
+      "NEEDS_VISUAL_GOLD": true
+    },
+    "visual_hint": "Read the traffic-light color in each frame; the ego-motion proxy is only a hint."
+  },
+  {
+    "id": "D001",
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0655",
+    "image_paths": [
+      "data/images/nuscenes/scene-0655/CAM_FRONT/frame_0033.jpg"
+    ],
+    "question": "Two vehicles are visible ahead: one to the left and one to the right. Using monocular depth cues, which one is CLOSER to the ego vehicle?",
+    "options": {
+      "A": "The left vehicle is closer",
+      "B": "The right vehicle is closer",
+      "C": "They are at the same distance",
+      "D": "Cannot be determined from the image"
+    },
+    "gold_answer": "A",
+    "rationale": "GT ranges: left vehicle=8 m, right vehicle=41 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": {
+        "range_m": 8.4,
+        "left_m": 5.6
+      },
+      "right": {
+        "range_m": 40.7,
+        "left_m": 12.1
+      }
+    },
+    "visual_hint": "Confirm one vehicle is clearly left and the other clearly right."
+  },
+  {
+    "id": "D002",
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0103",
+    "image_paths": [
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0005.jpg"
+    ],
+    "question": "Two vehicles are visible ahead: one to the left and one to the right. Using monocular depth cues, which one is CLOSER to the ego vehicle?",
+    "options": {
+      "A": "Cannot be determined from the image",
+      "B": "The left vehicle is closer",
+      "C": "They are at the same distance",
+      "D": "The right vehicle is closer"
+    },
+    "gold_answer": "B",
+    "rationale": "GT ranges: left vehicle=8 m, right vehicle=32 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": {
+        "range_m": 7.8,
+        "left_m": 4.1
+      },
+      "right": {
+        "range_m": 32.1,
+        "left_m": 5.5
+      }
+    },
+    "visual_hint": "Confirm one vehicle is clearly left and the other clearly right."
+  },
+  {
+    "id": "D003",
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0061",
+    "image_paths": [
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0001.jpg"
+    ],
+    "question": "Two vehicles are visible ahead: one to the left and one to the right. Using monocular depth cues, which one is CLOSER to the ego vehicle?",
+    "options": {
+      "A": "The right vehicle is closer",
+      "B": "They are at the same distance",
+      "C": "The left vehicle is closer",
+      "D": "Cannot be determined from the image"
+    },
+    "gold_answer": "C",
+    "rationale": "GT ranges: left vehicle=13 m, right vehicle=33 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": {
+        "range_m": 12.8,
+        "left_m": 4.5
+      },
+      "right": {
+        "range_m": 33.2,
+        "left_m": -6.2
+      }
+    },
+    "visual_hint": "Confirm one vehicle is clearly left and the other clearly right."
+  },
+  {
+    "id": "D004",
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0061",
+    "image_paths": [
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0002.jpg"
+    ],
+    "question": "Two vehicles are visible ahead: one to the left and one to the right. Using monocular depth cues, which one is CLOSER to the ego vehicle?",
+    "options": {
+      "A": "They are at the same distance",
+      "B": "The right vehicle is closer",
+      "C": "Cannot be determined from the image",
+      "D": "The left vehicle is closer"
+    },
+    "gold_answer": "D",
+    "rationale": "GT ranges: left vehicle=8 m, right vehicle=29 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": {
+        "range_m": 8.5,
+        "left_m": 4.4
+      },
+      "right": {
+        "range_m": 28.7,
+        "left_m": -6.4
+      }
+    },
+    "visual_hint": "Confirm one vehicle is clearly left and the other clearly right."
+  },
+  {
+    "id": "D005",
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0655",
+    "image_paths": [
+      "data/images/nuscenes/scene-0655/CAM_FRONT/frame_0024.jpg"
+    ],
+    "question": "Two vehicles are visible ahead: one to the left and one to the right. Using monocular depth cues, which one is CLOSER to the ego vehicle?",
+    "options": {
+      "A": "The left vehicle is closer",
+      "B": "They are at the same distance",
+      "C": "The right vehicle is closer",
+      "D": "Cannot be determined from the image"
+    },
+    "gold_answer": "A",
+    "rationale": "GT ranges: left vehicle=10 m, right vehicle=30 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": {
+        "range_m": 9.9,
+        "left_m": 5.7
+      },
+      "right": {
+        "range_m": 29.7,
+        "left_m": -15.4
+      }
+    },
+    "visual_hint": "Confirm one vehicle is clearly left and the other clearly right."
+  },
+  {
+    "id": "D006",
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0796",
+    "image_paths": [
+      "data/images/nuscenes/scene-0796/CAM_FRONT/frame_0011.jpg"
+    ],
+    "question": "Two vehicles are visible ahead: one to the left and one to the right. Using monocular depth cues, which one is CLOSER to the ego vehicle?",
+    "options": {
+      "A": "They are at the same distance",
+      "B": "The left vehicle is closer",
+      "C": "Cannot be determined from the image",
+      "D": "The right vehicle is closer"
+    },
+    "gold_answer": "B",
+    "rationale": "GT ranges: left vehicle=16 m, right vehicle=30 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": {
+        "range_m": 16.2,
+        "left_m": 6.9
+      },
+      "right": {
+        "range_m": 30.5,
+        "left_m": -8.0
+      }
+    },
+    "visual_hint": "Confirm one vehicle is clearly left and the other clearly right."
+  },
+  {
+    "id": "D007",
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0103",
+    "image_paths": [
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0009.jpg"
+    ],
+    "question": "Two vehicles are visible ahead: one to the left and one to the right. Using monocular depth cues, which one is CLOSER to the ego vehicle?",
+    "options": {
+      "A": "They are at the same distance",
+      "B": "The right vehicle is closer",
+      "C": "The left vehicle is closer",
+      "D": "Cannot be determined from the image"
+    },
+    "gold_answer": "C",
+    "rationale": "GT ranges: left vehicle=15 m, right vehicle=29 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "left": {
+        "range_m": 15.3,
+        "left_m": 7.5
+      },
+      "right": {
+        "range_m": 29.1,
+        "left_m": -4.5
+      }
+    },
+    "visual_hint": "Confirm one vehicle is clearly left and the other clearly right."
+  },
+  {
+    "id": "D008",
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0103",
+    "image_paths": [
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0025.jpg"
+    ],
+    "question": "One vehicle in the scene is partially occluded (hidden) by another vehicle. What is the depth relationship between the occluded vehicle and the one in front of it?",
+    "options": {
+      "A": "No vehicle is occluded in this scene",
+      "B": "Both vehicles are at the same distance",
+      "C": "The partially occluded vehicle is CLOSER than the one occluding it",
+      "D": "The partially occluded vehicle is FARTHER than the one occluding it"
+    },
+    "gold_answer": "D",
+    "rationale": "GT: occluded vehicle range=16 m (visibility v0-40), occluder range=9 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "occluder": {
+        "range_m": 8.8,
+        "left_m": 5.9,
+        "box_2d": [
+          -2639,
+          532,
+          60,
+          1495
+        ]
+      },
+      "occluded": {
+        "range_m": 15.6,
+        "left_m": 9.1,
+        "box_2d": [
+          -594,
+          535,
+          88,
+          803
+        ],
+        "visibility": "v0-40"
+      }
+    },
+    "visual_hint": "Confirm one vehicle is visibly partially hidden behind another."
+  },
+  {
+    "id": "D009",
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0655",
+    "image_paths": [
+      "data/images/nuscenes/scene-0655/CAM_FRONT/frame_0029.jpg"
+    ],
+    "question": "One vehicle in the scene is partially occluded (hidden) by another vehicle. What is the depth relationship between the occluded vehicle and the one in front of it?",
+    "options": {
+      "A": "The partially occluded vehicle is FARTHER than the one occluding it",
+      "B": "The partially occluded vehicle is CLOSER than the one occluding it",
+      "C": "No vehicle is occluded in this scene",
+      "D": "Both vehicles are at the same distance"
+    },
+    "gold_answer": "A",
+    "rationale": "GT: occluded vehicle range=26 m (visibility v0-40), occluder range=12 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "occluder": {
+        "range_m": 11.6,
+        "left_m": -4.8,
+        "box_2d": [
+          1164,
+          -106,
+          2735,
+          959
+        ]
+      },
+      "occluded": {
+        "range_m": 25.9,
+        "left_m": -14.5,
+        "box_2d": [
+          1575,
+          479,
+          1973,
+          588
+        ],
+        "visibility": "v0-40"
+      }
+    },
+    "visual_hint": "Confirm one vehicle is visibly partially hidden behind another."
+  },
+  {
+    "id": "D010",
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0655",
+    "image_paths": [
+      "data/images/nuscenes/scene-0655/CAM_FRONT/frame_0029.jpg"
+    ],
+    "question": "One vehicle in the scene is partially occluded (hidden) by another vehicle. What is the depth relationship between the occluded vehicle and the one in front of it?",
+    "options": {
+      "A": "The partially occluded vehicle is CLOSER than the one occluding it",
+      "B": "The partially occluded vehicle is FARTHER than the one occluding it",
+      "C": "No vehicle is occluded in this scene",
+      "D": "Both vehicles are at the same distance"
+    },
+    "gold_answer": "B",
+    "rationale": "GT: occluded vehicle range=28 m (visibility v0-40), occluder range=12 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "occluder": {
+        "range_m": 11.6,
+        "left_m": -4.8,
+        "box_2d": [
+          1164,
+          -106,
+          2735,
+          959
+        ]
+      },
+      "occluded": {
+        "range_m": 28.1,
+        "left_m": -14.2,
+        "box_2d": [
+          1476,
+          460,
+          1806,
+          562
+        ],
+        "visibility": "v0-40"
+      }
+    },
+    "visual_hint": "Confirm one vehicle is visibly partially hidden behind another."
+  },
+  {
+    "id": "D011",
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0916",
+    "image_paths": [
+      "data/images/nuscenes/scene-0916/CAM_FRONT/frame_0023.jpg"
+    ],
+    "question": "One vehicle in the scene is partially occluded (hidden) by another vehicle. What is the depth relationship between the occluded vehicle and the one in front of it?",
+    "options": {
+      "A": "No vehicle is occluded in this scene",
+      "B": "The partially occluded vehicle is CLOSER than the one occluding it",
+      "C": "The partially occluded vehicle is FARTHER than the one occluding it",
+      "D": "Both vehicles are at the same distance"
+    },
+    "gold_answer": "C",
+    "rationale": "GT: occluded vehicle range=30 m (visibility v0-40), occluder range=10 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "occluder": {
+        "range_m": 9.7,
+        "left_m": -5.9,
+        "box_2d": [
+          1468,
+          454,
+          2972,
+          882
+        ]
+      },
+      "occluded": {
+        "range_m": 30.3,
+        "left_m": -14.6,
+        "box_2d": [
+          1435,
+          490,
+          1725,
+          573
+        ],
+        "visibility": "v0-40"
+      }
+    },
+    "visual_hint": "Confirm one vehicle is visibly partially hidden behind another."
+  },
+  {
+    "id": "D012",
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0916",
+    "image_paths": [
+      "data/images/nuscenes/scene-0916/CAM_FRONT/frame_0028.jpg"
+    ],
+    "question": "One vehicle in the scene is partially occluded (hidden) by another vehicle. What is the depth relationship between the occluded vehicle and the one in front of it?",
+    "options": {
+      "A": "No vehicle is occluded in this scene",
+      "B": "The partially occluded vehicle is CLOSER than the one occluding it",
+      "C": "Both vehicles are at the same distance",
+      "D": "The partially occluded vehicle is FARTHER than the one occluding it"
+    },
+    "gold_answer": "D",
+    "rationale": "GT: occluded vehicle range=26 m (visibility v40-60), occluder range=10 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "occluder": {
+        "range_m": 9.7,
+        "left_m": -6.0,
+        "box_2d": [
+          1520,
+          485,
+          2935,
+          888
+        ]
+      },
+      "occluded": {
+        "range_m": 26.3,
+        "left_m": -13.9,
+        "box_2d": [
+          1516,
+          475,
+          1868,
+          574
+        ],
+        "visibility": "v40-60"
+      }
+    },
+    "visual_hint": "Confirm one vehicle is visibly partially hidden behind another."
+  },
+  {
+    "id": "D013",
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0103",
+    "image_paths": [
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0024.jpg"
+    ],
+    "question": "One vehicle in the scene is partially occluded (hidden) by another vehicle. What is the depth relationship between the occluded vehicle and the one in front of it?",
+    "options": {
+      "A": "The partially occluded vehicle is FARTHER than the one occluding it",
+      "B": "The partially occluded vehicle is CLOSER than the one occluding it",
+      "C": "Both vehicles are at the same distance",
+      "D": "No vehicle is occluded in this scene"
+    },
+    "gold_answer": "A",
+    "rationale": "GT: occluded vehicle range=17 m (visibility v0-40), occluder range=10 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "occluder": {
+        "range_m": 10.4,
+        "left_m": 5.8,
+        "box_2d": [
+          -974,
+          519,
+          274,
+          1005
+        ]
+      },
+      "occluded": {
+        "range_m": 17.4,
+        "left_m": 9.0,
+        "box_2d": [
+          -309,
+          527,
+          194,
+          739
+        ],
+        "visibility": "v0-40"
+      }
+    },
+    "visual_hint": "Confirm one vehicle is visibly partially hidden behind another."
+  },
+  {
+    "id": "D014",
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "nuscenes_scene_name": "scene-0061",
+    "image_paths": [
+      "data/images/nuscenes/scene-0061/CAM_FRONT/frame_0020.jpg"
+    ],
+    "question": "One vehicle in the scene is partially occluded (hidden) by another vehicle. What is the depth relationship between the occluded vehicle and the one in front of it?",
+    "options": {
+      "A": "No vehicle is occluded in this scene",
+      "B": "The partially occluded vehicle is FARTHER than the one occluding it",
+      "C": "The partially occluded vehicle is CLOSER than the one occluding it",
+      "D": "Both vehicles are at the same distance"
+    },
+    "gold_answer": "B",
+    "rationale": "GT: occluded vehicle range=23 m (visibility v40-60), occluder range=9 m.",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "occluder": {
+        "range_m": 9.3,
+        "left_m": -4.4,
+        "box_2d": [
+          1177,
+          -18,
+          2343,
+          929
+        ]
+      },
+      "occluded": {
+        "range_m": 22.8,
+        "left_m": -8.3,
+        "box_2d": [
+          1042,
+          300,
+          1797,
+          609
+        ],
+        "visibility": "v40-60"
+      }
+    },
+    "visual_hint": "Confirm one vehicle is visibly partially hidden behind another."
+  },
+  {
+    "id": "D015",
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-1094",
+    "image_paths": [
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0011.jpg",
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0013.jpg",
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0015.jpg"
+    ],
+    "question": "Based on how the scene changes across the three frames (captured ~1 s apart), how is the EGO vehicle itself moving?",
+    "options": {
+      "A": "Slowing down / braking",
+      "B": "Stationary (not moving)",
+      "C": "Turning (left or right)",
+      "D": "Driving straight at a roughly steady speed"
+    },
+    "gold_answer": "C",
+    "rationale": "GT ego speeds [2.6, 2.9, 4.1] m/s, mean yaw-rate 0.37 rad/s \u2192 turn_left.",
+    "pope_probes": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "speeds_mps": [
+        2.57,
+        2.92,
+        4.14
+      ],
+      "mean_yaw_rate": 0.373,
+      "label": "turn_left"
+    },
+    "visual_hint": "Use scene flow (how the road/objects move) to infer ego motion."
+  },
+  {
+    "id": "D016",
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0916",
+    "image_paths": [
+      "data/images/nuscenes/scene-0916/CAM_FRONT/frame_0014.jpg",
+      "data/images/nuscenes/scene-0916/CAM_FRONT/frame_0016.jpg",
+      "data/images/nuscenes/scene-0916/CAM_FRONT/frame_0018.jpg"
+    ],
+    "question": "Based on how the scene changes across the three frames (captured ~1 s apart), how is the EGO vehicle itself moving?",
+    "options": {
+      "A": "Slowing down / braking",
+      "B": "Stationary (not moving)",
+      "C": "Driving straight at a roughly steady speed",
+      "D": "Turning (left or right)"
+    },
+    "gold_answer": "D",
+    "rationale": "GT ego speeds [4.1, 3.9, 4.2] m/s, mean yaw-rate -0.41 rad/s \u2192 turn_right.",
+    "pope_probes": [
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "speeds_mps": [
+        4.11,
+        3.86,
+        4.22
+      ],
+      "mean_yaw_rate": -0.414,
+      "label": "turn_right"
+    },
+    "visual_hint": "Use scene flow (how the road/objects move) to infer ego motion."
+  },
+  {
+    "id": "D017",
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-0103",
+    "image_paths": [
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0011.jpg",
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0013.jpg",
+      "data/images/nuscenes/scene-0103/CAM_FRONT/frame_0015.jpg"
+    ],
+    "question": "Based on how the scene changes across the three frames (captured ~1 s apart), how is the EGO vehicle itself moving?",
+    "options": {
+      "A": "Slowing down / braking",
+      "B": "Turning (left or right)",
+      "C": "Stationary (not moving)",
+      "D": "Driving straight at a roughly steady speed"
+    },
+    "gold_answer": "A",
+    "rationale": "GT ego speeds [7.2, 4.7, 2.4] m/s, mean yaw-rate -0.00 rad/s \u2192 decelerating.",
+    "pope_probes": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "speeds_mps": [
+        7.25,
+        4.67,
+        2.4
+      ],
+      "mean_yaw_rate": -0.0003333333333333333,
+      "label": "decelerating"
+    },
+    "visual_hint": "Use scene flow (how the road/objects move) to infer ego motion."
+  },
+  {
+    "id": "D018",
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-1077",
+    "image_paths": [
+      "data/images/nuscenes/scene-1077/CAM_FRONT/frame_0004.jpg",
+      "data/images/nuscenes/scene-1077/CAM_FRONT/frame_0006.jpg",
+      "data/images/nuscenes/scene-1077/CAM_FRONT/frame_0008.jpg"
+    ],
+    "question": "Based on how the scene changes across the three frames (captured ~1 s apart), how is the EGO vehicle itself moving?",
+    "options": {
+      "A": "Stationary (not moving)",
+      "B": "Driving straight at a roughly steady speed",
+      "C": "Turning (left or right)",
+      "D": "Slowing down / braking"
+    },
+    "gold_answer": "B",
+    "rationale": "GT ego speeds [8.2, 9.8, 10.8] m/s, mean yaw-rate 0.06 rad/s \u2192 accelerating.",
+    "pope_probes": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "speeds_mps": [
+        8.16,
+        9.75,
+        10.75
+      ],
+      "mean_yaw_rate": 0.064,
+      "label": "accelerating"
+    },
+    "visual_hint": "Use scene flow (how the road/objects move) to infer ego motion."
+  },
+  {
+    "id": "D019",
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-1094",
+    "image_paths": [
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0000.jpg",
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0002.jpg",
+      "data/images/nuscenes/scene-1094/CAM_FRONT/frame_0004.jpg"
+    ],
+    "question": "Based on how the scene changes across the three frames (captured ~1 s apart), how is the EGO vehicle itself moving?",
+    "options": {
+      "A": "Slowing down / braking",
+      "B": "Turning (left or right)",
+      "C": "Stationary (not moving)",
+      "D": "Driving straight at a roughly steady speed"
+    },
+    "gold_answer": "C",
+    "rationale": "GT ego speeds [0.2, 0.3, 1.2] m/s, mean yaw-rate -0.01 rad/s \u2192 stationary.",
+    "pope_probes": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "speeds_mps": [
+        0.16,
+        0.27,
+        1.19
+      ],
+      "mean_yaw_rate": -0.005,
+      "label": "stationary"
+    },
+    "visual_hint": "Use scene flow (how the road/objects move) to infer ego motion."
+  },
+  {
+    "id": "D020",
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "nuscenes_scene_name": "scene-1077",
+    "image_paths": [
+      "data/images/nuscenes/scene-1077/CAM_FRONT/frame_0009.jpg",
+      "data/images/nuscenes/scene-1077/CAM_FRONT/frame_0011.jpg",
+      "data/images/nuscenes/scene-1077/CAM_FRONT/frame_0013.jpg"
+    ],
+    "question": "Based on how the scene changes across the three frames (captured ~1 s apart), how is the EGO vehicle itself moving?",
+    "options": {
+      "A": "Stationary (not moving)",
+      "B": "Turning (left or right)",
+      "C": "Slowing down / braking",
+      "D": "Driving straight at a roughly steady speed"
+    },
+    "gold_answer": "D",
+    "rationale": "GT ego speeds [11.2, 11.9, 12.3] m/s, mean yaw-rate -0.00 rad/s \u2192 straight.",
+    "pope_probes": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "answer": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "answer": "no"
+      }
+    ],
+    "gt_facts": {
+      "speeds_mps": [
+        11.22,
+        11.92,
+        12.31
+      ],
+      "mean_yaw_rate": -0.001,
+      "label": "straight"
+    },
+    "visual_hint": "Use scene flow (how the road/objects move) to infer ego motion."
+  }
+]

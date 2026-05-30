@@ -1,0 +1,68 @@
+[
+  {
+    "Model": "Qwen2-VL-7B",
+    "Prompt": "baseline",
+    "Overall": 0.4,
+    "Spatial": 0.45,
+    "Temporal": 0.4,
+    "3D": 0.35,
+    "Faithful": 0.558,
+    "Halluc.": 0.125,
+    "Consist.": 0.633
+  },
+  {
+    "Model": "Qwen2-VL-7B",
+    "Prompt": "grounded",
+    "Overall": 0.5,
+    "Spatial": 0.5,
+    "Temporal": 0.45,
+    "3D": 0.55,
+    "Faithful": 0.708,
+    "Halluc.": 0.125,
+    "Consist.": 0.633
+  },
+  {
+    "Model": "Qwen3-VL-30B-A3B",
+    "Prompt": "baseline",
+    "Overall": 0.45,
+    "Spatial": 0.35,
+    "Temporal": 0.35,
+    "3D": 0.65,
+    "Faithful": 0.458,
+    "Halluc.": 0.07,
+    "Consist.": 0.942
+  },
+  {
+    "Model": "Qwen3-VL-30B-A3B",
+    "Prompt": "grounded",
+    "Overall": 0.5166666666666667,
+    "Spatial": 0.45,
+    "Temporal": 0.4,
+    "3D": 0.7,
+    "Faithful": 0.483,
+    "Halluc.": 0.07,
+    "Consist.": 0.883
+  },
+  {
+    "Model": "GPT-4o",
+    "Prompt": "baseline",
+    "Overall": 0.55,
+    "Spatial": 0.55,
+    "Temporal": 0.5,
+    "3D": 0.6,
+    "Faithful": 0.608,
+    "Halluc.": 0.102,
+    "Consist.": 0.842
+  },
+  {
+    "Model": "GPT-4o",
+    "Prompt": "grounded",
+    "Overall": 0.4406779661016949,
+    "Spatial": 0.4,
+    "Temporal": 0.47368421052631576,
+    "3D": 0.45,
+    "Faithful": 0.683,
+    "Halluc.": 0.109,
+    "Consist.": 0.932
+  }
+]

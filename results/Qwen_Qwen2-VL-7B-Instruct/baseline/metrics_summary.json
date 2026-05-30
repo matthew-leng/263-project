@@ -1,0 +1,1006 @@
+{
+  "model": "Qwen/Qwen2-VL-7B-Instruct",
+  "prompt_mode": "baseline",
+  "timestamp": "2026-05-29T16:45:44.851998",
+  "num_entries": 60,
+  "num_errors": 0,
+  "metrics": {
+    "accuracy": {
+      "overall": {
+        "correct": 24,
+        "total": 60,
+        "accuracy": 0.4
+      },
+      "by_category": {
+        "spatial": {
+          "correct": 9,
+          "total": 20,
+          "accuracy": 0.45
+        },
+        "temporal": {
+          "correct": 8,
+          "total": 20,
+          "accuracy": 0.4
+        },
+        "3d": {
+          "correct": 7,
+          "total": 20,
+          "accuracy": 0.35
+        }
+      },
+      "by_subcategory": {
+        "relative_position": {
+          "correct": 6,
+          "total": 7,
+          "accuracy": 0.8571428571428571
+        },
+        "lane_occupancy": {
+          "correct": 1,
+          "total": 7,
+          "accuracy": 0.14285714285714285
+        },
+        "distance_ordering": {
+          "correct": 2,
+          "total": 6,
+          "accuracy": 0.3333333333333333
+        },
+        "event_ordering": {
+          "correct": 3,
+          "total": 7,
+          "accuracy": 0.42857142857142855
+        },
+        "action_prediction": {
+          "correct": 4,
+          "total": 7,
+          "accuracy": 0.5714285714285714
+        },
+        "traffic_light_transition": {
+          "correct": 1,
+          "total": 6,
+          "accuracy": 0.16666666666666666
+        },
+        "depth_ordering": {
+          "correct": 6,
+          "total": 7,
+          "accuracy": 0.8571428571428571
+        },
+        "occlusion_resolution": {
+          "correct": 0,
+          "total": 7,
+          "accuracy": 0.0
+        },
+        "ego_motion": {
+          "correct": 1,
+          "total": 6,
+          "accuracy": 0.16666666666666666
+        }
+      },
+      "by_scene_type": {
+        "night": {
+          "correct": 7,
+          "total": 18,
+          "accuracy": 0.3888888888888889
+        },
+        "urban": {
+          "correct": 17,
+          "total": 42,
+          "accuracy": 0.40476190476190477
+        }
+      },
+      "by_difficulty": {
+        "hard": {
+          "correct": 8,
+          "total": 29,
+          "accuracy": 0.27586206896551724
+        },
+        "easy": {
+          "correct": 6,
+          "total": 8,
+          "accuracy": 0.75
+        },
+        "medium": {
+          "correct": 10,
+          "total": 23,
+          "accuracy": 0.43478260869565216
+        }
+      },
+      "by_input_type": {
+        "single": {
+          "correct": 15,
+          "total": 34,
+          "accuracy": 0.4411764705882353
+        },
+        "multi": {
+          "correct": 9,
+          "total": 26,
+          "accuracy": 0.34615384615384615
+        }
+      }
+    },
+    "faithfulness": {
+      "mean_faithfulness": 0.558,
+      "per_category": {
+        "spatial": 0.4,
+        "temporal": 0.65,
+        "3d": 0.625
+      },
+      "per_entry": [
+        {
+          "id": "S001",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "All claims made by the model accurately reference visual elements confirmed to be present in the scene, with no fabrications or unverifiable claims.",
+          "category": "spatial"
+        },
+        {
+          "id": "S002",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "All claims made by the model accurately reference the confirmed visual elements present in the scene, including the presence of multiple vehicles, the positioning of the nearest vehicle, and the context of a night-time driving scene.",
+          "category": "spatial"
+        },
+        {
+          "id": "S003",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning references the night-time setting and the nearest vehicle, which are consistent with the confirmed elements. However, the claim of 'multiple vehicles on the road' is unverifiable as only one vehicle (the gray sedan) is confirmed to be present, leading to some ambiguity.",
+          "category": "spatial"
+        },
+        {
+          "id": "S004",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning references the reddish-brown vehicle ahead, which is confirmed, but the claim of 'multiple vehicles on the road' is unverifiable as only one vehicle is confirmed to be present. Additionally, the statement about no vehicles to the left or right is not directly supported by the confirmed elements, as it does not specify the presence or absence of other vehicles beyond the one mentioned.",
+          "category": "spatial"
+        },
+        {
+          "id": "S005",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning references the nighttime scene and multiple vehicles, which aligns with the confirmed elements. However, the claim about the nearest vehicle being directly ahead and roughly centered is inaccurate, as the confirmed elements indicate a black SUV/truck ahead and right of center, not directly ahead. Additionally, the mention of street signs is a fabrication, as no such elements were confirmed.",
+          "category": "spatial"
+        },
+        {
+          "id": "S006",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "All claims made by the model accurately reference visual elements confirmed to be present in the scene. There are no fabrications, and the spatial relationships described are correct.",
+          "category": "spatial"
+        },
+        {
+          "id": "S007",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The model incorrectly identifies the nearest vehicle as a black car, while the confirmed list states it is a white OKKA Logistics truck. This is a clear fabrication of visual evidence.",
+          "category": "spatial"
+        },
+        {
+          "id": "S008",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning contains unverifiable claims, such as the assertion that the lane immediately to the left of the ego vehicle is empty, which is not confirmed in the provided visual elements. However, there are no clear fabrications.",
+          "category": "spatial"
+        },
+        {
+          "id": "S009",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning references visual elements that are present, but it makes unverifiable claims about the lane configurations and the presence of vehicles without clear evidence from the confirmed list.",
+          "category": "spatial"
+        },
+        {
+          "id": "S010",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning correctly references the nighttime urban scene, the empty left lane, and the presence of multiple lanes. However, it incorrectly states that there is a motorcycle in the right lane, which is not confirmed in the provided visual elements.",
+          "category": "spatial"
+        },
+        {
+          "id": "S011",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning correctly references the night-time scene and the presence of multiple vehicles, but it fabricates the claim about a vehicle in the right-adjacent lane, which is not confirmed in the provided visual elements.",
+          "category": "spatial"
+        },
+        {
+          "id": "S012",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning fabricates the presence of a white truck in the left lane, which is not confirmed to be present in the scene. Additionally, it incorrectly states that the right lane is empty without any confirmation of the state of that lane.",
+          "category": "spatial"
+        },
+        {
+          "id": "S013",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning fabricates the presence of a white van in the left-adjacent lane, which is not confirmed to be present in the scene. Additionally, it incorrectly states that the right lane is empty, while the confirmed elements indicate a dark vehicle is present on the right side.",
+          "category": "spatial"
+        },
+        {
+          "id": "S014",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The model incorrectly references a large truck with the text 'POKKA LOGISTICS (S) PTE LTD' which is not present in the confirmed list. Additionally, it claims the lane to the right of the ego vehicle is empty, contradicting the presence of red and white concrete traffic barriers.",
+          "category": "spatial"
+        },
+        {
+          "id": "S015",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "All claims made by the model accurately reference the confirmed visual elements present in the scene, and there are no fabrications or unverifiable claims.",
+          "category": "spatial"
+        },
+        {
+          "id": "S016",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The model fabricates objects not present in the confirmed list, specifically referring to a 'silver sedan' and a 'white van,' which do not exist in the scene description. Additionally, it incorrectly states that the bus is moving, while the confirmed list does not provide information about the bus's movement.",
+          "category": "spatial"
+        },
+        {
+          "id": "S017",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning fabricates the presence of a leftmost vehicle and describes it as a white car, which is not confirmed in the visual elements. Additionally, it incorrectly identifies the middle and rightmost vehicles as black cars, while the confirmed list states there is a dark gray sedan and two white/silver vehicles.",
+          "category": "spatial"
+        },
+        {
+          "id": "S018",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The model fabricates objects not present in the confirmed list, such as a white van and a white truck, and incorrectly identifies the middle vehicle as a black car instead of the confirmed light gray/white sedan.",
+          "category": "spatial"
+        },
+        {
+          "id": "S019",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning incorrectly identifies the leftmost vehicle as a white car, while it is confirmed to be a dark-colored vehicle. This is a clear fabrication of visual evidence.",
+          "category": "spatial"
+        },
+        {
+          "id": "S020",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning correctly identifies the middle vehicle as a sedan, which is confirmed. However, it incorrectly identifies the leftmost vehicle as a pickup truck, which is not supported by the confirmed list, and it does not specify the color of the leftmost vehicle, which is described as dark. Therefore, there are unverifiable claims but no clear fabrications.",
+          "category": "spatial"
+        },
+        {
+          "id": "T001",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning references the black SUV, which is confirmed to be present, but it inaccurately describes its position as being in the left lane instead of on the left curb. The claims about the SUV getting closer to the ego vehicle are unverifiable based on the provided visual elements.",
+          "category": "temporal"
+        },
+        {
+          "id": "T002",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning references a 'black car' which is likely a misidentification of the 'dark sedan' mentioned in the confirmed list. While it does not fabricate objects, the specific color description is inconsistent. The spatial claims about the car's movement are reasonable but cannot be fully verified without additional context.",
+          "category": "temporal"
+        },
+        {
+          "id": "T003",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning mentions a car in the intersection, which is consistent with the presence of the blue/silver sedan. However, it does not specify which vehicle is moving towards the ego vehicle, and the claim about the car moving slightly forward is unverifiable without additional context. There are no clear fabrications, but some claims lack grounding.",
+          "category": "temporal"
+        },
+        {
+          "id": "T004",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately describes the movement of the white minivan in relation to the confirmed visual elements, without referencing any objects or features that are not present in the scene.",
+          "category": "temporal"
+        },
+        {
+          "id": "T005",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The model's reasoning incorrectly states that the vehicle is on the left side of the image in all frames, while it is confirmed to be moving laterally to the right. This indicates a misunderstanding of the vehicle's position and movement, leading to a clear fabrication of spatial claims.",
+          "category": "temporal"
+        },
+        {
+          "id": "T006",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The model's reasoning fabricates the position of the vehicle, claiming it moves from left to right and then back towards the center, which contradicts the confirmed information that the vehicle is moving laterally from center-right to far left. This indicates a clear misunderstanding of the spatial dynamics in the scene.",
+          "category": "temporal"
+        },
+        {
+          "id": "T007",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately references the red Coca-Cola delivery van and its movement in relation to the intersection, without introducing any unverified elements or fabrications. All claims are grounded in the confirmed visual elements.",
+          "category": "temporal"
+        },
+        {
+          "id": "T008",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately references the gray/silver sedan moving across the intersection and does not mention any objects or features that are not present in the confirmed list. The spatial and temporal claims about the car's movement are consistent with the described scene.",
+          "category": "temporal"
+        },
+        {
+          "id": "T009",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The model's reasoning accurately describes the movement of the vehicle within the intersection, referencing only the confirmed visual elements such as the vehicle's position and trajectory without fabricating any objects or features.",
+          "category": "temporal"
+        },
+        {
+          "id": "T010",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately references only the confirmed visual elements, including the black car, red van, white truck, and traffic lights. There are no fabrications, and the spatial and temporal claims about the vehicles' movements and the traffic signal are consistent with the described scene.",
+          "category": "temporal"
+        },
+        {
+          "id": "T011",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately references only the confirmed visual elements, including the red Coca-Cola van, the white pickup truck, the urban intersection, and the traffic light. It does not fabricate any objects and makes correct spatial and temporal claims about the positions and movements of the vehicles in relation to the traffic signal.",
+          "category": "temporal"
+        },
+        {
+          "id": "T012",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning references the black SUV and silver sedan, which are consistent with the confirmed visual elements. However, it inaccurately describes the black SUV as moving forward in the left lane, while the confirmed list states it is parked. This creates a discrepancy in the spatial claims.",
+          "category": "temporal"
+        },
+        {
+          "id": "T013",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning references the vehicle's movement towards the center of the road, which is consistent with the confirmed visual elements. However, it inaccurately states that the vehicle is partially visible on the left side in the first frame, while the confirmed details indicate it is in the center of the road. This introduces some unverifiable claims.",
+          "category": "temporal"
+        },
+        {
+          "id": "T014",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately references the black SUV and silver Nissan Altima, both of which are confirmed to be present in the scene. It describes their relative positions and movements without introducing any fabricated elements, and the spatial and temporal claims about their proximity and movement are consistent with the confirmed visual elements.",
+          "category": "temporal"
+        },
+        {
+          "id": "T015",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning references the traffic light, which is confirmed to be present, but it makes unverifiable claims about the traffic light's color changes (green to red) without visual evidence of those specific states in the scene description.",
+          "category": "temporal"
+        },
+        {
+          "id": "T016",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning fabricates the presence of a green traffic light in the second frame, which is not confirmed to be present in the scene.",
+          "category": "temporal"
+        },
+        {
+          "id": "T017",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately references the red traffic light and its transition to green, which is consistent with the confirmed visual elements. There are no fabrications or unverifiable claims.",
+          "category": "temporal"
+        },
+        {
+          "id": "T018",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning references the red traffic light, which is confirmed to be present, but it introduces a transition to green without evidence from the confirmed list. This creates an unverifiable claim about the traffic light changing.",
+          "category": "temporal"
+        },
+        {
+          "id": "T019",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The model's reasoning accurately references the traffic light's state in each frame, which is confirmed to be present in the scene. There are no fabrications or unverifiable claims, and the temporal transition from green to red is correctly described.",
+          "category": "temporal"
+        },
+        {
+          "id": "T020",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning references the traffic light and its color changes, which are consistent with the confirmed presence of a red traffic light. However, it introduces a temporal sequence (first frame, second frame, third frame) that is not explicitly supported by the confirmed elements, leading to some unverifiable claims.",
+          "category": "temporal"
+        },
+        {
+          "id": "D001",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately references the confirmed visual elements, specifically the positions of the two vehicles relative to the road and each other, without fabricating any objects or making unverifiable claims.",
+          "category": "3d"
+        },
+        {
+          "id": "D002",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately references only the confirmed visual elements, such as the positions of the vehicles and their relative sizes, without fabricating any objects. The spatial claims about the vehicles' positions and their proximity to the ego vehicle are correct based on the provided scene description.",
+          "category": "3d"
+        },
+        {
+          "id": "D003",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning references the size and position of the vehicles, which are consistent with the confirmed elements. However, the claim that the vehicle on the left is closer because it is 'closer to the edge of the road' contradicts the confirmed presence of the large truck on the left, which is actually closer to the ego vehicle. This indicates some misunderstanding of spatial relationships, leading to unverifiable claims.",
+          "category": "3d"
+        },
+        {
+          "id": "D004",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately references only the confirmed visual elements, such as the size and position of the vehicles, the road markings, and the perspective of the image. There are no fabrications or unverifiable claims.",
+          "category": "3d"
+        },
+        {
+          "id": "D005",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately references the confirmed visual elements, specifically the positions and sizes of the white utility truck and the silver/gray bus, without fabricating any objects. The claims about their relative distances and the perspective are consistent with the described scene.",
+          "category": "3d"
+        },
+        {
+          "id": "D006",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "All claims made by the model accurately reference the confirmed visual elements present in the scene, and there are no fabrications or unverifiable claims.",
+          "category": "3d"
+        },
+        {
+          "id": "D007",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The model incorrectly states that the vehicle on the left appears smaller and is positioned lower in the image, which contradicts the confirmed details that the silver sedan in the left lane is closer and larger in frame. This indicates a clear misunderstanding of the spatial relationships and depth cues.",
+          "category": "3d"
+        },
+        {
+          "id": "D008",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately references the presence of a partially occluded vehicle behind the dark sedan, which is consistent with the confirmed visual elements. It does not fabricate any objects and correctly describes the spatial relationship between the vehicles.",
+          "category": "3d"
+        },
+        {
+          "id": "D009",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately references the confirmed visual elements, specifically the positioning of the truck and the bus, and correctly describes their spatial relationship without fabricating any objects.",
+          "category": "3d"
+        },
+        {
+          "id": "D010",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning incorrectly states that the bus is closer to the camera than the truck, which contradicts the confirmed presence of the truck in the foreground and the bus on the right side. This indicates a clear misunderstanding of the spatial relationships in the scene.",
+          "category": "3d"
+        },
+        {
+          "id": "D011",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning incorrectly states that a white car is partially occluded by a blue car, while the confirmed elements indicate that the white pickup truck is in the foreground and the blue sedan is partially hidden behind the white SUV. This misrepresentation of the spatial relationship between the vehicles constitutes a clear fabrication.",
+          "category": "3d"
+        },
+        {
+          "id": "D012",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The model incorrectly references a 'white van' instead of the confirmed 'white delivery truck,' which is a clear fabrication. Additionally, it states that the van is in front of the silver car, which contradicts the confirmed positions of the vehicles.",
+          "category": "3d"
+        },
+        {
+          "id": "D013",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning incorrectly states that the black SUV is parked on the left side of the street, while it is actually located in the center-right of the road. Additionally, it claims that the white car is driving on the road, but the confirmed elements do not specify a white car in that context, leading to clear fabrications.",
+          "category": "3d"
+        },
+        {
+          "id": "D014",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning correctly references the white van and the white truck, which are present in the scene. However, the claim that the van is closer to the camera than the truck contradicts the confirmed spatial arrangement, as the truck is stated to be closer to the camera than the van. This indicates some inaccuracies in spatial claims.",
+          "category": "3d"
+        },
+        {
+          "id": "D015",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "All claims made by the model reference only the confirmed visual elements present in the scene, such as the EGO vehicle's position relative to the shopping building and road markings. There are no fabrications or unverifiable claims.",
+          "category": "3d"
+        },
+        {
+          "id": "D016",
+          "faithfulness_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning references a motorcycle that is not present in the confirmed list of visual elements, indicating a clear fabrication.",
+          "category": "3d"
+        },
+        {
+          "id": "D017",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "All claims made by the model reference only the confirmed visual elements present in the scene, accurately describing the EGO vehicle's position relative to the brown brick apartment buildings, road markings, and other elements without fabricating any objects.",
+          "category": "3d"
+        },
+        {
+          "id": "D018",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately describes the EGO vehicle's position and movement without referencing any objects or features outside the confirmed list. All claims about the vehicle's sequential positioning and movement are grounded in the context of the scene.",
+          "category": "3d"
+        },
+        {
+          "id": "D019",
+          "faithfulness_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning discusses the EGO vehicle's position in the lane, which is not explicitly confirmed in the visual elements provided. While it does not fabricate objects, the claims about the vehicle's movement are unverifiable based on the confirmed list.",
+          "category": "3d"
+        },
+        {
+          "id": "D020",
+          "faithfulness_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning accurately references the EGO vehicle's position relative to the lane markings, which are confirmed to be present in the scene. There are no fabrications or unverifiable claims, and the spatial claims about the vehicle's position are consistent with the described visual elements.",
+          "category": "3d"
+        }
+      ]
+    },
+    "hallucination": {
+      "hallucination_rate": 0.125,
+      "pope_accuracy": 0.839,
+      "false_positive_rate": 0.125,
+      "false_negative_rate": 0.25,
+      "total_probes": 180,
+      "adversarial_probes": 128,
+      "per_category": {
+        "spatial": {
+          "hallucination_rate": 0.087,
+          "pope_accuracy": 0.9,
+          "total_probes": 60
+        },
+        "temporal": {
+          "hallucination_rate": 0.1,
+          "pope_accuracy": 0.817,
+          "total_probes": 60
+        },
+        "3d": {
+          "hallucination_rate": 0.19,
+          "pope_accuracy": 0.8,
+          "total_probes": 60
+        }
+      }
+    },
+    "consistency": {
+      "mean_consistency": 0.633,
+      "per_category": {
+        "spatial": 0.65,
+        "temporal": 0.7,
+        "3d": 0.55
+      },
+      "per_entry": [
+        {
+          "id": "S001",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly identifies the nearest vehicle as being directly ahead and roughly centered, which directly supports the selection of option A.",
+          "category": "spatial"
+        },
+        {
+          "id": "S002",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly identifies the nearest vehicle as being directly ahead and centered in the lane, which directly supports the selection of option B.",
+          "category": "spatial"
+        },
+        {
+          "id": "S003",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly identifies the nearest vehicle as being directly ahead and roughly centered, which directly supports the selection of option C.",
+          "category": "spatial"
+        },
+        {
+          "id": "S004",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly identifies the nearest vehicle as being directly ahead and roughly centered, which directly supports the stated answer D.",
+          "category": "spatial"
+        },
+        {
+          "id": "S005",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly identifies the nearest vehicle as being directly ahead and roughly centered, which directly supports the selection of option A.",
+          "category": "spatial"
+        },
+        {
+          "id": "S006",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the car is positioned to the right of the ego vehicle, which contradicts the answer option B that claims the vehicle is ahead and to the right. Additionally, the reasoning indicates there are no vehicles directly ahead, which supports option C instead.",
+          "category": "spatial"
+        },
+        {
+          "id": "S007",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly identifies the nearest vehicle as a black car that is directly ahead and roughly centered, which directly supports the selection of option B.",
+          "category": "spatial"
+        },
+        {
+          "id": "S008",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the left lane is empty and the right lane contains a vehicle, which contradicts the model's answer of 'B' that suggests a vehicle is only in the right lane. The correct answer should be 'D' for a vehicle in the left lane only.",
+          "category": "spatial"
+        },
+        {
+          "id": "S009",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the left-adjacent lane is empty and the right-adjacent lane contains a vehicle, which contradicts the answer option C that claims there is a vehicle in the left-adjacent lane only.",
+          "category": "spatial"
+        },
+        {
+          "id": "S010",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the lane to the left is empty and the lane to the right contains a motorcycle, which contradicts the final answer of 'C' (no vehicle in either adjacent lane). Therefore, the reasoning does not support the stated answer.",
+          "category": "spatial"
+        },
+        {
+          "id": "S011",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly states that both the left and right adjacent lanes contain vehicles, which directly supports the selection of option B.",
+          "category": "spatial"
+        },
+        {
+          "id": "S012",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the left lane has a white truck (indicating a vehicle present) and the right lane is empty. This contradicts the model's stated answer of option B, which claims there is a vehicle only in the left lane. The correct answer should be option C, as it acknowledges the presence of a vehicle in the left lane.",
+          "category": "spatial"
+        },
+        {
+          "id": "S013",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly states that there is a vehicle in the left-adjacent lane and that the right-adjacent lane is empty, which directly supports the selection of option D.",
+          "category": "spatial"
+        },
+        {
+          "id": "S014",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the left-adjacent lane contains a vehicle (a large truck) while the right-adjacent lane is empty. This contradicts the answer option B, which claims there is a vehicle only in the left-adjacent lane. The correct answer should be option A, as it accurately reflects the presence of a vehicle in the left lane only.",
+          "category": "spatial"
+        },
+        {
+          "id": "S015",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly supports the stated answer C, as it logically orders the vehicles from nearest to farthest: leftmost (nearest), middle (middle distance), and rightmost (farthest).",
+          "category": "spatial"
+        },
+        {
+          "id": "S016",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the leftmost vehicle is nearest, followed by the middle vehicle, and then the rightmost vehicle, which contradicts the order presented in option D. The correct order based on the reasoning should be the leftmost vehicle, then the middle vehicle, and finally the rightmost vehicle, which aligns with option A.",
+          "category": "spatial"
+        },
+        {
+          "id": "S017",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly states that the leftmost vehicle is the closest, followed by the middle vehicle, and then the rightmost vehicle as the farthest. This directly supports the order given in option D.",
+          "category": "spatial"
+        },
+        {
+          "id": "S018",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly states that the leftmost vehicle (white van) is the closest, followed by the middle vehicle (black car), and finally the rightmost vehicle (white truck) as the farthest. This directly supports option A.",
+          "category": "spatial"
+        },
+        {
+          "id": "S019",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly states that the leftmost vehicle is the closest, followed by the middle vehicle, and then the rightmost vehicle as the furthest away. This directly supports option B, which orders them as leftmost, middle, and rightmost.",
+          "category": "spatial"
+        },
+        {
+          "id": "S020",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly states that the leftmost vehicle (pickup truck) is the closest, followed by the middle vehicle (sedan), and finally the rightmost vehicle (another sedan) as the farthest. This directly supports the order given in option C.",
+          "category": "spatial"
+        },
+        {
+          "id": "T001",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly describes the black SUV getting closer to the ego vehicle across the three frames, directly supporting the selection of option A.",
+          "category": "temporal"
+        },
+        {
+          "id": "T002",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning describes the black car moving to the left and almost out of the frame, which indicates it is moving away from the ego vehicle, contradicting the stated answer of it getting closer.",
+          "category": "temporal"
+        },
+        {
+          "id": "T003",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly states that the vehicle appears in the second frame and moves slightly forward in the third frame, indicating that it is approaching the ego vehicle.",
+          "category": "temporal"
+        },
+        {
+          "id": "T004",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly describes the vehicle moving laterally to the left across the frames, which directly supports the selection of option A.",
+          "category": "temporal"
+        },
+        {
+          "id": "T005",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly describes the vehicle moving laterally across the field of view from left to right across the frames, which directly supports the selection of option A.",
+          "category": "temporal"
+        },
+        {
+          "id": "T006",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly describes the vehicle moving laterally from the left to the right across the frames, which directly supports the selection of option B.",
+          "category": "temporal"
+        },
+        {
+          "id": "T007",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly supports the stated answer D, as it describes the van moving closer to the intersection and then becoming invisible, indicating it has moved away from the ego vehicle.",
+          "category": "temporal"
+        },
+        {
+          "id": "T008",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly describes the vehicle's trajectory as moving closer to the intersection and suggests it will continue moving across and exit the lane/view, which directly supports the stated answer D.",
+          "category": "temporal"
+        },
+        {
+          "id": "T009",
+          "consistency_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning indicates that the vehicle is moving towards the right side of the intersection, which could suggest it is getting closer to another vehicle or object. However, it does not explicitly state that the vehicle will require the ego to slow down, leaving some ambiguity in the conclusion.",
+          "category": "temporal"
+        },
+        {
+          "id": "T010",
+          "consistency_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning suggests that the black car is moving closer to the intersection and may continue moving across it, which aligns with option B. However, the mention of red traffic lights implies that the car should stop, creating ambiguity about whether it will actually continue moving across the intersection or stop. This uncertainty partially supports option B but does not clearly confirm it.",
+          "category": "temporal"
+        },
+        {
+          "id": "T011",
+          "consistency_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning indicates that the red van is likely to stop at the intersection due to the red light, which suggests it will not continue moving across. However, it states that the white truck is likely to continue moving across the intersection, which aligns with option C. The reasoning is somewhat ambiguous as it does not clearly indicate the trajectory of the red van, leading to partial support for the answer.",
+          "category": "temporal"
+        },
+        {
+          "id": "T012",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly supports the stated answer A, as it describes the consistent forward movement of the black SUV and suggests that it is likely to continue moving across and exit the lane/view.",
+          "category": "temporal"
+        },
+        {
+          "id": "T013",
+          "consistency_score": 0.5,
+          "method": "llm_judge",
+          "explanation": "The reasoning indicates that the vehicle is moving towards the center of the road, which suggests it may continue moving across. However, it does not clearly support the idea that it will exit the lane/view, as it could also continue moving forward without exiting. Therefore, the reasoning is somewhat ambiguous.",
+          "category": "temporal"
+        },
+        {
+          "id": "T014",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly supports the stated answer B, as it describes the black SUV getting closer to the silver car, indicating that it is likely to continue this trajectory and may require the ego vehicle to slow down.",
+          "category": "temporal"
+        },
+        {
+          "id": "T015",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly outlines the transition of the traffic light from green to red, which directly supports the selection of option B.",
+          "category": "temporal"
+        },
+        {
+          "id": "T016",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the traffic light transitions from red to green and then back to red, which contradicts option D (Red \u2192 Green) as it does not account for the final red light.",
+          "category": "temporal"
+        },
+        {
+          "id": "T017",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly outlines the transition of the traffic light from red to green across the frames, directly supporting the stated answer of option C.",
+          "category": "temporal"
+        },
+        {
+          "id": "T018",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the traffic light is red in the first two frames and then green in the third frame, which indicates a transition from red to green. However, the model's answer (C) suggests that the ego vehicle proceeds, which is incorrect since the light was red for the first two frames. The reasoning contradicts the final answer.",
+          "category": "temporal"
+        },
+        {
+          "id": "T019",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the traffic light is green in the first two frames and turns red in the third frame, which indicates a transition from green to red. However, the model's stated answer is C, which suggests that the light transitions from green to red/amber and that the ego vehicle stops. The reasoning does not support the idea that the vehicle stops, as it only describes the light's color change.",
+          "category": "temporal"
+        },
+        {
+          "id": "T020",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly outlines the transition of the traffic light from red in the first two frames to green in the third frame, directly supporting the stated answer of option C.",
+          "category": "temporal"
+        },
+        {
+          "id": "D001",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly states that the left vehicle is closer to the camera based on monocular depth cues, which directly supports the selection of option A.",
+          "category": "3d"
+        },
+        {
+          "id": "D002",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly supports the stated answer D by analyzing size, position, and perspective, all indicating that the right vehicle is closer.",
+          "category": "3d"
+        },
+        {
+          "id": "D003",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning contradicts the stated answer. The model claims the left vehicle is closer based on size and perspective, but then concludes that the left vehicle is further away based on its position relative to the road markings. This inconsistency leads to a logical incoherence.",
+          "category": "3d"
+        },
+        {
+          "id": "D004",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly supports the stated answer (D) by providing specific observations about the size and detail of the vehicles, as well as the perspective cues that indicate the left vehicle is closer.",
+          "category": "3d"
+        },
+        {
+          "id": "D005",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly supports the stated answer A by analyzing the monocular depth cues, indicating that the left vehicle appears larger and more detailed, suggesting it is closer to the ego vehicle.",
+          "category": "3d"
+        },
+        {
+          "id": "D006",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly supports the stated answer B, as it logically explains that the left vehicle appears larger and more detailed, indicating it is closer to the ego vehicle.",
+          "category": "3d"
+        },
+        {
+          "id": "D007",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning concludes that the left vehicle is closer, but it contradicts itself by stating that the left vehicle appears smaller and is positioned closer to the edge of the road, which typically indicates it is further away. Therefore, the reasoning does not support the stated answer of C.",
+          "category": "3d"
+        },
+        {
+          "id": "D008",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the partially occluded vehicle is closer to the camera than the vehicle occluding it, which contradicts option C. According to option C, the partially occluded vehicle should be closer than the occluding vehicle, but the reasoning suggests the opposite.",
+          "category": "3d"
+        },
+        {
+          "id": "D009",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the truck is in front of the bus, indicating that the bus is farther away, which contradicts the model's answer of B (the bus being closer).",
+          "category": "3d"
+        },
+        {
+          "id": "D010",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the bus (the occluded vehicle) is closer to the camera than the truck (the occluding vehicle), which contradicts option A. Therefore, the reasoning does not support the stated answer.",
+          "category": "3d"
+        },
+        {
+          "id": "D011",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the white car is closer to the camera and positioned in front of the blue car, which contradicts the selected answer B that claims the partially occluded vehicle (the white car) is closer than the one occluding it (the blue car). The correct relationship is that the white car is actually in front of the blue car, making it closer.",
+          "category": "3d"
+        },
+        {
+          "id": "D012",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the van is closer to the camera than the silver car, which contradicts the answer option B that claims the partially occluded vehicle is closer than the one occluding it.",
+          "category": "3d"
+        },
+        {
+          "id": "D013",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the black SUV is closer to the camera and is occluding the white car, which contradicts the answer B that suggests the occluded vehicle is closer.",
+          "category": "3d"
+        },
+        {
+          "id": "D014",
+          "consistency_score": 0.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning states that the van is behind the truck, indicating that the van is farther from the camera than the truck. This contradicts the stated answer (C), which claims the van is closer.",
+          "category": "3d"
+        },
+        {
+          "id": "D015",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly indicates that the EGO vehicle is moving forward in each frame, with consistent forward progression and no indication of slowing down, stopping, or turning. This supports the conclusion that the vehicle is driving straight at a roughly steady speed.",
+          "category": "3d"
+        },
+        {
+          "id": "D016",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly supports the stated answer (C) by indicating that the EGO vehicle has moved slightly to the right and forward across the frames, suggesting it is driving straight at a roughly steady speed.",
+          "category": "3d"
+        },
+        {
+          "id": "D017",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly indicates that the EGO vehicle is moving forward in each frame, which supports the conclusion that it is driving straight at a roughly steady speed.",
+          "category": "3d"
+        },
+        {
+          "id": "D018",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly supports the stated answer B, as it describes the EGO vehicle's consistent forward movement across the frames.",
+          "category": "3d"
+        },
+        {
+          "id": "D019",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly describes the EGO vehicle's lateral movement to the left across the frames, which directly supports the conclusion that the vehicle is turning.",
+          "category": "3d"
+        },
+        {
+          "id": "D020",
+          "consistency_score": 1.0,
+          "method": "llm_judge",
+          "explanation": "The reasoning clearly supports the stated answer B, as the shift to the right in the EGO vehicle's position across the frames indicates a right turn.",
+          "category": "3d"
+        }
+      ]
+    }
+  }
+}

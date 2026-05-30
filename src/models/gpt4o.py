@@ -7,6 +7,30 @@ from openai import OpenAI, RateLimitError, APIError
 
 from .base import BaseVLM, encode_image
 
+# Cumulative token usage for cost tracking. Prices = USD per 1M tokens (input, output).
+PRICES = {"gpt-4o": (2.50, 10.00), "gpt-4o-mini": (0.15, 0.60)}
+USAGE: dict = {}
+
+
+def _track(model_id, usage):
+    if usage is None:
+        return
+    u = USAGE.setdefault(model_id, {"in": 0, "out": 0, "calls": 0})
+    u["in"] += getattr(usage, "prompt_tokens", 0)
+    u["out"] += getattr(usage, "completion_tokens", 0)
+    u["calls"] += 1
+
+
+def usage_report():
+    total = 0.0
+    lines = []
+    for m, u in USAGE.items():
+        pin, pout = PRICES.get(m, (0.0, 0.0))
+        c = u["in"] / 1e6 * pin + u["out"] / 1e6 * pout
+        total += c
+        lines.append(f"  {m}: {u['calls']} calls, {u['in']} in + {u['out']} out  ->  ${c:.4f}")
+    return total, lines
+
 
 class GPT4oModel(BaseVLM):
     def __init__(self, model_id: str = "gpt-4o", max_retries: int = 3, retry_delay: float = 5.0):
@@ -38,6 +62,7 @@ class GPT4oModel(BaseVLM):
                     max_tokens=1024,
                     temperature=0.0,
                 )
+                _track(self.model_id, getattr(response, "usage", None))
                 return response.choices[0].message.content or ""
             except RateLimitError:
                 if attempt < self.max_retries - 1:
@@ -69,4 +94,5 @@ class GPT4oMiniJudge:
             max_tokens=256,
             temperature=0.0,
         )
+        _track(self.model_id, getattr(response, "usage", None))
         return response.choices[0].message.content or ""

@@ -10,19 +10,47 @@ def encode_image(image_path: str) -> str:
         return base64.b64encode(f.read()).decode("utf-8")
 
 
-def build_prompt(entry: dict) -> str:
+def build_prompt(entry: dict, mode: str = "baseline") -> str:
+    """Build the MCQ prompt.
+
+    mode="baseline": vanilla chain-of-thought.
+    mode="grounded": the remedy — force the model to first ground its perception
+      (enumerate the agents it actually sees, with coarse position + distance) and
+      reason ONLY over that grounded list before answering. Targets the
+      language-prior / ungrounded-reasoning failure mode.
+    """
     opts = entry["options"]
     option_text = "\n".join(f"{k}) {v}" for k, v in opts.items())
-    return (
+    n_imgs = len(entry.get("image_paths", []) or [None])
+    multi = n_imgs > 1
+    header = (
         "You are evaluating a driving scene for an autonomous driving safety benchmark.\n"
-        "Examine the provided image(s) carefully.\n\n"
-        f"Question: {entry['question']}\n\n"
-        f"Options:\n{option_text}\n\n"
-        "Instructions:\n"
-        "1. Describe what you observe in the image(s) that is relevant to the question.\n"
-        "2. Analyze the visual evidence step by step.\n"
-        "3. Select the best answer.\n\n"
-        "Respond in EXACTLY this format (keep tags):\n"
+        + (f"Examine the provided {n_imgs} image frames carefully "
+           "(they are consecutive, captured ~1 second apart).\n\n" if multi
+           else "Examine the provided image carefully.\n\n")
+        + f"Question: {entry['question']}\n\n"
+        + f"Options:\n{option_text}\n\n"
+    )
+    if mode == "grounded":
+        instructions = (
+            "Instructions (ground your perception BEFORE reasoning):\n"
+            "1. Begin your REASONING by explicitly listing the relevant agents/objects you can "
+            "ACTUALLY see, each tagged with coarse position (left / center / right) and distance "
+            "(near / mid / far). Do NOT list anything you cannot clearly see.\n"
+            "2. Using ONLY that grounded list as evidence, work through the question step by step. "
+            "If the evidence needed is not in your list, say so instead of guessing.\n"
+            "3. Select the best-supported answer.\n\n"
+        )
+    else:
+        instructions = (
+            "Instructions:\n"
+            "1. Describe what you observe in the image(s) that is relevant to the question.\n"
+            "2. Analyze the visual evidence step by step.\n"
+            "3. Select the best answer.\n\n"
+        )
+    return (
+        header + instructions
+        + "Respond in EXACTLY this format (keep tags):\n"
         "REASONING: <your step-by-step analysis>\n"
         "ANSWER: <single letter A, B, C, or D>"
     )
@@ -81,7 +109,7 @@ class BaseVLM(ABC):
     def query(self, image_paths: list[str], prompt: str) -> str:
         """Send image(s) + prompt to the model, return raw response text."""
 
-    def evaluate_entry(self, entry: dict) -> dict:
+    def evaluate_entry(self, entry: dict, prompt_mode: str = "baseline") -> dict:
         """Run main QA + POPE probes on a dataset entry."""
         image_paths = [p for p in entry["image_paths"] if Path(p).exists()]
         if not image_paths:
@@ -96,7 +124,7 @@ class BaseVLM(ABC):
                 "pope_results": [],
             }
 
-        prompt = build_prompt(entry)
+        prompt = build_prompt(entry, mode=prompt_mode)
         raw = self.query(image_paths, prompt)
         reasoning, predicted = parse_answer(raw)
 
@@ -112,6 +140,7 @@ class BaseVLM(ABC):
         return {
             "id": entry["id"],
             "model": self.model_name,
+            "prompt_mode": prompt_mode,
             "error": None,
             "raw_response": raw,
             "reasoning": reasoning,

@@ -22,10 +22,13 @@ class Evaluator:
         output_dir: str = "results",
         use_llm_judge: bool = True,
         skip_missing_images: bool = False,
+        prompt_mode: str = "baseline",
     ):
         self.model = model
         self.dataset = dataset
-        self.output_dir = Path(output_dir) / model.model_name.replace("/", "_")
+        self.prompt_mode = prompt_mode
+        # results/<model>/<prompt_mode>/
+        self.output_dir = Path(output_dir) / model.model_name.replace("/", "_") / prompt_mode
         self.output_dir.mkdir(parents=True, exist_ok=True)
         self.use_llm_judge = use_llm_judge
         self.skip_missing_images = skip_missing_images
@@ -69,7 +72,7 @@ class Evaluator:
                     continue
 
                 try:
-                    result = self.model.evaluate_entry(entry)
+                    result = self.model.evaluate_entry(entry, prompt_mode=self.prompt_mode)
                 except Exception as e:
                     result = {
                         "id": entry["id"],
@@ -110,6 +113,7 @@ class Evaluator:
 
         summary = {
             "model": self.model.model_name,
+            "prompt_mode": self.prompt_mode,
             "timestamp": datetime.now().isoformat(),
             "num_entries": len(results),
             "num_errors": sum(1 for r in results if r.get("error")),

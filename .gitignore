@@ -3,10 +3,9 @@ __pycache__/
 *.pyc
 *.pyo
 .DS_Store
+# Raw nuScenes CAM_FRONT symlinks (~60GB source). The 78 frames referenced by the QA
+# are committed as real files (via `git add -f`); regenerate the rest with setup_nuscenes.py.
 data/images/
-results/gpt4o/
-results/qwen2vl/
-results/analysis/
 notebooks/.ipynb_checkpoints/
 *.egg-info/
 dist/

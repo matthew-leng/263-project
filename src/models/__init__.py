@@ -8,4 +8,9 @@ def Qwen2VLModel(*args, **kwargs):
     return _M(*args, **kwargs)
 
 
-__all__ = ["GPT4oModel", "Qwen2VLModel"]
+def Qwen3VLModel(*args, **kwargs):
+    from .qwen3vl import Qwen3VLModel as _M
+    return _M(*args, **kwargs)
+
+
+__all__ = ["GPT4oModel", "Qwen2VLModel", "Qwen3VLModel"]

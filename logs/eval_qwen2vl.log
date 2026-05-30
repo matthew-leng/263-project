@@ -1,0 +1,113 @@
+Dataset: data/dataset.json (60 entries)
+  Categories: {'spatial': 20, 'temporal': 20, '3d': 20}
+  Scene types: {'night': 18, 'urban': 42}
+  Difficulties: {'hard': 29, 'easy': 8, 'medium': 23}
+
+Image check: 112/112 present (0 missing)
+
+================================================================
+Evaluating: qwen2vl  |  prompt=baseline
+================================================================
+Evaluating 60 entries with Qwen/Qwen2-VL-7B-Instruct...
+Qwen/Qwen2-VL-7B-Instruct:   0%|          | 0/60 [00:00<?, ?it/s]Loading Qwen/Qwen2-VL-7B-Instruct... (this may take a few minutes on first run)
+
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s][AFetching 5 files: 100%|██████████| 5/5 [00:00<00:00, 12307.23it/s]
+
+Loading weights:   0%|          | 0/730 [00:00<?, ?it/s][A
+Loading weights:   0%|          | 1/730 [00:01<12:45,  1.05s/it][A
+Loading weights:   1%|          | 5/730 [00:01<02:28,  4.88it/s][A
+Loading weights:   2%|▏         | 17/730 [00:01<00:39, 17.98it/s][A
+Loading weights:   4%|▍         | 28/730 [00:01<00:24, 28.99it/s][A
+Loading weights:   5%|▍         | 34/730 [00:01<00:21, 32.32it/s][A
+Loading weights:   5%|▌         | 40/730 [00:01<00:20, 33.84it/s][A
+Loading weights:   7%|▋         | 48/730 [00:02<00:18, 37.70it/s][A
+Loading weights:   7%|▋         | 54/730 [00:02<00:17, 38.98it/s][A
+Loading weights:   9%|▉         | 65/730 [00:02<00:15, 42.65it/s][A
+Loading weights:  10%|▉         | 72/730 [00:02<00:13, 47.64it/s][A
+Loading weights:  11%|█         | 78/730 [00:02<00:14, 46.32it/s][A
+Loading weights:  12%|█▏        | 89/730 [00:02<00:11, 54.76it/s][A
+Loading weights:  14%|█▎        | 100/730 [00:02<00:10, 58.73it/s][A
+Loading weights:  15%|█▍        | 107/730 [00:03<00:11, 55.75it/s][A
+Loading weights:  15%|█▌        | 113/730 [00:03<00:12, 48.69it/s][A
+Loading weights:  17%|█▋        | 122/730 [00:03<00:11, 52.19it/s][A
+Loading weights:  18%|█▊        | 128/730 [00:03<00:12, 48.21it/s][A
+Loading weights:  19%|█▉        | 137/730 [00:03<00:11, 52.15it/s][A
+Loading weights:  20%|█▉        | 145/730 [00:04<00:14, 40.61it/s][A
+Loading weights:  21%|██        | 151/730 [00:04<00:13, 43.53it/s][A
+Loading weights:  22%|██▏       | 162/730 [00:04<00:10, 52.73it/s][A
+Loading weights:  24%|██▎       | 172/730 [00:04<00:08, 62.05it/s][A
+Loading weights:  25%|██▍       | 179/730 [00:04<00:10, 54.19it/s][A
+Loading weights:  25%|██▌       | 185/730 [00:04<00:10, 51.67it/s][A
+Loading weights:  26%|██▌       | 191/730 [00:04<00:10, 52.90it/s][A
+Loading weights:  27%|██▋       | 197/730 [00:04<00:11, 48.02it/s][A
+Loading weights:  28%|██▊       | 208/730 [00:05<00:09, 54.09it/s][A
+Loading weights:  29%|██▉       | 214/730 [00:05<00:10, 49.45it/s][A
+Loading weights:  30%|███       | 221/730 [00:05<00:10, 47.58it/s][A
+Loading weights:  31%|███       | 227/730 [00:05<00:11, 44.73it/s][A
+Loading weights:  32%|███▏      | 234/730 [00:05<00:10, 46.68it/s][A
+Loading weights:  34%|███▎      | 245/730 [00:05<00:08, 54.86it/s][A
+Loading weights:  34%|███▍      | 251/730 [00:06<00:09, 48.42it/s][A
+Loading weights:  35%|███▌      | 257/730 [00:06<00:09, 47.73it/s][A
+Loading weights:  37%|███▋      | 268/730 [00:06<00:07, 60.43it/s][A
+Loading weights:  38%|███▊      | 275/730 [00:06<00:07, 57.56it/s][A
+Loading weights:  39%|███▊      | 282/730 [00:06<00:09, 47.37it/s][A
+Loading weights:  40%|████      | 292/730 [00:06<00:08, 51.69it/s][A
+Loading weights:  41%|████      | 299/730 [00:06<00:07, 55.17it/s][A
+Loading weights:  42%|████▏     | 305/730 [00:07<00:09, 46.37it/s][A
+Loading weights:  43%|████▎     | 317/730 [00:07<00:07, 53.77it/s][A
+Loading weights:  45%|████▍     | 325/730 [00:07<00:08, 48.77it/s][A
+Loading weights:  47%|████▋     | 345/730 [00:07<00:04, 77.63it/s][A
+Loading weights:  56%|█████▌    | 406/730 [00:07<00:01, 193.42it/s][A
+Loading weights:  65%|██████▌   | 475/730 [00:07<00:00, 310.84it/s][A
+Loading weights:  72%|███████▏  | 524/730 [00:07<00:00, 354.48it/s][A
+Loading weights:  82%|████████▏ | 601/730 [00:08<00:00, 455.18it/s][A
+Loading weights:  92%|█████████▏| 675/730 [00:08<00:00, 515.24it/s][A
+Loading weights: 100%|██████████| 730/730 [00:08<00:00, 514.00it/s][ALoading weights: 100%|██████████| 730/730 [00:08<00:00, 88.75it/s] 
+Qwen/Qwen2-VL-7B-Instruct:   2%|▏         | 1/60 [00:17<16:51, 17.15s/it]Qwen/Qwen2-VL-7B-Instruct:   3%|▎         | 2/60 [00:19<08:06,  8.40s/it]Qwen/Qwen2-VL-7B-Instruct:   5%|▌         | 3/60 [00:21<05:18,  5.59s/it]Qwen/Qwen2-VL-7B-Instruct:   7%|▋         | 4/60 [00:23<04:00,  4.29s/it]Qwen/Qwen2-VL-7B-Instruct:   8%|▊         | 5/60 [00:26<03:15,  3.56s/it]Qwen/Qwen2-VL-7B-Instruct:  10%|█         | 6/60 [00:28<02:50,  3.15s/it]Qwen/Qwen2-VL-7B-Instruct:  12%|█▏        | 7/60 [00:30<02:30,  2.84s/it]Qwen/Qwen2-VL-7B-Instruct:  13%|█▎        | 8/60 [00:33<02:23,  2.75s/it]Qwen/Qwen2-VL-7B-Instruct:  15%|█▌        | 9/60 [00:36<02:18,  2.72s/it]Qwen/Qwen2-VL-7B-Instruct:  17%|█▋        | 10/60 [00:38<02:09,  2.58s/it]Qwen/Qwen2-VL-7B-Instruct:  18%|█▊        | 11/60 [00:40<02:03,  2.53s/it]Qwen/Qwen2-VL-7B-Instruct:  20%|██        | 12/60 [00:42<01:55,  2.40s/it]Qwen/Qwen2-VL-7B-Instruct:  22%|██▏       | 13/60 [00:44<01:49,  2.33s/it]Qwen/Qwen2-VL-7B-Instruct:  23%|██▎       | 14/60 [00:47<01:48,  2.35s/it]Qwen/Qwen2-VL-7B-Instruct:  25%|██▌       | 15/60 [00:49<01:47,  2.39s/it]Qwen/Qwen2-VL-7B-Instruct:  27%|██▋       | 16/60 [00:52<01:50,  2.52s/it]Qwen/Qwen2-VL-7B-Instruct:  28%|██▊       | 17/60 [00:55<01:46,  2.49s/it]Qwen/Qwen2-VL-7B-Instruct:  30%|███       | 18/60 [00:57<01:44,  2.49s/it]Qwen/Qwen2-VL-7B-Instruct:  32%|███▏      | 19/60 [00:59<01:39,  2.43s/it]Qwen/Qwen2-VL-7B-Instruct:  33%|███▎      | 20/60 [01:02<01:36,  2.41s/it]Qwen/Qwen2-VL-7B-Instruct:  35%|███▌      | 21/60 [01:05<01:43,  2.65s/it]Qwen/Qwen2-VL-7B-Instruct:  37%|███▋      | 22/60 [01:08<01:46,  2.79s/it]Qwen/Qwen2-VL-7B-Instruct:  38%|███▊      | 23/60 [01:11<01:43,  2.81s/it]Qwen/Qwen2-VL-7B-Instruct:  40%|████      | 24/60 [01:14<01:43,  2.88s/it]Qwen/Qwen2-VL-7B-Instruct:  42%|████▏     | 25/60 [01:17<01:44,  2.99s/it]Qwen/Qwen2-VL-7B-Instruct:  43%|████▎     | 26/60 [01:20<01:44,  3.07s/it]Qwen/Qwen2-VL-7B-Instruct:  45%|████▌     | 27/60 [01:24<01:42,  3.10s/it]Qwen/Qwen2-VL-7B-Instruct:  47%|████▋     | 28/60 [01:27<01:39,  3.12s/it]Qwen/Qwen2-VL-7B-Instruct:  48%|████▊     | 29/60 [01:30<01:37,  3.13s/it]Qwen/Qwen2-VL-7B-Instruct:  50%|█████     | 30/60 [01:33<01:36,  3.23s/it]Qwen/Qwen2-VL-7B-Instruct:  52%|█████▏    | 31/60 [01:38<01:41,  3.51s/it]Qwen/Qwen2-VL-7B-Instruct:  53%|█████▎    | 32/60 [01:41<01:38,  3.50s/it]Qwen/Qwen2-VL-7B-Instruct:  55%|█████▌    | 33/60 [01:45<01:35,  3.52s/it]Qwen/Qwen2-VL-7B-Instruct:  57%|█████▋    | 34/60 [01:48<01:32,  3.56s/it]Qwen/Qwen2-VL-7B-Instruct:  58%|█████▊    | 35/60 [01:51<01:23,  3.32s/it]Qwen/Qwen2-VL-7B-Instruct:  60%|██████    | 36/60 [01:54<01:16,  3.17s/it]Qwen/Qwen2-VL-7B-Instruct:  62%|██████▏   | 37/60 [01:57<01:10,  3.05s/it]Qwen/Qwen2-VL-7B-Instruct:  63%|██████▎   | 38/60 [01:59<01:05,  2.96s/it]Qwen/Qwen2-VL-7B-Instruct:  65%|██████▌   | 39/60 [02:02<01:01,  2.91s/it]Qwen/Qwen2-VL-7B-Instruct:  67%|██████▋   | 40/60 [02:05<00:57,  2.87s/it]Qwen/Qwen2-VL-7B-Instruct:  68%|██████▊   | 41/60 [02:07<00:52,  2.75s/it]Qwen/Qwen2-VL-7B-Instruct:  70%|███████   | 42/60 [02:11<00:54,  3.02s/it]Qwen/Qwen2-VL-7B-Instruct:  72%|███████▏  | 43/60 [02:15<00:54,  3.19s/it]Qwen/Qwen2-VL-7B-Instruct:  73%|███████▎  | 44/60 [02:18<00:51,  3.19s/it]Qwen/Qwen2-VL-7B-Instruct:  75%|███████▌  | 45/60 [02:21<00:48,  3.23s/it]Qwen/Qwen2-VL-7B-Instruct:  77%|███████▋  | 46/60 [02:24<00:41,  2.97s/it]Qwen/Qwen2-VL-7B-Instruct:  78%|███████▊  | 47/60 [02:27<00:40,  3.15s/it]Qwen/Qwen2-VL-7B-Instruct:  80%|████████  | 48/60 [02:30<00:35,  2.94s/it]Qwen/Qwen2-VL-7B-Instruct:  82%|████████▏ | 49/60 [02:32<00:29,  2.72s/it]Qwen/Qwen2-VL-7B-Instruct:  83%|████████▎ | 50/60 [02:34<00:26,  2.64s/it]Qwen/Qwen2-VL-7B-Instruct:  85%|████████▌ | 51/60 [02:37<00:23,  2.58s/it]Qwen/Qwen2-VL-7B-Instruct:  87%|████████▋ | 52/60 [02:39<00:20,  2.53s/it]Qwen/Qwen2-VL-7B-Instruct:  88%|████████▊ | 53/60 [02:42<00:17,  2.51s/it]Qwen/Qwen2-VL-7B-Instruct:  90%|█████████ | 54/60 [02:44<00:14,  2.44s/it]Qwen/Qwen2-VL-7B-Instruct:  92%|█████████▏| 55/60 [02:48<00:14,  2.86s/it]Qwen/Qwen2-VL-7B-Instruct:  93%|█████████▎| 56/60 [02:51<00:12,  3.14s/it]Qwen/Qwen2-VL-7B-Instruct:  95%|█████████▌| 57/60 [02:55<00:09,  3.25s/it]Qwen/Qwen2-VL-7B-Instruct:  97%|█████████▋| 58/60 [02:58<00:06,  3.34s/it]Qwen/Qwen2-VL-7B-Instruct:  98%|█████████▊| 59/60 [03:02<00:03,  3.36s/it]Qwen/Qwen2-VL-7B-Instruct: 100%|██████████| 60/60 [03:06<00:00,  3.51s/it]Qwen/Qwen2-VL-7B-Instruct: 100%|██████████| 60/60 [03:06<00:00,  3.10s/it]
+Model loaded.
+Computing metrics...
+
+Results saved to results/Qwen_Qwen2-VL-7B-Instruct/baseline/
+
+==================================================
+Model: Qwen/Qwen2-VL-7B-Instruct
+Entries: 60 (0 errors)
+
+Overall Accuracy:    40.0%  (24/60)
+
+Accuracy by Category:
+  3d          : 35.0%  (7/20)
+  spatial     : 45.0%  (9/20)
+  temporal    : 40.0%  (8/20)
+
+Faithfulness:        0.000
+Hallucination Rate:  0.125  (POPE accuracy: 0.839)
+Consistency:         0.648
+==================================================
+
+================================================================
+Evaluating: qwen2vl  |  prompt=grounded
+================================================================
+Evaluating 60 entries with Qwen/Qwen2-VL-7B-Instruct...
+Qwen/Qwen2-VL-7B-Instruct:   0%|          | 0/60 [00:00<?, ?it/s]Qwen/Qwen2-VL-7B-Instruct:   2%|▏         | 1/60 [00:02<02:11,  2.23s/it]Qwen/Qwen2-VL-7B-Instruct:   3%|▎         | 2/60 [00:04<02:01,  2.10s/it]Qwen/Qwen2-VL-7B-Instruct:   5%|▌         | 3/60 [00:06<02:04,  2.18s/it]Qwen/Qwen2-VL-7B-Instruct:   7%|▋         | 4/60 [00:08<02:01,  2.16s/it]Qwen/Qwen2-VL-7B-Instruct:   8%|▊         | 5/60 [00:10<01:55,  2.11s/it]Qwen/Qwen2-VL-7B-Instruct:  10%|█         | 6/60 [00:13<01:58,  2.20s/it]Qwen/Qwen2-VL-7B-Instruct:  12%|█▏        | 7/60 [00:15<01:53,  2.15s/it]Qwen/Qwen2-VL-7B-Instruct:  13%|█▎        | 8/60 [00:17<01:49,  2.11s/it]Qwen/Qwen2-VL-7B-Instruct:  15%|█▌        | 9/60 [00:18<01:43,  2.03s/it]Qwen/Qwen2-VL-7B-Instruct:  17%|█▋        | 10/60 [00:21<01:41,  2.04s/it]Qwen/Qwen2-VL-7B-Instruct:  18%|█▊        | 11/60 [00:23<01:41,  2.06s/it]Qwen/Qwen2-VL-7B-Instruct:  20%|██        | 12/60 [00:25<01:38,  2.05s/it]Qwen/Qwen2-VL-7B-Instruct:  22%|██▏       | 13/60 [00:27<01:35,  2.04s/it]Qwen/Qwen2-VL-7B-Instruct:  23%|██▎       | 14/60 [00:29<01:35,  2.08s/it]Qwen/Qwen2-VL-7B-Instruct:  25%|██▌       | 15/60 [00:31<01:33,  2.08s/it]Qwen/Qwen2-VL-7B-Instruct:  27%|██▋       | 16/60 [00:33<01:37,  2.21s/it]Qwen/Qwen2-VL-7B-Instruct:  28%|██▊       | 17/60 [00:36<01:39,  2.31s/it]Qwen/Qwen2-VL-7B-Instruct:  30%|███       | 18/60 [00:38<01:39,  2.36s/it]Qwen/Qwen2-VL-7B-Instruct:  32%|███▏      | 19/60 [00:41<01:38,  2.40s/it]Qwen/Qwen2-VL-7B-Instruct:  33%|███▎      | 20/60 [00:43<01:36,  2.41s/it]Qwen/Qwen2-VL-7B-Instruct:  35%|███▌      | 21/60 [00:47<01:43,  2.66s/it]Qwen/Qwen2-VL-7B-Instruct:  37%|███▋      | 22/60 [00:50<01:47,  2.84s/it]Qwen/Qwen2-VL-7B-Instruct:  38%|███▊      | 23/60 [00:53<01:48,  2.93s/it]Qwen/Qwen2-VL-7B-Instruct:  40%|████      | 24/60 [00:56<01:49,  3.03s/it]Qwen/Qwen2-VL-7B-Instruct:  42%|████▏     | 25/60 [01:00<01:52,  3.20s/it]Qwen/Qwen2-VL-7B-Instruct:  43%|████▎     | 26/60 [01:03<01:51,  3.27s/it]Qwen/Qwen2-VL-7B-Instruct:  45%|████▌     | 27/60 [01:07<01:50,  3.35s/it]Qwen/Qwen2-VL-7B-Instruct:  47%|████▋     | 28/60 [01:10<01:46,  3.34s/it]Qwen/Qwen2-VL-7B-Instruct:  48%|████▊     | 29/60 [01:13<01:41,  3.28s/it]Qwen/Qwen2-VL-7B-Instruct:  50%|█████     | 30/60 [01:17<01:40,  3.34s/it]Qwen/Qwen2-VL-7B-Instruct:  52%|█████▏    | 31/60 [01:21<01:42,  3.54s/it]Qwen/Qwen2-VL-7B-Instruct:  53%|█████▎    | 32/60 [01:25<01:41,  3.61s/it]Qwen/Qwen2-VL-7B-Instruct:  55%|█████▌    | 33/60 [01:28<01:35,  3.55s/it]Qwen/Qwen2-VL-7B-Instruct:  57%|█████▋    | 34/60 [01:33<01:40,  3.88s/it]Qwen/Qwen2-VL-7B-Instruct:  58%|█████▊    | 35/60 [01:36<01:29,  3.59s/it]Qwen/Qwen2-VL-7B-Instruct:  60%|██████    | 36/60 [01:38<01:20,  3.37s/it]Qwen/Qwen2-VL-7B-Instruct:  62%|██████▏   | 37/60 [01:41<01:14,  3.22s/it]Qwen/Qwen2-VL-7B-Instruct:  63%|██████▎   | 38/60 [01:44<01:08,  3.11s/it]Qwen/Qwen2-VL-7B-Instruct:  65%|██████▌   | 39/60 [01:47<01:03,  3.02s/it]Qwen/Qwen2-VL-7B-Instruct:  67%|██████▋   | 40/60 [01:50<00:59,  2.96s/it]Qwen/Qwen2-VL-7B-Instruct:  68%|██████▊   | 41/60 [01:52<00:53,  2.83s/it]Qwen/Qwen2-VL-7B-Instruct:  70%|███████   | 42/60 [01:55<00:48,  2.68s/it]Qwen/Qwen2-VL-7B-Instruct:  72%|███████▏  | 43/60 [01:57<00:43,  2.58s/it]Qwen/Qwen2-VL-7B-Instruct:  73%|███████▎  | 44/60 [01:59<00:41,  2.56s/it]Qwen/Qwen2-VL-7B-Instruct:  75%|███████▌  | 45/60 [02:02<00:38,  2.55s/it]Qwen/Qwen2-VL-7B-Instruct:  77%|███████▋  | 46/60 [02:05<00:37,  2.69s/it]Qwen/Qwen2-VL-7B-Instruct:  78%|███████▊  | 47/60 [02:07<00:33,  2.57s/it]Qwen/Qwen2-VL-7B-Instruct:  80%|████████  | 48/60 [02:10<00:29,  2.49s/it]Qwen/Qwen2-VL-7B-Instruct:  82%|████████▏ | 49/60 [02:13<00:29,  2.66s/it]Qwen/Qwen2-VL-7B-Instruct:  83%|████████▎ | 50/60 [02:16<00:27,  2.74s/it]Qwen/Qwen2-VL-7B-Instruct:  85%|████████▌ | 51/60 [02:18<00:24,  2.77s/it]Qwen/Qwen2-VL-7B-Instruct:  87%|████████▋ | 52/60 [02:22<00:22,  2.87s/it]Qwen/Qwen2-VL-7B-Instruct:  88%|████████▊ | 53/60 [02:24<00:18,  2.69s/it]Qwen/Qwen2-VL-7B-Instruct:  90%|█████████ | 54/60 [02:26<00:15,  2.63s/it]Qwen/Qwen2-VL-7B-Instruct:  92%|█████████▏| 55/60 [02:30<00:14,  2.86s/it]Qwen/Qwen2-VL-7B-Instruct:  93%|█████████▎| 56/60 [02:33<00:12,  3.08s/it]Qwen/Qwen2-VL-7B-Instruct:  95%|█████████▌| 57/60 [02:36<00:09,  3.09s/it]Qwen/Qwen2-VL-7B-Instruct:  97%|█████████▋| 58/60 [02:40<00:06,  3.33s/it]Qwen/Qwen2-VL-7B-Instruct:  98%|█████████▊| 59/60 [02:44<00:03,  3.49s/it]Qwen/Qwen2-VL-7B-Instruct: 100%|██████████| 60/60 [02:48<00:00,  3.52s/it]Qwen/Qwen2-VL-7B-Instruct: 100%|██████████| 60/60 [02:48<00:00,  2.80s/it]
+Computing metrics...
+
+Results saved to results/Qwen_Qwen2-VL-7B-Instruct/grounded/
+
+==================================================
+Model: Qwen/Qwen2-VL-7B-Instruct
+Entries: 60 (0 errors)
+
+Overall Accuracy:    50.0%  (30/60)
+
+Accuracy by Category:
+  3d          : 55.0%  (11/20)
+  spatial     : 50.0%  (10/20)
+  temporal    : 45.0%  (9/20)
+
+Faithfulness:        0.000
+Hallucination Rate:  0.125  (POPE accuracy: 0.839)
+Consistency:         0.701
+==================================================
+
+Done. Run scripts/analyze_results.py to generate plots and tables.

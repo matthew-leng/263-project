@@ -27,27 +27,43 @@ FAITHFULNESS_USER_TMPL = (
 )
 
 
-def _keyword_fallback(reasoning: str, visual_elements: list[str]) -> float:
-    """Rough faithfulness estimate: fraction of noun phrases in reasoning that match visual_elements."""
-    if not reasoning or not visual_elements:
+# Coarse object classes -> trigger words. Used to measure, of the object classes a
+# model's reasoning references, what fraction are actually present in the scene
+# (a precision-style faithfulness proxy robust to verbose visual_element phrasings).
+_OBJ_CLASSES = {
+    "car": ["car", "sedan", "suv", "van", "minivan", "jeep", "pickup", "taxi", "hatchback", "vehicle"],
+    "truck": ["truck", "lorry", "logistics"],
+    "bus": ["bus"],
+    "two_wheeler": ["motorcycle", "motorbike", "scooter", "bicycle", "bike", "cyclist", "moped", "pmd"],
+    "person": ["pedestrian", "person", "people", "jaywalker"],
+    "cone": ["cone"],
+    "barrier": ["barrier", "guardrail", "guard rail", "railing", "median"],
+    "light": ["traffic light", "traffic signal", "signal light", "stoplight"],
+    "sign": ["road sign", "street sign", "signpost", "no turn"],
+    # rarely-present classes; citing them unprompted is usually a hallucination
+    "rare": ["train", "tram", "ambulance", "fire truck", "police car", "helicopter",
+             "airplane", "boat", "animal", " dog", "horse", "cow"],
+}
+
+
+def _classes_in(text: str) -> set:
+    t = text.lower()
+    return {cls for cls, words in _OBJ_CLASSES.items() if any(w in t for w in words)}
+
+
+def _keyword_fallback(reasoning: str, visual_elements: list[str]):
+    """Precision-style faithfulness proxy: of the object classes the reasoning cites,
+    what fraction are actually present in the scene's visual_elements?"""
+    if not reasoning:
         return 0.5
-
-    reasoning_lower = reasoning.lower()
-    elements_lower = [e.lower() for e in visual_elements]
-
-    mentioned = [e for e in elements_lower if e in reasoning_lower]
-
-    # Count non-element concrete nouns as potential hallucinations (simple heuristic)
-    suspicious_pattern = re.compile(
-        r"\b(ambulance|helicopter|train|dog|cat|horse|cow|airplane|motorcycle|bus|"
-        r"construction|barrier|police|fire truck|tram)\b"
-    )
-    suspicious = suspicious_pattern.findall(reasoning_lower)
-    suspicious_not_in_elements = [s for s in suspicious if not any(s in e for e in elements_lower)]
-
-    penalty = min(0.4, len(suspicious_not_in_elements) * 0.2)
-    base = min(1.0, len(mentioned) / max(1, len(elements_lower)))
-    return max(0.0, base - penalty)
+    present = _classes_in(" . ".join(visual_elements)) if visual_elements else set()
+    mentioned = _classes_in(reasoning)
+    if not mentioned:
+        return 0.6  # no concrete object claims to (dis)confirm -> mildly neutral
+    score = len(mentioned & present) / len(mentioned)
+    if "rare" in mentioned and "rare" not in present:   # implausible object cited
+        score = max(0.0, score - 0.2)
+    return round(score, 3)
 
 
 class FaithfulnessMetric:

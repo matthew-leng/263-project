@@ -1,0 +1,16 @@
+\begin{table}
+\caption{VLM results on AD-VQA60 (60 grounded items).}
+\label{tab:results}
+\begin{tabular}{lllllllll}
+\toprule
+Model & Prompt & Overall & Spatial & Temporal & 3D & Faithful & Halluc. & Consist. \\
+\midrule
+Qwen2-VL-7B & baseline & 40.0% & 45.0% & 40.0% & 35.0% & 0.56 & 12.5% & 0.63 \\
+Qwen2-VL-7B & grounded & 50.0% & 50.0% & 45.0% & 55.0% & 0.71 & 12.5% & 0.63 \\
+Qwen3-VL-30B-A3B & baseline & 45.0% & 35.0% & 35.0% & 65.0% & 0.46 & 7.0% & 0.94 \\
+Qwen3-VL-30B-A3B & grounded & 51.7% & 45.0% & 40.0% & 70.0% & 0.48 & 7.0% & 0.88 \\
+GPT-4o & baseline & 55.0% & 55.0% & 50.0% & 60.0% & 0.61 & 10.2% & 0.84 \\
+GPT-4o & grounded & 44.1% & 40.0% & 47.4% & 45.0% & 0.68 & 10.9% & 0.93 \\
+\bottomrule
+\end{tabular}
+\end{table}

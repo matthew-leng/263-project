@@ -1,0 +1,7 @@
+Model,Prompt,Overall,Spatial,Temporal,3D,Faithful,Halluc.,Consist.
+Qwen2-VL-7B,baseline,0.4,0.45,0.4,0.35,0.558,0.125,0.633
+Qwen2-VL-7B,grounded,0.5,0.5,0.45,0.55,0.708,0.125,0.633
+Qwen3-VL-30B-A3B,baseline,0.45,0.35,0.35,0.65,0.458,0.07,0.942
+Qwen3-VL-30B-A3B,grounded,0.5166666666666667,0.45,0.4,0.7,0.483,0.07,0.883
+GPT-4o,baseline,0.55,0.55,0.5,0.6,0.608,0.102,0.842
+GPT-4o,grounded,0.4406779661016949,0.4,0.47368421052631576,0.45,0.683,0.109,0.932

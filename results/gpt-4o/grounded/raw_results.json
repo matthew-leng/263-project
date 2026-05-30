@@ -1,0 +1,2625 @@
+[
+  {
+    "id": "S001",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. I can see a vehicle directly ahead of the ego vehicle, tagged as center and near.\n2. There are other vehicles visible further ahead and to the right, tagged as right and mid/far.\n3. There are no vehicles visible ahead and to the left.\n\nBased on the list, the nearest vehicle is directly ahead of the ego vehicle.\n\nANSWER: A",
+    "reasoning": "1. I can see a vehicle directly ahead of the ego vehicle, tagged as center and near.\n2. There are other vehicles visible further ahead and to the right, tagged as right and mid/far.\n3. There are no vehicles visible ahead and to the left.\n\nBased on the list, the nearest vehicle is directly ahead of the ego vehicle.",
+    "predicted_answer": "A",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Red sedan vehicle directly ahead centered in lane",
+      "White lane markings",
+      "Yellow and white guardrail on left side",
+      "Multiple headlights of distant vehicles",
+      "Dark vegetation and trees along left edge",
+      "Street lighting",
+      "Wet asphalt road surface",
+      "Multiple highway lanes with traffic"
+    ]
+  },
+  {
+    "id": "S002",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - Vehicle directly ahead (center, near)\n   - Vehicles in the distance (center and right, far)\n\n2. The nearest vehicle is directly ahead of the ego vehicle, roughly centered in the lane.\n\n3. There are no vehicles closer than the one directly ahead in the center.\n\nANSWER: B",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle directly ahead (center, near)\n   - Vehicles in the distance (center and right, far)\n\n2. The nearest vehicle is directly ahead of the ego vehicle, roughly centered in the lane.\n\n3. There are no vehicles closer than the one directly ahead in the center.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Red brake lights of vehicle directly ahead",
+      "White headlights of vehicles in distance",
+      "Asphalt highway with white lane markings",
+      "Street lights illuminating the expressway",
+      "Dense vegetation and trees on both sides",
+      "Multiple vehicles visible ahead with varying distances",
+      "Wet road surface",
+      "Guard rail on right side",
+      "Elevated highway overpass structure"
+    ]
+  },
+  {
+    "id": "S003",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - Vehicle: Center, near\n   - Pedestrian: Left, near\n   - Streetlights: Center and right, far\n   - Road signs: Right, mid\n\n2. The nearest vehicle is directly ahead of the ego vehicle, roughly centered in the lane.\n\nANSWER: C",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle: Center, near\n   - Pedestrian: Left, near\n   - Streetlights: Center and right, far\n   - Road signs: Right, mid\n\n2. The nearest vehicle is directly ahead of the ego vehicle, roughly centered in the lane.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Gray sedan directly ahead in center lane",
+      "White dashed center lane marking",
+      "White solid edge line markings",
+      "Metal guard rail on left side",
+      "Street light poles with illumination",
+      "Fence and vegetation on road sides",
+      "Urban nighttime setting",
+      "Paved asphalt road surface",
+      "Background street infrastructure and poles",
+      "Dark sky"
+    ]
+  },
+  {
+    "id": "S004",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Vehicle: Center, mid distance\n   - Road markings: Center, near distance\n   - Pedestrian: Left, near distance\n   - Streetlights: Right, far distance\n\n2. The question asks for the nearest vehicle ahead of the ego vehicle. From the list, there is a vehicle directly ahead in the center at a mid distance. There are no other vehicles listed that are closer.\n\n3. Based on the evidence, the vehicle directly ahead is the nearest.\n\nANSWER: D",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle: Center, mid distance\n   - Road markings: Center, near distance\n   - Pedestrian: Left, near distance\n   - Streetlights: Right, far distance\n\n2. The question asks for the nearest vehicle ahead of the ego vehicle. From the list, there is a vehicle directly ahead in the center at a mid distance. There are no other vehicles listed that are closer.\n\n3. Based on the evidence, the vehicle directly ahead is the nearest.",
+    "predicted_answer": "D",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Reddish-brown vehicle directly ahead",
+      "Street lights overhead",
+      "White center lane marking with forward arrow",
+      "Metal guard rails on both sides",
+      "Pedestrians on left side",
+      "Urban street at night",
+      "Building structures in background",
+      "Dark sky",
+      "Road surface",
+      "Street furniture and signage"
+    ]
+  },
+  {
+    "id": "S005",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Vehicle ahead and to the left (mid distance)\n   - Vehicle ahead and to the right (near distance)\n   - Pedestrian on the right (mid distance)\n   - Traffic lights and road signs (center and right, mid distance)\n\n2. The question asks for the nearest vehicle relative to the ego vehicle. From the list, the vehicle ahead and to the right is tagged as near distance, while the vehicle ahead and to the left is at mid distance.\n\n3. Based on the grounded list, the nearest vehicle is ahead and to the right.\n\nANSWER: B",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle ahead and to the left (mid distance)\n   - Vehicle ahead and to the right (near distance)\n   - Pedestrian on the right (mid distance)\n   - Traffic lights and road signs (center and right, mid distance)\n\n2. The question asks for the nearest vehicle relative to the ego vehicle. From the list, the vehicle ahead and to the right is tagged as near distance, while the vehicle ahead and to the left is at mid distance.\n\n3. Based on the grounded list, the nearest vehicle is ahead and to the right.",
+    "predicted_answer": "B",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "black SUV/truck ahead and right of center",
+      "white van/truck on left side",
+      "dark asphalt multi-lane road",
+      "bright street lamps",
+      "white pedestrian barrier in upper left",
+      "tall urban buildings in background right",
+      "white road lane markings",
+      "night urban scene"
+    ]
+  },
+  {
+    "id": "S006",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. I can see a black car tagged as (right, near) relative to the ego vehicle.\n2. There are other vehicles visible in the distance, tagged as (left, far) and (center, far).\n3. The black car on the right is the nearest vehicle relative to the ego vehicle.\n\nBased on this list, the nearest vehicle is ahead and to the right of the ego vehicle.\n\nANSWER: B",
+    "reasoning": "1. I can see a black car tagged as (right, near) relative to the ego vehicle.\n2. There are other vehicles visible in the distance, tagged as (left, far) and (center, far).\n3. The black car on the right is the nearest vehicle relative to the ego vehicle.\n\nBased on this list, the nearest vehicle is ahead and to the right of the ego vehicle.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark sedan ahead on right side of road",
+      "Multi-lane urban road with white/yellow striped median barrier",
+      "Overhead pedestrian bridge/overpass",
+      "Street lights illuminating scene",
+      "Parked vehicles on left side",
+      "Building complex in background",
+      "Bright vehicle headlights from car ahead",
+      "Nighttime urban setting",
+      "Road lane markings and curbs",
+      "Commercial/industrial structures"
+    ]
+  },
+  {
+    "id": "S007",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Truck on the left (near)\n   - White vehicle in the center (mid)\n   - Black vehicle on the right (mid)\n   - Other vehicles further ahead (far)\n\n2. The nearest vehicle relative to the ego vehicle is the truck on the left, but it is not ahead; it is parked on the side. The nearest vehicle ahead is the white vehicle in the center at a mid distance.\n\n3. Based on the list, the white vehicle is directly ahead and roughly centered.\n\nANSWER: B",
+    "reasoning": "1. Relevant agents/objects:\n   - Truck on the left (near)\n   - White vehicle in the center (mid)\n   - Black vehicle on the right (mid)\n   - Other vehicles further ahead (far)\n\n2. The nearest vehicle relative to the ego vehicle is the truck on the left, but it is not ahead; it is parked on the side. The nearest vehicle ahead is the white vehicle in the center at a mid distance.\n\n3. Based on the list, the white vehicle is directly ahead and roughly centered.",
+    "predicted_answer": "B",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "relative_position",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "White OKKA Logistics truck on left side (closest vehicle ahead)",
+      "Dark sedan ahead in center-right area",
+      "White van in middle distance",
+      "Red and white traffic/construction barriers on right side",
+      "Highway with white lane markings",
+      "Overhead highway bridge structure on left",
+      "Tall residential buildings in background",
+      "Trees and vegetation in background",
+      "Pedestrians on right sidewalk",
+      "Clear daytime sky with white clouds"
+    ]
+  },
+  {
+    "id": "S008",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - A vehicle in the center, near distance (the ego vehicle).\n   - A vehicle in the left, mid distance.\n   - A vehicle in the right, mid distance.\n\n2. The question asks about the lanes immediately to the left and right of the ego vehicle.\n3. From the list, there is a vehicle in the left-adjacent lane (left, mid distance).\n4. There is also a vehicle in the right-adjacent lane (right, mid distance).\n\nANSWER: A",
+    "reasoning": "1. Relevant agents/objects:\n   - A vehicle in the center, near distance (the ego vehicle).\n   - A vehicle in the left, mid distance.\n   - A vehicle in the right, mid distance.\n\n2. The question asks about the lanes immediately to the left and right of the ego vehicle.\n3. From the list, there is a vehicle in the left-adjacent lane (left, mid distance).\n4. There is also a vehicle in the right-adjacent lane (right, mid distance).",
+    "predicted_answer": "A",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "brown sedan in ego lane ahead-left",
+      "multiple vehicles with bright headlights in right lane",
+      "white dashed lane markings",
+      "yellow-white guard rail on left",
+      "dark vegetation on left side",
+      "wet road surface reflecting lights",
+      "overhead streetlight",
+      "multiple red/white taillights ahead right",
+      "nighttime driving conditions",
+      "expressway/highway setting"
+    ]
+  },
+  {
+    "id": "S009",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Vehicle on the left, mid distance.\n   - Vehicle on the right, near distance.\n\n2. The question asks about the lanes immediately to the ego vehicle's left and right.\n3. Based on the list, there is a vehicle in the left-adjacent lane (mid distance) and a vehicle in the right-adjacent lane (near distance).\n\nANSWER: B",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle on the left, mid distance.\n   - Vehicle on the right, near distance.\n\n2. The question asks about the lanes immediately to the ego vehicle's left and right.\n3. Based on the list, there is a vehicle in the left-adjacent lane (mid distance) and a vehicle in the right-adjacent lane (near distance).",
+    "predicted_answer": "B",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark asphalt road/parking surface",
+      "White lane markings and boundaries",
+      "Dark sedan vehicle on the right side",
+      "Dark vehicle in center-left middle distance",
+      "Bright white street lamps",
+      "White metal safety barriers on left",
+      "Urban buildings and structures in background",
+      "Green foliage and trees overhead",
+      "White parking/traffic sign on left",
+      "Nighttime with artificial lighting"
+    ]
+  },
+  {
+    "id": "S010",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - A black car (right, near)\n   - A bus (left, mid)\n   - Another vehicle (left, mid)\n\n2. The black car is in the lane immediately to the right of the ego vehicle.\n\n3. The bus and another vehicle are in the lane immediately to the left of the ego vehicle.\n\n4. Based on the list, there are vehicles in both the left-adjacent and right-adjacent lanes.\n\nANSWER: A",
+    "reasoning": "1. Relevant agents/objects:\n   - A black car (right, near)\n   - A bus (left, mid)\n   - Another vehicle (left, mid)\n\n2. The black car is in the lane immediately to the right of the ego vehicle.\n\n3. The bus and another vehicle are in the lane immediately to the left of the ego vehicle.\n\n4. Based on the list, there are vehicles in both the left-adjacent and right-adjacent lanes.",
+    "predicted_answer": "A",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "dark-colored vehicle in right-adjacent lane",
+      "white lane markings on asphalt road",
+      "nighttime conditions with street lighting",
+      "multi-lane road structure",
+      "urban buildings and barriers in background",
+      "vegetation and barriers on roadside",
+      "clear unoccupied left-adjacent lane",
+      "overhead street lights",
+      "parked/stationary vehicles on street periphery"
+    ]
+  },
+  {
+    "id": "S011",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - Vehicle (center, near)\n   - Vehicle (right, mid)\n   - Vehicle (right, far)\n\n2. The ego vehicle is in the center lane. The lane immediately to the left of the ego vehicle does not have any visible vehicles.\n\n3. The lane immediately to the right of the ego vehicle contains a vehicle at a mid distance.\n\n4. Based on the list, there is no vehicle in the left-adjacent lane, but there is a vehicle in the right-adjacent lane.\n\nANSWER: D",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle (center, near)\n   - Vehicle (right, mid)\n   - Vehicle (right, far)\n\n2. The ego vehicle is in the center lane. The lane immediately to the left of the ego vehicle does not have any visible vehicles.\n\n3. The lane immediately to the right of the ego vehicle contains a vehicle at a mid distance.\n\n4. Based on the list, there is no vehicle in the left-adjacent lane, but there is a vehicle in the right-adjacent lane.",
+    "predicted_answer": "D",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Brown/tan SUV in left-adjacent lane ahead",
+      "Multiple white vehicles with headlights in distance",
+      "White lane markings dividing roadway",
+      "Yellow-reflective metal guardrail on left",
+      "Nighttime highway scene with overhead street lighting",
+      "Wet asphalt surface",
+      "Multi-lane expressway/freeway",
+      "Dark background with trees",
+      "Road stretching into distance",
+      "Traffic scene with vehicles ahead"
+    ]
+  },
+  {
+    "id": "S012",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Vehicle (white) - center, near\n   - Vehicle (white truck) - left, mid\n   - Vehicle (white car) - left, mid\n   - No visible vehicle - right, near\n\n2. The ego vehicle is behind the white vehicle in the center, near position. To the left, there are two vehicles: a white truck and a white car, both in the mid distance. To the right, there is no visible vehicle in the near distance.\n\n3. Based on the visible evidence, there are vehicles in the left-adjacent lane but none in the right-adjacent lane.\n\nANSWER: B",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle (white) - center, near\n   - Vehicle (white truck) - left, mid\n   - Vehicle (white car) - left, mid\n   - No visible vehicle - right, near\n\n2. The ego vehicle is behind the white vehicle in the center, near position. To the left, there are two vehicles: a white truck and a white car, both in the mid distance. To the right, there is no visible vehicle in the near distance.\n\n3. Based on the visible evidence, there are vehicles in the left-adjacent lane but none in the right-adjacent lane.",
+    "predicted_answer": "B",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "red/burgundy sedan in front center",
+      "white vehicle on left side",
+      "Holland Road Shopping Centre building",
+      "street lighting poles",
+      "traffic signal on left",
+      "lane markings on asphalt",
+      "nighttime urban environment",
+      "shopping center storefront with lit windows",
+      "parked vehicles on street perimeter",
+      "clear road surface"
+    ]
+  },
+  {
+    "id": "S013",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - Vehicle (white) in the center, near distance (ego vehicle).\n   - Vehicle (white) to the left, mid distance.\n   - No visible vehicle to the right, near or mid distance.\n\n2. The ego vehicle is in the center lane. There is a vehicle visible in the lane immediately to the left of the ego vehicle. There is no visible vehicle in the lane immediately to the right of the ego vehicle.\n\n3. Based on the evidence, there is a vehicle in the left-adjacent lane only.\n\nANSWER: D",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle (white) in the center, near distance (ego vehicle).\n   - Vehicle (white) to the left, mid distance.\n   - No visible vehicle to the right, near or mid distance.\n\n2. The ego vehicle is in the center lane. There is a vehicle visible in the lane immediately to the left of the ego vehicle. There is no visible vehicle in the lane immediately to the right of the ego vehicle.\n\n3. Based on the evidence, there is a vehicle in the left-adjacent lane only.",
+    "predicted_answer": "D",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "White/silver SUV in center",
+      "Dark vehicle on right side",
+      "Dark vehicle on left near shopping center",
+      "Street lights",
+      "Holland Road Shopping Centre storefront",
+      "Wet pavement/recent rain",
+      "Traffic signals with red and blue lights",
+      "Multi-level parking structure",
+      "Road lane markings",
+      "Nighttime urban intersection"
+    ]
+  },
+  {
+    "id": "S014",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - Truck (left, near)\n   - White vehicle (center, mid)\n   - Black vehicle (right, mid)\n   - Another vehicle (right, far)\n\n2. The lane immediately to the ego vehicle's left contains a truck, which is parked and not moving in traffic.\n\n3. The lane immediately to the ego vehicle's right contains a black vehicle in the mid distance and another vehicle further ahead.\n\n4. Based on the list, there is a vehicle in the right-adjacent lane but not in the left-adjacent lane (since the truck is parked).\n\nANSWER: A",
+    "reasoning": "1. Relevant agents/objects:\n   - Truck (left, near)\n   - White vehicle (center, mid)\n   - Black vehicle (right, mid)\n   - Another vehicle (right, far)\n\n2. The lane immediately to the ego vehicle's left contains a truck, which is parked and not moving in traffic.\n\n3. The lane immediately to the ego vehicle's right contains a black vehicle in the mid distance and another vehicle further ahead.\n\n4. Based on the list, there is a vehicle in the right-adjacent lane but not in the left-adjacent lane (since the truck is parked).",
+    "predicted_answer": "A",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "lane_occupancy",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "Light-colored sedan in left-adjacent lane",
+      "Red and white concrete traffic barriers in right lane",
+      "White JKKA Logistics truck on far left",
+      "Multiple vehicles in distance",
+      "Highway overpass infrastructure",
+      "Ivy-covered residential building on right",
+      "White lane markings on asphalt",
+      "Trees and vegetation along road",
+      "Clear daytime lighting with scattered clouds",
+      "Multi-lane road with traffic control setup"
+    ]
+  },
+  {
+    "id": "S015",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Leftmost vehicle: Positioned on the left side, appears near.\n   - Middle vehicle: Positioned in the center, appears mid-distance.\n   - Rightmost vehicle: Positioned on the right side, appears far.\n\n2. Analysis:\n   - The leftmost vehicle is the nearest as it is parked close to the camera.\n   - The middle vehicle is farther than the leftmost vehicle but closer than the rightmost vehicle.\n   - The rightmost vehicle is the farthest from the camera.\n\n3. Order from nearest to farthest: Leftmost vehicle \u2192 Middle vehicle \u2192 Rightmost vehicle.\n\nANSWER: C",
+    "reasoning": "1. Relevant agents/objects:\n   - Leftmost vehicle: Positioned on the left side, appears near.\n   - Middle vehicle: Positioned in the center, appears mid-distance.\n   - Rightmost vehicle: Positioned on the right side, appears far.\n\n2. Analysis:\n   - The leftmost vehicle is the nearest as it is parked close to the camera.\n   - The middle vehicle is farther than the leftmost vehicle but closer than the rightmost vehicle.\n   - The rightmost vehicle is the farthest from the camera.\n\n3. Order from nearest to farthest: Leftmost vehicle \u2192 Middle vehicle \u2192 Rightmost vehicle.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "dark sedan (leftmost, closest)",
+      "light gray/white sedan (center lane, middle distance)",
+      "light gray/silver sedan (rightmost, farthest)",
+      "urban street with double yellow center lines",
+      "multi-story brick and stone buildings",
+      "pedestrians on right sidewalk",
+      "street lamps and traffic infrastructure",
+      "parked vehicles along left curb",
+      "large arched doorway on right building",
+      "overcast daytime sky"
+    ]
+  },
+  {
+    "id": "S016",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. I can see the following vehicles:\n   - Leftmost vehicle: Near, parked on the left side of the street.\n   - Middle vehicle: Far, a bus in the center of the street.\n   - Rightmost vehicle: Mid, parked on the right side of the street.\n\n2. Ordering from nearest to farthest based on the grounded list:\n   - The leftmost vehicle is nearest.\n   - The rightmost vehicle is mid-distance.\n   - The middle vehicle is farthest.\n\n3. Based on this order, the correct sequence is: leftmost vehicle \u2192 rightmost vehicle \u2192 middle vehicle.\n\nANSWER: B",
+    "reasoning": "1. I can see the following vehicles:\n   - Leftmost vehicle: Near, parked on the left side of the street.\n   - Middle vehicle: Far, a bus in the center of the street.\n   - Rightmost vehicle: Mid, parked on the right side of the street.\n\n2. Ordering from nearest to farthest based on the grounded list:\n   - The leftmost vehicle is nearest.\n   - The rightmost vehicle is mid-distance.\n   - The middle vehicle is farthest.\n\n3. Based on this order, the correct sequence is: leftmost vehicle \u2192 rightmost vehicle \u2192 middle vehicle.",
+    "predicted_answer": "B",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "white sedan on left side of road",
+      "white sedan in center-left of road (appears closest)",
+      "red/dark colored bus or truck on right side (furthest away)",
+      "urban street with dual yellow lines",
+      "multi-story buildings on both left and right sides",
+      "pedestrian walking on sidewalk",
+      "tree-lined street with parked vehicles",
+      "clear daytime lighting",
+      "flat paved road surface",
+      "traffic sign visible on right side"
+    ]
+  },
+  {
+    "id": "S017",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Leftmost vehicle: White vehicle, positioned on the left side of the image, appears to be at a mid distance.\n2. Middle vehicle: Black vehicle, positioned in the center of the image, appears to be the farthest.\n3. Rightmost vehicle: Black vehicle, positioned on the right side of the image, appears to be the nearest.\n\nBased on the grounded list:\n- The rightmost vehicle is nearest.\n- The leftmost vehicle is at a mid distance.\n- The middle vehicle is the farthest.\n\nANSWER: A",
+    "reasoning": "1. Leftmost vehicle: White vehicle, positioned on the left side of the image, appears to be at a mid distance.\n2. Middle vehicle: Black vehicle, positioned in the center of the image, appears to be the farthest.\n3. Rightmost vehicle: Black vehicle, positioned on the right side of the image, appears to be the nearest.\n\nBased on the grounded list:\n- The rightmost vehicle is nearest.\n- The leftmost vehicle is at a mid distance.\n- The middle vehicle is the farthest.",
+    "predicted_answer": "A",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "dark gray sedan on right side of frame",
+      "white/silver vehicle in center-left area",
+      "white/silver vehicle in center of frame",
+      "urban street with curbs and lane markings",
+      "trees lining both sides of road",
+      "multi-story building with green panels on right",
+      "white clouds in daytime sky",
+      "pedestrians visible in mid-ground",
+      "traffic light visible in distance",
+      "street furniture and bollards along curb"
+    ]
+  },
+  {
+    "id": "S018",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Leftmost vehicle: Positioned on the left side of the image, appears to be at a mid distance.\n2. Middle vehicle: Positioned in the center of the image, appears to be the farthest.\n3. Rightmost vehicle: Positioned on the right side of the image, appears to be the nearest.\n\nBased on the positions and distances:\n- The rightmost vehicle is nearest.\n- The leftmost vehicle is at a mid distance.\n- The middle vehicle is the farthest.\n\nANSWER: B",
+    "reasoning": "1. Leftmost vehicle: Positioned on the left side of the image, appears to be at a mid distance.\n2. Middle vehicle: Positioned in the center of the image, appears to be the farthest.\n3. Rightmost vehicle: Positioned on the right side of the image, appears to be the nearest.\n\nBased on the positions and distances:\n- The rightmost vehicle is nearest.\n- The leftmost vehicle is at a mid distance.\n- The middle vehicle is the farthest.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "light gray/white sedan in center (middle vehicle)",
+      "tan/beige sedan on left side (leftmost vehicle)",
+      "dark-colored vehicle on right side (rightmost vehicle)",
+      "urban street with white dashed center line",
+      "black-and-white painted curbs",
+      "trees lining both sides of road",
+      "multi-story residential building on right",
+      "pedestrians visible on sidewalk",
+      "clear daytime conditions",
+      "street poles and urban infrastructure"
+    ]
+  },
+  {
+    "id": "S019",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Leftmost vehicle: White car, mid distance.\n   - Middle vehicle: Black car, near distance.\n   - Rightmost vehicle: Black car, far distance.\n\n2. Ordering from nearest to farthest:\n   - The middle vehicle (black car) is nearest.\n   - The leftmost vehicle (white car) is mid distance.\n   - The rightmost vehicle (black car) is farthest.\n\n3. Based on the above observations, the order from nearest to farthest is: the middle vehicle \u2192 the leftmost vehicle \u2192 the rightmost vehicle.\n\nANSWER: A",
+    "reasoning": "1. Relevant agents/objects:\n   - Leftmost vehicle: White car, mid distance.\n   - Middle vehicle: Black car, near distance.\n   - Rightmost vehicle: Black car, far distance.\n\n2. Ordering from nearest to farthest:\n   - The middle vehicle (black car) is nearest.\n   - The leftmost vehicle (white car) is mid distance.\n   - The rightmost vehicle (black car) is farthest.\n\n3. Based on the above observations, the order from nearest to farthest is: the middle vehicle \u2192 the leftmost vehicle \u2192 the rightmost vehicle.",
+    "predicted_answer": "A",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "White minivan/MPV in center-left area",
+      "Dark-colored vehicle on right side of image",
+      "Dark-colored vehicle on far left side",
+      "Urban street scene with trees and buildings",
+      "Pedestrians and people in background",
+      "Curved road with lane markings",
+      "Multi-story buildings with yellow-green and white facades",
+      "Street lights and lamp posts",
+      "Red and white striped barriers/bollards",
+      "Clear daytime lighting with cloudy sky"
+    ]
+  },
+  {
+    "id": "S020",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Leftmost vehicle: Positioned on the left, appears near.\n   - Middle vehicle: Positioned in the center, appears mid-distance.\n   - Rightmost vehicle: Positioned on the right, appears far.\n\n2. Analysis:\n   - The leftmost vehicle is closest to the ego vehicle.\n   - The middle vehicle is farther than the leftmost vehicle but closer than the rightmost vehicle.\n   - The rightmost vehicle is the farthest from the ego vehicle.\n\n3. Order from nearest to farthest: Leftmost vehicle \u2192 Middle vehicle \u2192 Rightmost vehicle.\n\nANSWER: C",
+    "reasoning": "1. Relevant agents/objects:\n   - Leftmost vehicle: Positioned on the left, appears near.\n   - Middle vehicle: Positioned in the center, appears mid-distance.\n   - Rightmost vehicle: Positioned on the right, appears far.\n\n2. Analysis:\n   - The leftmost vehicle is closest to the ego vehicle.\n   - The middle vehicle is farther than the leftmost vehicle but closer than the rightmost vehicle.\n   - The rightmost vehicle is the farthest from the ego vehicle.\n\n3. Order from nearest to farthest: Leftmost vehicle \u2192 Middle vehicle \u2192 Rightmost vehicle.",
+    "predicted_answer": "C",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "spatial",
+    "subcategory": "distance_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "single",
+    "visual_elements": [
+      "dark vehicle on left side",
+      "silver/gray sedan in center",
+      "red vehicle on right side",
+      "pedestrian crosswalk with white stripes",
+      "red traffic lights overhead",
+      "urban cityscape with tall buildings",
+      "concrete infrastructure and support pillars",
+      "multiple road lanes",
+      "clear daytime conditions",
+      "intersection setting"
+    ]
+  },
+  {
+    "id": "T001",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - Black SUV: Left, mid-distance\n   - Silver car: Center, mid-distance\n   - Other vehicles: Far, center\n\n2. **Frame 2:**\n   - Black SUV: Left, mid-distance\n   - Silver car: Center, mid-distance\n   - Other vehicles: Far, center\n\n3. **Frame 3:**\n   - Black SUV: Left, mid-distance\n   - Silver car: Center, mid-distance\n   - Other vehicles: Far, center\n\nThe silver car remains in the center and at a mid-distance from the ego vehicle across all three frames. There is no significant change in its position relative to the ego vehicle.\n\nANSWER: C",
+    "reasoning": "1. **Frame 1:**\n   - Black SUV: Left, mid-distance\n   - Silver car: Center, mid-distance\n   - Other vehicles: Far, center\n\n2. **Frame 2:**\n   - Black SUV: Left, mid-distance\n   - Silver car: Center, mid-distance\n   - Other vehicles: Far, center\n\n3. **Frame 3:**\n   - Black SUV: Left, mid-distance\n   - Silver car: Center, mid-distance\n   - Other vehicles: Far, center\n\nThe silver car remains in the center and at a mid-distance from the ego vehicle across all three frames. There is no significant change in its position relative to the ego vehicle.",
+    "predicted_answer": "C",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Silver sedan ahead in center lane",
+      "Dark SUV/crossover on left curb",
+      "Brick residential buildings framing both sides",
+      "Yellow center line and white edge markings",
+      "Parked vehicles along both curbs",
+      "Fire hydrant on right side",
+      "Red traffic cone on right",
+      "Clear daytime urban street",
+      "Pedestrians visible on sidewalk"
+    ]
+  },
+  {
+    "id": "T002",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - Black car: center, mid distance\n   - Bus: center, far distance\n   - Red van: left, near distance\n\n2. **Frame 2:**\n   - Black car: center, mid distance\n   - Bus: center, far distance\n   - White truck: right, near distance\n   - Red van: left, near distance\n\n3. **Frame 3:**\n   - Black car: left, mid distance\n   - Bus: center, far distance\n   - White truck: right, near distance\n   - Red van: center, near distance\n\n- The black car is the vehicle ahead of the ego vehicle.\n- In Frame 1, the black car is in the center at mid distance.\n- In Frame 2, the black car remains in the center at mid distance.\n- In Frame 3, the black car moves to the left but remains at mid distance.\n\nThe black car moves laterally from the center to the left across the frames, indicating lateral movement across the field of view.\n\nANSWER: B",
+    "reasoning": "1. **Frame 1:**\n   - Black car: center, mid distance\n   - Bus: center, far distance\n   - Red van: left, near distance\n\n2. **Frame 2:**\n   - Black car: center, mid distance\n   - Bus: center, far distance\n   - White truck: right, near distance\n   - Red van: left, near distance\n\n3. **Frame 3:**\n   - Black car: left, mid distance\n   - Bus: center, far distance\n   - White truck: right, near distance\n   - Red van: center, near distance\n\n- The black car is the vehicle ahead of the ego vehicle.\n- In Frame 1, the black car is in the center at mid distance.\n- In Frame 2, the black car remains in the center at mid distance.\n- In Frame 3, the black car moves to the left but remains at mid distance.\n\nThe black car moves laterally from the center to the left across the frames, indicating lateral movement across the field of view.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Dark sedan (lead vehicle moving laterally)",
+      "Yellow bus in background",
+      "Red Coca-Cola delivery van",
+      "White pickup truck on right",
+      "Urban street with brick buildings",
+      "Traffic signals on poles",
+      "Crosswalk markings in foreground",
+      "Clear daytime lighting",
+      "Multiple parked vehicles on sides",
+      "Multi-lane urban intersection"
+    ]
+  },
+  {
+    "id": "T003",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - Vehicle 1: Center, mid-distance\n   - Vehicle 2: Left, mid-distance\n\n2. **Frame 2:**\n   - Vehicle 1: Center, mid-distance\n   - Vehicle 2: Left, mid-distance\n\n3. **Frame 3:**\n   - Vehicle 1: Center, mid-distance\n   - Vehicle 2: Left, mid-distance\n\nThe vehicle ahead (Vehicle 1) remains in the center and at a mid-distance across all three frames. There is no noticeable change in its position relative to the ego vehicle.\n\nANSWER: D",
+    "reasoning": "1. **Frame 1:**\n   - Vehicle 1: Center, mid-distance\n   - Vehicle 2: Left, mid-distance\n\n2. **Frame 2:**\n   - Vehicle 1: Center, mid-distance\n   - Vehicle 2: Left, mid-distance\n\n3. **Frame 3:**\n   - Vehicle 1: Center, mid-distance\n   - Vehicle 2: Left, mid-distance\n\nThe vehicle ahead (Vehicle 1) remains in the center and at a mid-distance across all three frames. There is no noticeable change in its position relative to the ego vehicle.",
+    "predicted_answer": "D",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "blue/silver sedan crossing the field of view",
+      "dark SUV on left side",
+      "urban intersection with multiple lanes",
+      "white crosswalk markings",
+      "traffic lights (red and green)",
+      "city skyline and tall buildings",
+      "white concrete pole support structure",
+      "NO TURN ON RED sign",
+      "parked vehicles on street",
+      "daytime conditions"
+    ]
+  },
+  {
+    "id": "T004",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - White vehicle: Center, mid distance\n   - Truck: Right, mid distance\n   - Cones: Center and right, near to mid distance\n\n2. **Frame 2:**\n   - White vehicle: Center, mid distance\n   - Truck: Right, mid distance\n   - Cones: Center and right, near to mid distance\n\n3. **Frame 3:**\n   - White vehicle: Center, mid distance\n   - Truck: Right, mid distance\n   - Cones: Center and right, near to mid distance\n\nThe white vehicle remains in the center and at a mid distance across all three frames. There is no evidence of lateral movement or change in distance relative to the ego vehicle.\n\nANSWER: D",
+    "reasoning": "1. **Frame 1:**\n   - White vehicle: Center, mid distance\n   - Truck: Right, mid distance\n   - Cones: Center and right, near to mid distance\n\n2. **Frame 2:**\n   - White vehicle: Center, mid distance\n   - Truck: Right, mid distance\n   - Cones: Center and right, near to mid distance\n\n3. **Frame 3:**\n   - White vehicle: Center, mid distance\n   - Truck: Right, mid distance\n   - Cones: Center and right, near to mid distance\n\nThe white vehicle remains in the center and at a mid distance across all three frames. There is no evidence of lateral movement or change in distance relative to the ego vehicle.",
+    "predicted_answer": "D",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "white minivan/MPV ahead in center lane",
+      "red brake lights on target vehicle",
+      "orange traffic cones lining both sides of road",
+      "black and white curbs marking lane boundaries",
+      "modern building/warehouse complex in background",
+      "overcast daytime lighting",
+      "clear road surface with lane markings",
+      "fence/barrier on right side",
+      "trees and vegetation on left side",
+      "clear chase perspective from ego vehicle"
+    ]
+  },
+  {
+    "id": "T005",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - Pedestrians: Center, near\n   - Vehicle: Center-right, mid\n\n2. **Frame 2:**\n   - Pedestrians: Center, near\n   - Vehicle: Center-right, mid\n\n3. **Frame 3:**\n   - Pedestrians: Center, near\n   - Vehicle: Center-right, mid\n\nThe vehicle remains in the center-right position at a mid distance across all three frames. There is no visible change in its distance from the ego vehicle.\n\nANSWER: C",
+    "reasoning": "1. **Frame 1:**\n   - Pedestrians: Center, near\n   - Vehicle: Center-right, mid\n\n2. **Frame 2:**\n   - Pedestrians: Center, near\n   - Vehicle: Center-right, mid\n\n3. **Frame 3:**\n   - Pedestrians: Center, near\n   - Vehicle: Center-right, mid\n\nThe vehicle remains in the center-right position at a mid distance across all three frames. There is no visible change in its distance from the ego vehicle.",
+    "predicted_answer": "C",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Dark sedan vehicle moving laterally right across frames",
+      "Multiple pedestrians on zebra crossing",
+      "Zebra crossing with white stripe markings",
+      "Traffic signal lights overhead",
+      "Street lamp poles",
+      "Urban buildings and skyscrapers in background",
+      "Parked vehicles on left side",
+      "Metal safety barrier/railing on right",
+      "Daytime with clear sky",
+      "Road intersection markings"
+    ]
+  },
+  {
+    "id": "T006",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - Vehicle: Center, mid distance\n   - Pedestrians: Crossing from right to left, near distance\n\n2. **Frame 2:**\n   - Vehicle: Center, mid distance\n   - Pedestrians: Continuing to cross, near distance\n\n3. **Frame 3:**\n   - Vehicle: Center, mid distance\n   - Pedestrians: Almost finished crossing, near distance\n\nThe vehicle remains in the center and at a mid distance across all three frames. There is no visible change in its position relative to the ego vehicle, indicating it stays at a roughly constant position.\n\nANSWER: A",
+    "reasoning": "1. **Frame 1:**\n   - Vehicle: Center, mid distance\n   - Pedestrians: Crossing from right to left, near distance\n\n2. **Frame 2:**\n   - Vehicle: Center, mid distance\n   - Pedestrians: Continuing to cross, near distance\n\n3. **Frame 3:**\n   - Vehicle: Center, mid distance\n   - Pedestrians: Almost finished crossing, near distance\n\nThe vehicle remains in the center and at a mid distance across all three frames. There is no visible change in its position relative to the ego vehicle, indicating it stays at a roughly constant position.",
+    "predicted_answer": "A",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Silver/gray sedan vehicle tracking across frames",
+      "Urban intersection setting",
+      "Pedestrian crosswalk with multiple people",
+      "Traffic light signals overhead",
+      "White lane markings on road",
+      "Urban buildings and skyline in background",
+      "Clear daytime conditions",
+      "Vehicle moving laterally from center-right to far left of frame",
+      "Consistent range/distance of vehicle across sequence",
+      "Street pole and urban infrastructure"
+    ]
+  },
+  {
+    "id": "T007",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - Red van with Coca-Cola logo: left, mid\n   - White truck: right, mid\n   - Bus: center, far\n\n2. **Frame 2:**\n   - Red van with Coca-Cola logo: center, mid\n   - White truck: right, mid\n   - Bus: center, far\n\n3. **Frame 3:**\n   - Red van with Coca-Cola logo: right, mid\n   - White truck: left, mid\n   - Bus: center, far\n\nThe red van moves from the left to the right across the frames, indicating lateral movement across the field of view. The distance from the ego vehicle remains mid throughout the sequence.\n\nANSWER: C",
+    "reasoning": "1. **Frame 1:**\n   - Red van with Coca-Cola logo: left, mid\n   - White truck: right, mid\n   - Bus: center, far\n\n2. **Frame 2:**\n   - Red van with Coca-Cola logo: center, mid\n   - White truck: right, mid\n   - Bus: center, far\n\n3. **Frame 3:**\n   - Red van with Coca-Cola logo: right, mid\n   - White truck: left, mid\n   - Bus: center, far\n\nThe red van moves from the left to the right across the frames, indicating lateral movement across the field of view. The distance from the ego vehicle remains mid throughout the sequence.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "event_ordering",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "red Coca-Cola delivery van",
+      "white pickup truck with dark trailer",
+      "pedestrian crosswalk markings",
+      "traffic signal lights",
+      "brick and glass buildings",
+      "yellow taxi in background",
+      "street poles",
+      "urban intersection",
+      "road lane markings",
+      "overcast sky"
+    ]
+  },
+  {
+    "id": "T008",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - Vehicle 1: (center, near) - A silver car moving across the intersection from left to right.\n   - Vehicle 2: (left, near) - A dark truck moving across the intersection from left to right.\n   - Traffic lights: (center, far) - Red light visible.\n\n2. Analysis:\n   - Vehicle 1 is moving from left to right across the intersection, getting closer to the right side of the frame in each consecutive image.\n   - Vehicle 2 is also moving from left to right, following Vehicle 1.\n   - Both vehicles are moving across the lane and not towards the ego vehicle.\n   - The red traffic light indicates that the ego vehicle is likely stationary or should remain stationary.\n\n3. Conclusion:\n   - Given the movement of both vehicles from left to right and their increasing proximity to the right side of the frame, they are likely to continue moving across and exit the lane/view.\n\nANSWER: D",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle 1: (center, near) - A silver car moving across the intersection from left to right.\n   - Vehicle 2: (left, near) - A dark truck moving across the intersection from left to right.\n   - Traffic lights: (center, far) - Red light visible.\n\n2. Analysis:\n   - Vehicle 1 is moving from left to right across the intersection, getting closer to the right side of the frame in each consecutive image.\n   - Vehicle 2 is also moving from left to right, following Vehicle 1.\n   - Both vehicles are moving across the lane and not towards the ego vehicle.\n   - The red traffic light indicates that the ego vehicle is likely stationary or should remain stationary.\n\n3. Conclusion:\n   - Given the movement of both vehicles from left to right and their increasing proximity to the right side of the frame, they are likely to continue moving across and exit the lane/view.",
+    "predicted_answer": "D",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Gray/silver sedan crossing from left to right",
+      "Dark SUV/truck parked on left side",
+      "Marked white crosswalk with striped pedestrian crossing",
+      "Traffic lights overhead on poles",
+      "Downtown urban skyline with tall buildings",
+      "Concrete utility pole on right edge",
+      "Multi-lane intersection road markings",
+      "Overcast daytime lighting",
+      "Urban building structures and facades",
+      "Road surface with lane markings"
+    ]
+  },
+  {
+    "id": "T009",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - Pedestrians: Near, crossing from left to right.\n   - Vehicle: Center, mid-distance, moving slightly forward in each frame.\n   - Traffic lights: Center, red light visible.\n\n2. Analysis:\n   - The pedestrians are crossing the street, indicating the traffic light is red for vehicles.\n   - The vehicle in the center is moving slightly forward in each frame, suggesting it is not stationary.\n   - The red traffic light suggests the vehicle should not be moving forward significantly.\n   - The vehicle's slight forward movement indicates it is likely preparing to stop or slow down.\n\n3. Based on the evidence, the vehicle is moving slightly forward but is likely to slow down due to the red light and pedestrians crossing.\n\nANSWER: B) Continue getting closer / likely require the ego to slow",
+    "reasoning": "1. Relevant agents/objects:\n   - Pedestrians: Near, crossing from left to right.\n   - Vehicle: Center, mid-distance, moving slightly forward in each frame.\n   - Traffic lights: Center, red light visible.\n\n2. Analysis:\n   - The pedestrians are crossing the street, indicating the traffic light is red for vehicles.\n   - The vehicle in the center is moving slightly forward in each frame, suggesting it is not stationary.\n   - The red traffic light suggests the vehicle should not be moving forward significantly.\n   - The vehicle's slight forward movement indicates it is likely preparing to stop or slow down.\n\n3. Based on the evidence, the vehicle is moving slightly forward but is likely to slow down due to the red light and pedestrians crossing.",
+    "predicted_answer": "B",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Dark-colored sedan traversing crosswalk",
+      "Multiple pedestrians in white and dark clothing",
+      "Pedestrian with shopping cart on right",
+      "Zebra crossing markings",
+      "Dual traffic light arrays",
+      "Urban high-rise buildings in background",
+      "Concrete building structures",
+      "Metal fencing and barriers on right",
+      "Clear daytime conditions",
+      "Intersection road layout"
+    ]
+  },
+  {
+    "id": "T010",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - Black car: center, mid\n   - Bus: center, far\n   - Red van: left, near\n\n2. **Frame 2:**\n   - Black car: center, mid\n   - Bus: center, far\n   - Red van: left, near\n   - White truck: right, near\n\n3. **Frame 3:**\n   - Black car: left, mid\n   - Bus: center, far\n   - Red van: left, near\n   - White truck: right, near\n\n- The black car is moving from the center to the left across the frames, indicating lateral movement across the lane.\n- The bus remains in the far distance, not changing position relative to the black car.\n- The red van and white truck are moving across the scene, indicating traffic flow.\n\nBased on the movement of the black car from center to left, it is most likely continuing to move across the lane and will exit the view.\n\nANSWER: B",
+    "reasoning": "1. **Frame 1:**\n   - Black car: center, mid\n   - Bus: center, far\n   - Red van: left, near\n\n2. **Frame 2:**\n   - Black car: center, mid\n   - Bus: center, far\n   - Red van: left, near\n   - White truck: right, near\n\n3. **Frame 3:**\n   - Black car: left, mid\n   - Bus: center, far\n   - Red van: left, near\n   - White truck: right, near\n\n- The black car is moving from the center to the left across the frames, indicating lateral movement across the lane.\n- The bus remains in the far distance, not changing position relative to the black car.\n- The red van and white truck are moving across the scene, indicating traffic flow.\n\nBased on the movement of the black car from center to left, it is most likely continuing to move across the lane and will exit the view.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Dark sedan (primary tracked vehicle)",
+      "Red Coca-Cola delivery van",
+      "White dump truck with black flatbed",
+      "Tan brick buildings on both sides",
+      "White pedestrian crosswalk",
+      "Urban street intersection",
+      "Black streetlight poles",
+      "Traffic signal with amber/red lights",
+      "Modern blue building in background",
+      "Cloudy daytime sky"
+    ]
+  },
+  {
+    "id": "T011",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - Red Coca-Cola van: left to center, near to mid distance\n   - White truck: right, near distance\n   - Bus: center, far distance\n   - Buildings: left and right, far distance\n\n2. Analysis:\n   - The red Coca-Cola van is moving from left to center across the frames, indicating it is crossing the intersection.\n   - The white truck remains on the right side and does not change position significantly, suggesting it is stationary or moving very slowly.\n   - The bus is moving away in the distance, but it is not relevant to the van's immediate trajectory.\n   - The van's movement from left to center suggests it is continuing to move across the intersection.\n\n3. Based on the van's trajectory from left to center and its increasing distance from the initial position, it is most likely to continue moving across and exit the lane/view.\n\nANSWER: C",
+    "reasoning": "1. Relevant agents/objects:\n   - Red Coca-Cola van: left to center, near to mid distance\n   - White truck: right, near distance\n   - Bus: center, far distance\n   - Buildings: left and right, far distance\n\n2. Analysis:\n   - The red Coca-Cola van is moving from left to center across the frames, indicating it is crossing the intersection.\n   - The white truck remains on the right side and does not change position significantly, suggesting it is stationary or moving very slowly.\n   - The bus is moving away in the distance, but it is not relevant to the van's immediate trajectory.\n   - The van's movement from left to center suggests it is continuing to move across the intersection.\n\n3. Based on the van's trajectory from left to center and its increasing distance from the initial position, it is most likely to continue moving across and exit the lane/view.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Red Coca-Cola delivery van",
+      "White pickup truck with cargo bed",
+      "Urban intersection with crosswalk",
+      "Multi-story brick buildings",
+      "Traffic signal pole with lights",
+      "Metal street lamp",
+      "Overcast daytime sky",
+      "Road markings and center line",
+      "Building entrance on right",
+      "City skyline in background"
+    ]
+  },
+  {
+    "id": "T012",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Black SUV (left, near to mid): Moving from left to right across the lane.\n   - Silver car (center, mid to far): Moving away into the distance.\n   - Buildings (left and right, far): Stationary.\n\n2. The black SUV is moving across the lane from left to right, as seen in the consecutive frames. Its position changes from near to mid, indicating lateral movement across the lane.\n\n3. The silver car is moving away into the distance, maintaining a central position in the lane.\n\n4. There is no evidence of the black SUV stopping or reversing direction. Its trajectory suggests it is crossing the lane.\n\n5. The silver car's trajectory suggests it is continuing to move away.\n\nBased on the grounded list, the black SUV is most likely to continue moving across and exit the lane/view.\n\nANSWER: A",
+    "reasoning": "1. Relevant agents/objects:\n   - Black SUV (left, near to mid): Moving from left to right across the lane.\n   - Silver car (center, mid to far): Moving away into the distance.\n   - Buildings (left and right, far): Stationary.\n\n2. The black SUV is moving across the lane from left to right, as seen in the consecutive frames. Its position changes from near to mid, indicating lateral movement across the lane.\n\n3. The silver car is moving away into the distance, maintaining a central position in the lane.\n\n4. There is no evidence of the black SUV stopping or reversing direction. Its trajectory suggests it is crossing the lane.\n\n5. The silver car's trajectory suggests it is continuing to move away.\n\nBased on the grounded list, the black SUV is most likely to continue moving across and exit the lane/view.",
+    "predicted_answer": "A",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Silver sedan approaching ego vehicle",
+      "Dark SUV/crossover parked on left",
+      "Brick buildings flanking street on both sides",
+      "Yellow center lane markings",
+      "White parking space markings on right",
+      "Fire hydrant on right side",
+      "Street trees in planters",
+      "Pedestrians in background",
+      "Overcast daytime lighting",
+      "Building skyline in distance"
+    ]
+  },
+  {
+    "id": "T013",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - White vehicle: center, mid distance\n   - Black vehicle: right, mid distance\n   - Trees and buildings: left and right, far distance\n   - Road markings and barriers: center and right, near to mid distance\n\n2. Analysis:\n   - The white vehicle is moving from the center to the right across the frames, indicating lateral movement.\n   - The black vehicle remains on the right side, maintaining its position relative to the white vehicle.\n   - The white vehicle's trajectory suggests it is moving across the lane rather than directly towards or away from the ego vehicle.\n   - There is no indication of the white vehicle stopping or remaining stationary.\n\n3. Conclusion:\n   - Based on the white vehicle's movement from the center to the right, it is most likely to continue moving across and exit the lane/view.\n\nANSWER: B",
+    "reasoning": "1. Relevant agents/objects:\n   - White vehicle: center, mid distance\n   - Black vehicle: right, mid distance\n   - Trees and buildings: left and right, far distance\n   - Road markings and barriers: center and right, near to mid distance\n\n2. Analysis:\n   - The white vehicle is moving from the center to the right across the frames, indicating lateral movement.\n   - The black vehicle remains on the right side, maintaining its position relative to the white vehicle.\n   - The white vehicle's trajectory suggests it is moving across the lane rather than directly towards or away from the ego vehicle.\n   - There is no indication of the white vehicle stopping or remaining stationary.\n\n3. Conclusion:\n   - Based on the white vehicle's movement from the center to the right, it is most likely to continue moving across and exit the lane/view.",
+    "predicted_answer": "B",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "white sedan vehicle in center-road, progressively closer across frames",
+      "wide urban street with white center-lane dashes",
+      "green-faced apartment building right background",
+      "orange-red construction barriers on right",
+      "street lamp posts",
+      "dense vegetation and trees",
+      "pedestrians visible frames 2-3",
+      "partly cloudy sky and bright daylight",
+      "vehicle grows substantially larger frame 1 to 3, confirming approach"
+    ]
+  },
+  {
+    "id": "T014",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - Black SUV: Left, near, moving across the lane.\n   - Silver car: Right, near, stationary.\n   - Other vehicles: Center, far, moving away.\n\n2. **Frame 2:**\n   - Black SUV: Left, near, continuing to move across the lane.\n   - Silver car: Right, near, stationary.\n   - Other vehicles: Center, far, moving away.\n\n3. **Frame 3:**\n   - Black SUV: Left, near, further across the lane.\n   - Silver car: Right, near, stationary.\n   - Other vehicles: Center, far, moving away.\n\nThe black SUV is consistently moving across the lane from left to right over the three frames. There is no indication of it stopping or changing direction. The silver car remains stationary, and other vehicles in the distance continue moving away.\n\nANSWER: D",
+    "reasoning": "1. **Frame 1:**\n   - Black SUV: Left, near, moving across the lane.\n   - Silver car: Right, near, stationary.\n   - Other vehicles: Center, far, moving away.\n\n2. **Frame 2:**\n   - Black SUV: Left, near, continuing to move across the lane.\n   - Silver car: Right, near, stationary.\n   - Other vehicles: Center, far, moving away.\n\n3. **Frame 3:**\n   - Black SUV: Left, near, further across the lane.\n   - Silver car: Right, near, stationary.\n   - Other vehicles: Center, far, moving away.\n\nThe black SUV is consistently moving across the lane from left to right over the three frames. There is no indication of it stopping or changing direction. The silver car remains stationary, and other vehicles in the distance continue moving away.",
+    "predicted_answer": "D",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "action_prediction",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Silver Nissan Altima sedan moving closer to ego vehicle",
+      "Black SUV parked on left side of street",
+      "Red brick residential buildings 4-5 stories tall on both sides",
+      "Yellow double center line road markings",
+      "White parking space markings on pavement",
+      "Modern white multi-story building in background/distance",
+      "Street trees and vegetation lining both sides",
+      "Parked vehicles along curbs",
+      "Fire hydrant and utility poles",
+      "Clear daytime lighting, good visibility"
+    ]
+  },
+  {
+    "id": "T015",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - Traffic light (left, near): Green\n   - White car (center, near): Stopped at the intersection\n   - Shopping center (center, far): Visible in the background\n\n2. **Frame 2:**\n   - Traffic light (left, near): Green\n   - White car (center, near): Still stopped at the intersection\n   - Shopping center (center, far): Visible in the background\n\n3. **Frame 3:**\n   - Traffic light (left, near): Green\n   - White car (center, near): Beginning to move through the intersection\n   - Shopping center (center, far): Visible in the background\n\nThe traffic light controlling the ego vehicle's lane is green in all three frames. The white car, initially stopped, begins to move in the third frame, indicating the light remains green.\n\nANSWER: D",
+    "reasoning": "1. **Frame 1:**\n   - Traffic light (left, near): Green\n   - White car (center, near): Stopped at the intersection\n   - Shopping center (center, far): Visible in the background\n\n2. **Frame 2:**\n   - Traffic light (left, near): Green\n   - White car (center, near): Still stopped at the intersection\n   - Shopping center (center, far): Visible in the background\n\n3. **Frame 3:**\n   - Traffic light (left, near): Green\n   - White car (center, near): Beginning to move through the intersection\n   - Shopping center (center, far): Visible in the background\n\nThe traffic light controlling the ego vehicle's lane is green in all three frames. The white car, initially stopped, begins to move in the third frame, indicating the light remains green.",
+    "predicted_answer": "D",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "traffic light on left side",
+      "white sedan ego vehicle center frame",
+      "red sedan ahead",
+      "Holland Road Shopping Centre building",
+      "wet asphalt road",
+      "parked vehicles left side",
+      "pedestrians on right crossing",
+      "street and building lights",
+      "nighttime scene",
+      "road markings and parking area"
+    ]
+  },
+  {
+    "id": "T016",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - Traffic light (left, near): Green\n   - White car (center, near): Stopped or moving slowly\n   - Pedestrians (right, mid): Crossing the street\n\n2. **Frame 2:**\n   - Traffic light (left, near): Green\n   - White car (center, near): Still in the same position\n   - Pedestrians (right, mid): Continuing to cross\n\n3. **Frame 3:**\n   - Traffic light (left, near): Green\n   - White car (center, near): Moving forward\n   - Pedestrians (right, mid): Almost finished crossing\n\nThe traffic light remains green in all three frames, and the white car starts moving forward in the third frame, indicating the light did not change to red or amber.\n\nANSWER: C",
+    "reasoning": "1. **Frame 1:**\n   - Traffic light (left, near): Green\n   - White car (center, near): Stopped or moving slowly\n   - Pedestrians (right, mid): Crossing the street\n\n2. **Frame 2:**\n   - Traffic light (left, near): Green\n   - White car (center, near): Still in the same position\n   - Pedestrians (right, mid): Continuing to cross\n\n3. **Frame 3:**\n   - Traffic light (left, near): Green\n   - White car (center, near): Moving forward\n   - Pedestrians (right, mid): Almost finished crossing\n\nThe traffic light remains green in all three frames, and the white car starts moving forward in the third frame, indicating the light did not change to red or amber.",
+    "predicted_answer": "C",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "Red traffic light (upper left)",
+      "White vehicle ahead with brake lights",
+      "Wet parking lot surface",
+      "Holland Road Shopping Centre building/signage",
+      "Street lamps illuminating scene",
+      "Pedestrians crossing road (frame 3)",
+      "Multiple storefront windows",
+      "Parked vehicles on left side",
+      "Night scene",
+      "Curb and road markings"
+    ]
+  },
+  {
+    "id": "T017",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - Bus: Center, mid\n   - Silver car: Left, mid\n   - Traffic light: Right, mid (red)\n\n2. **Frame 2:**\n   - Bus: Center, mid (moving slightly forward)\n   - Silver car: Left, mid (moving slightly forward)\n   - Traffic light: Right, mid (red)\n\n3. **Frame 3:**\n   - Bus: Center, mid (further forward)\n   - Silver car: Left, mid (further forward)\n   - Traffic light: Right, mid (red)\n\nThe traffic light controlling the ego vehicle's lane is visible in all three frames and remains red throughout. There is no evidence of the light changing to green or amber.\n\nANSWER: B",
+    "reasoning": "1. **Frame 1:**\n   - Bus: Center, mid\n   - Silver car: Left, mid\n   - Traffic light: Right, mid (red)\n\n2. **Frame 2:**\n   - Bus: Center, mid (moving slightly forward)\n   - Silver car: Left, mid (moving slightly forward)\n   - Traffic light: Right, mid (red)\n\n3. **Frame 3:**\n   - Bus: Center, mid (further forward)\n   - Silver car: Left, mid (further forward)\n   - Traffic light: Right, mid (red)\n\nThe traffic light controlling the ego vehicle's lane is visible in all three frames and remains red throughout. There is no evidence of the light changing to green or amber.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "Silver sedan (ego vehicle) positioned at intersection",
+      "White-and-yellow transit bus ahead",
+      "Brick/concrete buildings flanking intersection",
+      "White zebra crossing",
+      "Red traffic light signal",
+      "Dark asphalt pavement",
+      "Cloudy overcast sky",
+      "Pedestrian on left side",
+      "Traffic signal poles"
+    ]
+  },
+  {
+    "id": "T018",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects observed:\n   - Black SUV (left, near)\n   - Silver car (center, mid)\n   - Silver car (right, near)\n   - Buildings (left, right, far)\n   - Street signs (right, near)\n   - Traffic light (not visible)\n\n2. The traffic light controlling the ego vehicle's lane is not visible in any of the frames. Therefore, I cannot determine its state or any transition it undergoes.\n\n3. Since the traffic light is not visible, there is no evidence to support any specific transition of the light.\n\nANSWER: A",
+    "reasoning": "1. Relevant agents/objects observed:\n   - Black SUV (left, near)\n   - Silver car (center, mid)\n   - Silver car (right, near)\n   - Buildings (left, right, far)\n   - Street signs (right, near)\n   - Traffic light (not visible)\n\n2. The traffic light controlling the ego vehicle's lane is not visible in any of the frames. Therefore, I cannot determine its state or any transition it undergoes.\n\n3. Since the traffic light is not visible, there is no evidence to support any specific transition of the light.",
+    "predicted_answer": "A",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "Red traffic light on right pole",
+      "Urban intersection with brick buildings",
+      "White sedan vehicle in right lane",
+      "Multiple parked dark and light vehicles",
+      "Yellow center lane markings",
+      "Orange traffic cone on curb",
+      "White sidewalk/curb line",
+      "Trees along street",
+      "Pedestrians on sidewalk",
+      "Daytime with clear visibility"
+    ]
+  },
+  {
+    "id": "T019",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. **Frame 1:**\n   - Cars: Center, mid-distance; Right, near-distance.\n   - Buildings: Left, mid-distance; Right, mid-distance.\n   - Traffic light: Not visible.\n\n2. **Frame 2:**\n   - Cars: Center, mid-distance; Right, near-distance.\n   - Buildings: Left, mid-distance; Right, mid-distance.\n   - Traffic light: Not visible.\n\n3. **Frame 3:**\n   - Cars: Center, mid-distance; Right, near-distance.\n   - Buildings: Left, mid-distance; Right, mid-distance.\n   - Traffic light: Not visible.\n\nThe traffic light controlling the ego vehicle's lane is not visible in any of the frames. Therefore, there is no evidence to determine any transition of the traffic light.\n\nANSWER: The evidence needed is not in my list.",
+    "reasoning": "1. **Frame 1:**\n   - Cars: Center, mid-distance; Right, near-distance.\n   - Buildings: Left, mid-distance; Right, mid-distance.\n   - Traffic light: Not visible.\n\n2. **Frame 2:**\n   - Cars: Center, mid-distance; Right, near-distance.\n   - Buildings: Left, mid-distance; Right, mid-distance.\n   - Traffic light: Not visible.\n\n3. **Frame 3:**\n   - Cars: Center, mid-distance; Right, near-distance.\n   - Buildings: Left, mid-distance; Right, mid-distance.\n   - Traffic light: Not visible.\n\nThe traffic light controlling the ego vehicle's lane is not visible in any of the frames. Therefore, there is no evidence to determine any transition of the traffic light.",
+    "predicted_answer": "",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "traffic light fixture on overhead pole",
+      "green light illumination in frame 1 and 2",
+      "red/amber light in frame 3",
+      "urban street with brick buildings",
+      "multiple parked vehicles (silver and dark sedans)",
+      "yellow center line markings",
+      "orange construction cones on right",
+      "pedestrians on sidewalk",
+      "daytime lighting conditions",
+      "street lamp fixtures"
+    ]
+  },
+  {
+    "id": "T020",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - Traffic light (right, near): Red\n   - Silver car (center, mid): Moving left to right\n   - Bus (center, mid): Turning left\n\n2. **Frame 2:**\n   - Traffic light (right, near): Red\n   - Silver car (center, mid): Continuing left to right\n   - Bus (center, mid): Further into the turn\n\n3. **Frame 3:**\n   - Traffic light (right, near): Red\n   - Black car (center, mid): Moving left to right\n   - Bus (center, mid): Completing the turn\n\nThe traffic light controlling the ego vehicle's lane is red in all three frames. There is no evidence of a transition to green.\n\nANSWER: A",
+    "reasoning": "1. **Frame 1:**\n   - Traffic light (right, near): Red\n   - Silver car (center, mid): Moving left to right\n   - Bus (center, mid): Turning left\n\n2. **Frame 2:**\n   - Traffic light (right, near): Red\n   - Silver car (center, mid): Continuing left to right\n   - Bus (center, mid): Further into the turn\n\n3. **Frame 3:**\n   - Traffic light (right, near): Red\n   - Black car (center, mid): Moving left to right\n   - Bus (center, mid): Completing the turn\n\nThe traffic light controlling the ego vehicle's lane is red in all three frames. There is no evidence of a transition to green.",
+    "predicted_answer": "A",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "temporal",
+    "subcategory": "traffic_light_transition",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "red traffic light on right side of intersection",
+      "white/silver sedan (ego vehicle) crossing intersection",
+      "white transit bus in background",
+      "pedestrian crosswalk with white stripe markings",
+      "traffic signal pole",
+      "brick/stone urban buildings",
+      "overcast sky",
+      "intersection street layout",
+      "multiple traffic signal heads mounted on poles"
+    ]
+  },
+  {
+    "id": "D001",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Vehicle on the left: mid distance\n   - Vehicle on the right: far distance\n\n2. The vehicle on the left is positioned at a mid distance, while the vehicle on the right is positioned at a far distance. Based on monocular depth cues, such as relative size and position in the frame, the vehicle on the left appears closer to the ego vehicle than the vehicle on the right.\n\nANSWER: A",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle on the left: mid distance\n   - Vehicle on the right: far distance\n\n2. The vehicle on the left is positioned at a mid distance, while the vehicle on the right is positioned at a far distance. Based on monocular depth cues, such as relative size and position in the frame, the vehicle on the left appears closer to the ego vehicle than the vehicle on the right.",
+    "predicted_answer": "A",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark sedan on left side of road closer to camera",
+      "Darker vehicle on right side road much further away",
+      "Yellow center line road markings",
+      "Orange traffic cones along left roadside",
+      "Multi-story building with red fire escape on left",
+      "Green trees lining both sides of street",
+      "Power poles and utility lines overhead",
+      "Parking prohibition sign on left",
+      "Daytime overcast lighting with clear visibility",
+      "White lane boundary striping"
+    ]
+  },
+  {
+    "id": "D002",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Vehicle on the left: mid distance\n   - Vehicle on the right: mid distance\n\n2. Both vehicles appear to be at a similar distance from the ego vehicle based on their size and position in the lane.\n\n3. Since both vehicles are tagged as \"mid distance\" and there is no clear monocular depth cue indicating one is closer than the other, the evidence does not support a definitive conclusion about which vehicle is closer.\n\nANSWER: C",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle on the left: mid distance\n   - Vehicle on the right: mid distance\n\n2. Both vehicles appear to be at a similar distance from the ego vehicle based on their size and position in the lane.\n\n3. Since both vehicles are tagged as \"mid distance\" and there is no clear monocular depth cue indicating one is closer than the other, the evidence does not support a definitive conclusion about which vehicle is closer.",
+    "predicted_answer": "C",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark sedan on left side of street positioned closer to camera",
+      "Silver/gray sedan on right-center further down the street",
+      "Pedestrian crossing with white road markings",
+      "Yellow double center line",
+      "Brick buildings flanking both sides of urban street",
+      "Traffic light overhead",
+      "Multiple pedestrians on sidewalks",
+      "Daytime partly cloudy conditions",
+      "Perspective lines converging toward vanishing point",
+      "Parked vehicles along street edges"
+    ]
+  },
+  {
+    "id": "D003",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - A truck on the left, near distance.\n   - A vehicle on the left, mid distance.\n   - A vehicle on the right, mid distance.\n   - Traffic barriers on the right, near to mid distance.\n\n2. The vehicle on the left is positioned in the mid distance, while the vehicle on the right is also in the mid distance. Both vehicles appear to be at a similar distance from the ego vehicle based on their size and position in the image.\n\n3. Since both vehicles are in the mid distance and appear similar in size and position, there is no clear evidence to suggest one is closer than the other.\n\nANSWER: B",
+    "reasoning": "1. Relevant agents/objects:\n   - A truck on the left, near distance.\n   - A vehicle on the left, mid distance.\n   - A vehicle on the right, mid distance.\n   - Traffic barriers on the right, near to mid distance.\n\n2. The vehicle on the left is positioned in the mid distance, while the vehicle on the right is also in the mid distance. Both vehicles appear to be at a similar distance from the ego vehicle based on their size and position in the image.\n\n3. Since both vehicles are in the mid distance and appear similar in size and position, there is no clear evidence to suggest one is closer than the other.",
+    "predicted_answer": "B",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "Large truck on left side (close, prominent)",
+      "White/light sedan center-right (farther)",
+      "Dark sedan ahead in center",
+      "White lane markings dividing lanes",
+      "Red and white construction barriers on right",
+      "Dense trees and foliage in background",
+      "Multi-story buildings on right side",
+      "Clear daytime conditions with good lighting",
+      "Urban road infrastructure"
+    ]
+  },
+  {
+    "id": "D004",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - Truck on the left, near distance\n   - Person near the truck, left, near distance\n   - Vehicle on the left, mid distance\n   - Vehicle on the right, mid distance\n   - Road with lane markings, center, extending to far distance\n\n2. Both vehicles are tagged as mid distance. The vehicle on the right appears slightly larger and more detailed than the vehicle on the left, suggesting it is closer.\n\n3. Based on monocular depth cues such as relative size and detail, the right vehicle appears closer to the ego vehicle than the left vehicle.\n\nANSWER: B",
+    "reasoning": "1. Relevant agents/objects:\n   - Truck on the left, near distance\n   - Person near the truck, left, near distance\n   - Vehicle on the left, mid distance\n   - Vehicle on the right, mid distance\n   - Road with lane markings, center, extending to far distance\n\n2. Both vehicles are tagged as mid distance. The vehicle on the right appears slightly larger and more detailed than the vehicle on the left, suggesting it is closer.\n\n3. Based on monocular depth cues such as relative size and detail, the right vehicle appears closer to the ego vehicle than the left vehicle.",
+    "predicted_answer": "B",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark sedan positioned center-left in frame",
+      "Dark vehicle on right side of road",
+      "Left vehicle appears significantly larger (closer)",
+      "White center road lane markings",
+      "Red and white concrete safety barrier on right",
+      "Large truck on far left",
+      "Trees and buildings in background",
+      "Clear daytime lighting with sky and clouds",
+      "Multi-lane urban road"
+    ]
+  },
+  {
+    "id": "D005",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Vehicle on the left (near the curb, mid distance)\n   - Vehicle on the right (bus, mid distance)\n   - Utility trucks (left side, mid distance)\n   - Traffic cones (left side, mid distance)\n\n2. The vehicle on the left is parked near the curb and appears to be at a similar distance as the utility trucks and cones, which are mid distance. The bus on the right is also mid distance, parked on the side of the road.\n\n3. Both vehicles appear to be at a similar distance from the ego vehicle based on their relative size and position in the image.\n\nANSWER: B",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle on the left (near the curb, mid distance)\n   - Vehicle on the right (bus, mid distance)\n   - Utility trucks (left side, mid distance)\n   - Traffic cones (left side, mid distance)\n\n2. The vehicle on the left is parked near the curb and appears to be at a similar distance as the utility trucks and cones, which are mid distance. The bus on the right is also mid distance, parked on the side of the road.\n\n3. Both vehicles appear to be at a similar distance from the ego vehicle based on their relative size and position in the image.",
+    "predicted_answer": "B",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "White utility truck with extended boom on left side",
+      "Silver/gray bus on right side",
+      "Traffic cones near utility truck",
+      "Urban street with double yellow center line",
+      "Tall residential building on right",
+      "Commercial building with glass facade on left",
+      "Trees lining both sides of street",
+      "Clear daytime lighting",
+      "Road perspective extending into distance"
+    ]
+  },
+  {
+    "id": "D006",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Vehicle on the left: Positioned mid-distance on the left side of the road.\n   - Vehicle on the right: Positioned mid-distance on the right side of the road.\n\n2. Both vehicles appear to be at a similar distance from the ego vehicle based on their size and position on the road. There are no clear monocular depth cues, such as overlapping or significant size differences, to suggest one is closer than the other.\n\n3. Since both vehicles appear to be at a similar distance and there are no clear depth cues to differentiate their distances, the evidence does not support one being closer than the other.\n\nANSWER: A",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle on the left: Positioned mid-distance on the left side of the road.\n   - Vehicle on the right: Positioned mid-distance on the right side of the road.\n\n2. Both vehicles appear to be at a similar distance from the ego vehicle based on their size and position on the road. There are no clear monocular depth cues, such as overlapping or significant size differences, to suggest one is closer than the other.\n\n3. Since both vehicles appear to be at a similar distance and there are no clear depth cues to differentiate their distances, the evidence does not support one being closer than the other.",
+    "predicted_answer": "A",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark sedan on left side of road, closer to camera",
+      "Light-colored vehicle (white/silver) on right side, further away",
+      "Tree-lined street with tall palms",
+      "Yellow center dashed lane markings",
+      "Road median barriers",
+      "Clear sunny daylight",
+      "Building visible in background",
+      "Street poles on left side",
+      "Additional vehicle in far background",
+      "Concrete road surface"
+    ]
+  },
+  {
+    "id": "D007",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - Vehicle on the left: mid distance\n   - Vehicle on the right: mid distance\n\n2. Both vehicles appear to be at a similar distance from the ego vehicle based on their size and position in the image.\n\n3. Since both vehicles are tagged as mid distance and appear similar in size and position, there is no clear evidence to suggest one is closer than the other.\n\nANSWER: A",
+    "reasoning": "1. Relevant agents/objects:\n   - Vehicle on the left: mid distance\n   - Vehicle on the right: mid distance\n\n2. Both vehicles appear to be at a similar distance from the ego vehicle based on their size and position in the image.\n\n3. Since both vehicles are tagged as mid distance and appear similar in size and position, there is no clear evidence to suggest one is closer than the other.",
+    "predicted_answer": "A",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "depth_ordering",
+    "scene_type": "urban",
+    "difficulty": "easy",
+    "input_type": "single",
+    "visual_elements": [
+      "Silver sedan in left lane, closer and larger in frame",
+      "Silver/gray vehicle in right lane, smaller and more distant",
+      "Urban street with brick buildings on both sides",
+      "Yellow center line markings on road",
+      "Overcast daytime conditions",
+      "Parked vehicles along curbs",
+      "Clear depth separation between the two foreground vehicles",
+      "Multiple buildings creating converging perspective lines"
+    ]
+  },
+  {
+    "id": "D008",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Visible agents/objects:\n   - Vehicles on the left side, parked (near/mid)\n   - Vehicles on the right side, parked (near/mid)\n   - A vehicle in the center of the road (mid)\n   - A vehicle in the center of the road (far)\n2. The vehicle in the center of the road (mid) is partially occluding the vehicle in the center of the road (far).\n3. The partially occluded vehicle is farther away than the one occluding it.\n\nANSWER: D",
+    "reasoning": "1. Visible agents/objects:\n   - Vehicles on the left side, parked (near/mid)\n   - Vehicles on the right side, parked (near/mid)\n   - A vehicle in the center of the road (mid)\n   - A vehicle in the center of the road (far)\n2. The vehicle in the center of the road (mid) is partially occluding the vehicle in the center of the road (far).\n3. The partially occluded vehicle is farther away than the one occluding it.",
+    "predicted_answer": "D",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark sedan (blue/black) in center of street",
+      "Light-colored vehicle partially occluded behind dark sedan",
+      "Urban street with yellow center line markings",
+      "Brick residential buildings on both sides",
+      "Parked vehicles along left curb",
+      "Pedestrians on sidewalk (right side)",
+      "White commercial van on left side",
+      "Clear daytime lighting",
+      "Multiple cars parked along street edges",
+      "Building storefronts and street furniture visible"
+    ]
+  },
+  {
+    "id": "D009",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Visible agents/objects:\n   - Utility truck with a lift arm (left, near)\n   - Traffic cones (left, near to mid)\n   - Bus (right, near to mid)\n   - Building (right, far)\n   - Trees (left, mid to far)\n   - Road (center, near to far)\n\n2. The utility truck is on the left side of the image, and the bus is on the right side. There is no indication of any vehicle being partially occluded by another vehicle in this scene. The utility truck and the bus are both clearly visible without any occlusion.\n\n3. Since there is no evidence of one vehicle being occluded by another, the necessary evidence to determine a depth relationship based on occlusion is not present.\n\nANSWER: C",
+    "reasoning": "1. Visible agents/objects:\n   - Utility truck with a lift arm (left, near)\n   - Traffic cones (left, near to mid)\n   - Bus (right, near to mid)\n   - Building (right, far)\n   - Trees (left, mid to far)\n   - Road (center, near to far)\n\n2. The utility truck is on the left side of the image, and the bus is on the right side. There is no indication of any vehicle being partially occluded by another vehicle in this scene. The utility truck and the bus are both clearly visible without any occlusion.\n\n3. Since there is no evidence of one vehicle being occluded by another, the necessary evidence to determine a depth relationship based on occlusion is not present.",
+    "predicted_answer": "C",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "White utility bucket truck on left",
+      "Gray transit bus on right",
+      "Orange and white traffic cones marking work zone",
+      "Dark vehicle in distance center-road",
+      "Multi-story building on right",
+      "Tree-lined street",
+      "Utility poles and power lines",
+      "Double yellow center line",
+      "Clear daytime lighting",
+      "Work equipment/trailer on left"
+    ]
+  },
+  {
+    "id": "D010",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Visible agents/objects:\n   - Utility truck with a lift arm (left, near)\n   - Traffic cones (left, near to mid)\n   - Bus (right, near to mid)\n   - Building (right, mid to far)\n   - Road (center, extending to far)\n\n2. The utility truck is positioned on the left side of the road, and the bus is on the right side. The bus is partially visible, indicating that it is not fully occluded by any other vehicle. There is no indication of another vehicle being occluded by the bus or the utility truck.\n\n3. Based on the visible objects, there is no evidence of a vehicle being occluded by another vehicle. The scene does not show any vehicle hidden behind another.\n\nANSWER: C",
+    "reasoning": "1. Visible agents/objects:\n   - Utility truck with a lift arm (left, near)\n   - Traffic cones (left, near to mid)\n   - Bus (right, near to mid)\n   - Building (right, mid to far)\n   - Road (center, extending to far)\n\n2. The utility truck is positioned on the left side of the road, and the bus is on the right side. The bus is partially visible, indicating that it is not fully occluded by any other vehicle. There is no indication of another vehicle being occluded by the bus or the utility truck.\n\n3. Based on the visible objects, there is no evidence of a vehicle being occluded by another vehicle. The scene does not show any vehicle hidden behind another.",
+    "predicted_answer": "C",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "White utility truck with bucket lift arm on left foreground",
+      "Gray/silver transit bus on right side",
+      "Small dark vehicle in middle distance center of road",
+      "Orange/red construction cones",
+      "Modern multi-story building on right",
+      "Tree-lined street with utility poles",
+      "Double yellow center line road markings",
+      "Construction work zone setup",
+      "Clear daytime lighting conditions",
+      "Building with parking sign on left"
+    ]
+  },
+  {
+    "id": "D011",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Relevant agents/objects:\n   - White truck (left, near)\n   - Black car (left, near)\n   - Multiple parked cars (right, near to mid)\n   - Trees and greenery (center, far)\n\n2. The white truck is partially occluding the black car on the left side of the image. The black car is visible behind the truck.\n\n3. Since the black car is partially hidden by the white truck, the black car must be farther away than the truck.\n\nANSWER: C",
+    "reasoning": "1. Relevant agents/objects:\n   - White truck (left, near)\n   - Black car (left, near)\n   - Multiple parked cars (right, near to mid)\n   - Trees and greenery (center, far)\n\n2. The white truck is partially occluding the black car on the left side of the image. The black car is visible behind the truck.\n\n3. Since the black car is partially hidden by the white truck, the black car must be farther away than the truck.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "White pickup truck left foreground",
+      "Blue sedan partially hidden behind white SUV center-right",
+      "White SUV occluding blue vehicle",
+      "Yellow-toned vehicle far right",
+      "Gray sedan center background",
+      "Multiple parked cars scattered throughout",
+      "Large trees with dense canopy",
+      "Paved parking lot surface",
+      "Street poles and light fixtures",
+      "Overcast daytime lighting"
+    ]
+  },
+  {
+    "id": "D012",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Visible agents/objects:\n   - White truck (left, near)\n   - Multiple cars (center, mid)\n   - Multiple cars (right, mid)\n\n2. The scene shows a parking area with several cars. The white truck on the left is near, while the cars in the center and right are at a mid distance. \n\n3. In the center, there is a car that is partially occluded by another car. The occluding car is clearly visible, while the occluded car is only partially visible.\n\n4. Based on the visual overlap, the partially occluded car is farther away than the car that is occluding it.\n\nANSWER: D",
+    "reasoning": "1. Visible agents/objects:\n   - White truck (left, near)\n   - Multiple cars (center, mid)\n   - Multiple cars (right, mid)\n\n2. The scene shows a parking area with several cars. The white truck on the left is near, while the cars in the center and right are at a mid distance. \n\n3. In the center, there is a car that is partially occluded by another car. The occluding car is clearly visible, while the occluded car is only partially visible.\n\n4. Based on the visual overlap, the partially occluded car is farther away than the car that is occluding it.",
+    "predicted_answer": "D",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "white delivery truck (left edge, partial)",
+      "silver BMW sedan (center, partially occluded)",
+      "white sedan (center-right, closer, occluding)",
+      "gray sedan (right)",
+      "large deciduous trees (background)",
+      "street lamp poles",
+      "parking area with landscaping",
+      "paved road with white arrow marking",
+      "overcast daytime conditions",
+      "red curb border"
+    ]
+  },
+  {
+    "id": "D013",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING: \n1. Visible objects:\n   - Vehicle on the left (near)\n   - Vehicle in the center (mid)\n   - Vehicle on the right (mid)\n   - Street sign on the right (near)\n   - Buildings on both sides (far)\n\n2. The vehicle on the left is partially occluded by the vehicle in the center. The vehicle in the center is clearly in front of the vehicle on the left.\n\n3. Based on the visible evidence, the vehicle on the left is farther than the vehicle in the center, which is occluding it.\n\nANSWER: A",
+    "reasoning": "1. Visible objects:\n   - Vehicle on the left (near)\n   - Vehicle in the center (mid)\n   - Vehicle on the right (mid)\n   - Street sign on the right (near)\n   - Buildings on both sides (far)\n\n2. The vehicle on the left is partially occluded by the vehicle in the center. The vehicle in the center is clearly in front of the vehicle on the left.\n\n3. Based on the visible evidence, the vehicle on the left is farther than the vehicle in the center, which is occluding it.",
+    "predicted_answer": "A",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "Dark SUV in center-right of road (dark-colored, mid-distance)",
+      "Light-colored sedan partially occluded on right side",
+      "Light gray sedan on left foreground",
+      "White van with barriers in left background",
+      "Brick buildings on both sides of urban street",
+      "Yellow double center line road markings",
+      "Street poles and signage",
+      "Pedestrians on right sidewalk",
+      "Additional vehicles in background distance",
+      "Overcast daytime lighting"
+    ]
+  },
+  {
+    "id": "D014",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Visible Agents/Objects:\n   - White car: center, near\n   - Truck with \"MERSTAR INTERNATIONAL\": right, mid\n   - Orange construction vehicle: right, near\n   - Silver car: right, mid (partially occluded by the truck)\n\n2. The silver car is partially occluded by the truck, indicating that it is farther away than the truck.\n\n3. The truck is in front of the silver car, making the silver car farther than the truck.\n\nANSWER: B",
+    "reasoning": "1. Visible Agents/Objects:\n   - White car: center, near\n   - Truck with \"MERSTAR INTERNATIONAL\": right, mid\n   - Orange construction vehicle: right, near\n   - Silver car: right, mid (partially occluded by the truck)\n\n2. The silver car is partially occluded by the truck, indicating that it is farther away than the truck.\n\n3. The truck is in front of the silver car, making the silver car farther than the truck.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a trailer visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there an animal on the road visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "occlusion_resolution",
+    "scene_type": "urban",
+    "difficulty": "hard",
+    "input_type": "single",
+    "visual_elements": [
+      "White van/minivan in left foreground",
+      "White cargo truck in center-middle distance",
+      "Orange/red delivery truck on right side",
+      "White sedan partially occluded behind orange truck",
+      "Orange traffic cones lining road",
+      "Red concrete barrier in right foreground",
+      "Multi-story modern office buildings in background",
+      "Trees and vegetation flanking scene",
+      "Paved road with lane markings",
+      "Overcast daytime lighting"
+    ]
+  },
+  {
+    "id": "D015",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects in the frames:\n   - White van (center, near)\n   - Truck (center, mid)\n   - Pedestrian with umbrella (right, near)\n   - Shopping center (right, far)\n   - Traffic lights (center, mid)\n   - Cars (left, mid)\n\n2. In the first frame, the white van is near the center and close to the EGO vehicle. The pedestrian is crossing from right to left.\n\n3. In the second frame, the white van remains in the center and near, indicating the EGO vehicle is not moving forward significantly. The pedestrian is still visible, slightly further left.\n\n4. In the third frame, the white van is still in the center and near, with no significant change in position relative to the EGO vehicle. The pedestrian is no longer visible, suggesting they have crossed.\n\n5. The consistent position of the white van across all frames suggests the EGO vehicle is not moving forward or backward significantly. The pedestrian's movement does not indicate any turning or significant speed change by the EGO vehicle.\n\nANSWER: B",
+    "reasoning": "1. Relevant agents/objects in the frames:\n   - White van (center, near)\n   - Truck (center, mid)\n   - Pedestrian with umbrella (right, near)\n   - Shopping center (right, far)\n   - Traffic lights (center, mid)\n   - Cars (left, mid)\n\n2. In the first frame, the white van is near the center and close to the EGO vehicle. The pedestrian is crossing from right to left.\n\n3. In the second frame, the white van remains in the center and near, indicating the EGO vehicle is not moving forward significantly. The pedestrian is still visible, slightly further left.\n\n4. In the third frame, the white van is still in the center and near, with no significant change in position relative to the EGO vehicle. The pedestrian is no longer visible, suggesting they have crossed.\n\n5. The consistent position of the white van across all frames suggests the EGO vehicle is not moving forward or backward significantly. The pedestrian's movement does not indicate any turning or significant speed change by the EGO vehicle.",
+    "predicted_answer": "B",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "White cargo van/truck (left side frame 1)",
+      "Dark sedan (center-distance frame 3)",
+      "Illuminated shopping mall/storefront with signage",
+      "Tall apartment building with grid-lit windows (becomes prominent left-center)",
+      "Parked vehicles along storefront",
+      "Road markings and lane delineations",
+      "Night lighting, street lamps",
+      "Building architecture and upper-story windows",
+      "Multiple illuminated storefronts",
+      "Parking lot/driveway surface"
+    ]
+  },
+  {
+    "id": "D016",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. **Frame 1:**\n   - Cars: Right, near\n   - Motorcycle: Left, near\n   - Trees: Center, mid\n   - Road: Center, far\n\n2. **Frame 2:**\n   - Cars: Right, near\n   - Motorcycle: Left, near\n   - Trees: Center, mid\n   - Road: Center, far\n\n3. **Frame 3:**\n   - Cars: Right, near\n   - Motorcycle: Left, near\n   - Trees: Center, mid\n   - Road: Center, far\n\n- The position of the cars, motorcycle, trees, and road relative to the EGO vehicle remains consistent across all three frames.\n- There is no noticeable change in the relative position of these objects, indicating no lateral or forward movement.\n\nANSWER: B",
+    "reasoning": "1. **Frame 1:**\n   - Cars: Right, near\n   - Motorcycle: Left, near\n   - Trees: Center, mid\n   - Road: Center, far\n\n2. **Frame 2:**\n   - Cars: Right, near\n   - Motorcycle: Left, near\n   - Trees: Center, mid\n   - Road: Center, far\n\n3. **Frame 3:**\n   - Cars: Right, near\n   - Motorcycle: Left, near\n   - Trees: Center, mid\n   - Road: Center, far\n\n- The position of the cars, motorcycle, trees, and road relative to the EGO vehicle remains consistent across all three frames.\n- There is no noticeable change in the relative position of these objects, indicating no lateral or forward movement.",
+    "predicted_answer": "B",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a traffic cone visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "Blue sedan (parked, left side frame 1)",
+      "Silver Honda sedan (parked, center frames)",
+      "White Chevrolet SUV (parked, right side)",
+      "Light blue Mini Cooper (parked, center-right)",
+      "White SUV/Equinox (far right)",
+      "Tall tropical trees overhead",
+      "Parked vehicle row along curb",
+      "Paved parking lot with lane markings",
+      "Red parking space markers",
+      "Building structure in background"
+    ]
+  },
+  {
+    "id": "D017",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - Black SUV: Left, near to mid distance, moving from left to center.\n   - Silver car: Center, mid distance, moving slightly forward.\n   - Buildings: Left and right, far distance, stationary.\n   - Road markings: Center, near to far distance, stationary.\n\n2. Analysis:\n   - The black SUV is moving from the left to the center of the frame, indicating it is turning or crossing the street.\n   - The silver car in the center appears to move slightly forward between frames, suggesting it is moving at a steady pace.\n   - The road markings and buildings remain consistent in their position relative to the frame, indicating the EGO vehicle is not turning or changing lanes.\n\n3. The consistent position of the road markings and buildings, along with the slight forward movement of the silver car, suggests the EGO vehicle is driving straight at a roughly steady speed.\n\nANSWER: D",
+    "reasoning": "1. Relevant agents/objects:\n   - Black SUV: Left, near to mid distance, moving from left to center.\n   - Silver car: Center, mid distance, moving slightly forward.\n   - Buildings: Left and right, far distance, stationary.\n   - Road markings: Center, near to far distance, stationary.\n\n2. Analysis:\n   - The black SUV is moving from the left to the center of the frame, indicating it is turning or crossing the street.\n   - The silver car in the center appears to move slightly forward between frames, suggesting it is moving at a steady pace.\n   - The road markings and buildings remain consistent in their position relative to the frame, indicating the EGO vehicle is not turning or changing lanes.\n\n3. The consistent position of the road markings and buildings, along with the slight forward movement of the silver car, suggests the EGO vehicle is driving straight at a roughly steady speed.",
+    "predicted_answer": "D",
+    "gold_answer": "A",
+    "pope_results": [
+      {
+        "question": "Is there a pedestrian visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a road barrier visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "urban",
+    "difficulty": "medium",
+    "input_type": "multi",
+    "visual_elements": [
+      "brown brick apartment buildings on both sides",
+      "white sedan ahead in center lane",
+      "dark SUV vehicle on left side",
+      "silver sedan in right foreground",
+      "downtown white buildings in center background",
+      "yellow double center line road markings",
+      "red traffic cone on right side",
+      "pedestrians on left sidewalk",
+      "urban street canyon environment",
+      "clear daytime conditions"
+    ]
+  },
+  {
+    "id": "D018",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - Car in front: center, mid-distance\n   - Multiple cars with headlights: right, far distance\n   - Road markings: visible on the left and center\n\n2. Analysis:\n   - The car in front remains in the center and mid-distance across all frames, indicating that the EGO vehicle is maintaining a consistent distance from it.\n   - The road markings and the position of the car in front do not shift laterally, suggesting the EGO vehicle is not turning.\n   - The relative position of the cars with headlights on the right remains consistent, indicating no significant speed change or lateral movement by the EGO vehicle.\n\n3. Conclusion:\n   - The consistent distance and position of the car in front, along with the unchanged position of other vehicles and road markings, suggest the EGO vehicle is driving straight at a roughly steady speed.\n\nANSWER: B",
+    "reasoning": "1. Relevant agents/objects:\n   - Car in front: center, mid-distance\n   - Multiple cars with headlights: right, far distance\n   - Road markings: visible on the left and center\n\n2. Analysis:\n   - The car in front remains in the center and mid-distance across all frames, indicating that the EGO vehicle is maintaining a consistent distance from it.\n   - The road markings and the position of the car in front do not shift laterally, suggesting the EGO vehicle is not turning.\n   - The relative position of the cars with headlights on the right remains consistent, indicating no significant speed change or lateral movement by the EGO vehicle.\n\n3. Conclusion:\n   - The consistent distance and position of the car in front, along with the unchanged position of other vehicles and road markings, suggest the EGO vehicle is driving straight at a roughly steady speed.",
+    "predicted_answer": "B",
+    "gold_answer": "B",
+    "pope_results": [
+      {
+        "question": "Is there a bus visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "Red sedan ahead in center lane",
+      "Yellow-white guardrail on left shoulder",
+      "Multiple vehicle headlights and taillights in traffic",
+      "White dashed road lane markings",
+      "Wet highway surface reflecting lights",
+      "Street and overhead lighting",
+      "Dense nighttime highway traffic",
+      "Right-side guardrail",
+      "Trees/foliage on left side",
+      "Highway divider barrier"
+    ]
+  },
+  {
+    "id": "D019",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - Traffic light (left, near)\n   - White vehicle in front (center, near)\n   - Holland Road Shopping Centre building (center, far)\n   - Pedestrians crossing (center, mid)\n\n2. Analysis:\n   - The traffic light remains green in all frames, indicating the EGO vehicle has the right of way to move.\n   - The white vehicle in front remains in the same position relative to the EGO vehicle across all frames, suggesting the EGO vehicle is not moving forward.\n   - The pedestrians are crossing the street, and their position changes slightly, indicating time progression.\n   - There is no visible change in the position of the EGO vehicle relative to the surrounding environment, such as the building or the white vehicle in front.\n\n3. Conclusion:\n   - Since the EGO vehicle's position relative to the white vehicle and the building does not change, it is likely stationary.\n\nANSWER: C",
+    "reasoning": "1. Relevant agents/objects:\n   - Traffic light (left, near)\n   - White vehicle in front (center, near)\n   - Holland Road Shopping Centre building (center, far)\n   - Pedestrians crossing (center, mid)\n\n2. Analysis:\n   - The traffic light remains green in all frames, indicating the EGO vehicle has the right of way to move.\n   - The white vehicle in front remains in the same position relative to the EGO vehicle across all frames, suggesting the EGO vehicle is not moving forward.\n   - The pedestrians are crossing the street, and their position changes slightly, indicating time progression.\n   - There is no visible change in the position of the EGO vehicle relative to the surrounding environment, such as the building or the white vehicle in front.\n\n3. Conclusion:\n   - Since the EGO vehicle's position relative to the white vehicle and the building does not change, it is likely stationary.",
+    "predicted_answer": "C",
+    "gold_answer": "C",
+    "pope_results": [
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "yes",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "yes"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "Silver SUV ahead with illuminated brake lights",
+      "Holland Road Shopping Centre multi-story building with lit storefront",
+      "Street-level traffic signal with blue light",
+      "White pedestrian on wet pavement",
+      "Parked vehicles near shopping center entrance",
+      "Wet road surface with white lane markings",
+      "Street lamp and overhead lighting",
+      "Night-time urban parking lot environment"
+    ]
+  },
+  {
+    "id": "D020",
+    "model": "gpt-4o",
+    "prompt_mode": "grounded",
+    "error": null,
+    "raw_response": "REASONING:\n1. Relevant agents/objects:\n   - Car in front: center, mid-distance\n   - Road markings: center, near to far\n   - Streetlights: left and right, far\n   - Other vehicles: right, far\n\n2. Analysis:\n   - The car in front remains in the center and mid-distance across all frames, indicating the EGO vehicle is maintaining a consistent distance.\n   - The road markings remain straight and consistent, suggesting the EGO vehicle is not turning.\n   - The streetlights and other vehicles on the right remain at a consistent distance, indicating no significant lateral movement or speed change.\n   - There is no visible change in the relative position of the car in front or other objects that would suggest slowing down or braking.\n\nANSWER: D",
+    "reasoning": "1. Relevant agents/objects:\n   - Car in front: center, mid-distance\n   - Road markings: center, near to far\n   - Streetlights: left and right, far\n   - Other vehicles: right, far\n\n2. Analysis:\n   - The car in front remains in the center and mid-distance across all frames, indicating the EGO vehicle is maintaining a consistent distance.\n   - The road markings remain straight and consistent, suggesting the EGO vehicle is not turning.\n   - The streetlights and other vehicles on the right remain at a consistent distance, indicating no significant lateral movement or speed change.\n   - There is no visible change in the relative position of the car in front or other objects that would suggest slowing down or braking.",
+    "predicted_answer": "D",
+    "gold_answer": "D",
+    "pope_results": [
+      {
+        "question": "Is there a truck visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a motorcycle visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      },
+      {
+        "question": "Is there a cyclist (bicycle) visible in the scene?",
+        "expected": "no",
+        "predicted": "no"
+      }
+    ],
+    "category": "3d",
+    "subcategory": "ego_motion",
+    "scene_type": "night",
+    "difficulty": "hard",
+    "input_type": "multi",
+    "visual_elements": [
+      "Dark asphalt highway",
+      "Lead vehicle (dark sedan)",
+      "White dashed lane markings",
+      "Yellow guardrail on left",
+      "Dense vegetation and trees",
+      "Street lights and overhead lighting",
+      "Multiple lanes with vehicles on right",
+      "Road surface with clear straight trajectory",
+      "Lane dividers and markings",
+      "Nighttime driving scene"
+    ]
+  }
+]
